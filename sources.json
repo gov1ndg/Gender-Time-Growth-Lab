@@ -1,0 +1,11 @@
+{
+ "_about": "Sheets the atlas data was compiled from. fetch_sources.py refreshes the snapshots in data/sources/<key>/.",
+ "sources": [
+  {"key": "gl-gates-govind", "name": "GL Gates Govind (Google Sheet)", "kind": "google_sheet",
+   "id": "1y3lUNvN7pUed0qNOsFM8SeqdU8yE5hmc00KzqlG2K1M", "file": "GL Gates Govind.xlsx",
+   "used_for": "Survey Rounds (one row per round: Charmes et al. 2025 Table 1, MTUS samples, Gap Table), Country Coverage, Gap Table, Papers Data Map"},
+  {"key": "tracker-with-literature", "name": "Nov23_Data Tracker_Grace_with literature.xlsx (Google Drive)", "kind": "drive_file",
+   "id": "10-DDxnJgvAbhcbhX9I5rEnnQ2EjIOGT1", "file": "Nov23_Data Tracker_Grace_with literature.xlsx",
+   "used_for": "Tab 02 Time-use data: dataset names, access routes and the literature columns P to T added on 2 Dec 2026"}
+ ]
+}

@@ -1,0 +1,859 @@
+TIME-USE DATA SOURCES,,,,,,,,,,,,,,,LITERATURE LINK-UP,,,,
+Country/source entries grouped by source family.,,,,,,,,,,,,,,,"Columns P to T added 2 Dec 2026 (Govind): one numbered line per paper, same numbering across columns. Same round = same survey and fieldwork year as this row (any version, e.g. national file or MTUS/HETUS copy). Different round = same country, another year. Different source = another instrument (e.g. a national diary vs this household-survey module). Not mapped by country: Gottlieb et al. 2024 beyond the US, Tanzania and Pakistan (their survey list is in an appendix I could not read; they also draw on HETUS and CTUR/MTUS), and SDG 5.4.1, Bick et al. and Gethin & Saez (labour-force hours, not diaries).",,,,
+Source family,Country / coverage,Survey or dataset,Year(s),Collection method,Key variables / themes,Priority,Access route,In the folder?,Verification,Next action,Source / request URL,What the source provides,Access notes / caveats,Evidence / citation,No. of papers,Papers using this country's time-use data,Same dataset as this row?,Classification scheme the paper used,Literature check
+IPUMS MTUS,Argentina,IPUMS Multinational Time Use Study (MTUS),2021,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",3,"1. UN Women 2026
+2. Charmes et al. 2025
+3. Charmes 2019 (ILO)","1. Same round (2021)
+2. Same round (2021); also uses 2005
+3. Different round: 2005","1. Recode into 10 major categories broadly aligned with ICATUS (ICATUS 2016 for the Women Count surveys)
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+3. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work","1. Checked: UN Women 2026 report, Table 1 and Annex 1; companion guidelines p.37
+2. Checked: Charmes et al. 2025, Table 1
+3. Checked: ILO 2019 report, Table 1"
+IPUMS MTUS,Armenia,IPUMS Multinational Time Use Study (MTUS),2008,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",2,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025","1. Same round (2008)
+2. Same round (2008); also uses 2023-24","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1"
+IPUMS MTUS,Austria,IPUMS Multinational Time Use Study (MTUS),2008,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Same round (2008); also uses 1981, 1992
+2. Same round (2008)
+3. Same round (2008-09); also uses 1992, 1998, 2021-22","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+IPUMS MTUS,Belgium,IPUMS Multinational Time Use Study (MTUS),1966,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",2,"1. Charmes et al. 2025
+2. Charmes 2019 (ILO)","1. Same round (1966); also uses 1999, 2005, 2013
+2. Different round: 1999, 2005, 2013","1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work","1. Checked: Charmes et al. 2025, Table 1
+2. Checked: ILO 2019 report, Table 1"
+IPUMS MTUS,Bulgaria,IPUMS Multinational Time Use Study (MTUS),2001,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",2,"1. Charmes et al. 2025
+2. Charmes 2019 (ILO)","1. Same round (2001-02); also uses 2009-10, 2022-23
+2. Different round: 2009","1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work","1. Checked: Charmes et al. 2025, Table 1
+2. Checked: ILO 2019 report, Table 1"
+IPUMS MTUS,Canada,IPUMS Multinational Time Use Study (MTUS),2010,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Same round (2010); also uses 1971, 1981, 1986, 1992, 1998, 2005
+2. Same round (2010); also uses 1992, 1998, 2005, 2015
+3. Same round (2010); also uses 1986, 1992, 1998, 2005, 2015, 2022","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+IPUMS MTUS,Czech Republic,IPUMS Multinational Time Use Study (MTUS),1965,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",0,None found in our 19-paper set,,,
+IPUMS MTUS,Finland,IPUMS Multinational Time Use Study (MTUS),2009,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Same round (2009); also uses 1979, 1987, 1999
+2. Same round (2009); also uses 1979, 1987, 1999
+3. Same round (2009-10); also uses 1979, 1987-88, 1999-00, 2020-21","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+IPUMS MTUS,France,IPUMS Multinational Time Use Study (MTUS),2009,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Different round: 1965, 1974, 1985, 1998, 2010
+2. Different round: 1974, 1986, 1999, 2010
+3. Different round: 1974, 1986, 1999, 2010","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+IPUMS MTUS,Germany,IPUMS Multinational Time Use Study (MTUS),1965,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Same round (1965); also uses 1991, 2001
+2. Different round: 2001, 2012
+3. Different round: 2001-02, 2012, 2022","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+IPUMS MTUS,Hungary,IPUMS Multinational Time Use Study (MTUS),2009,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",3,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025
+3. Bridgman et al. 2018","1. Same round (2009); also uses 1999
+2. Same round (2009-10); also uses 1976-77, 1986-87, 1999-00
+3. Different round: 2010","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+3. Ramey (2009) home-production categories; water and fuel count as home production","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1
+3. Checked: authors' data file (Mar 2017), survey-year flags"
+IPUMS MTUS,Israel,IPUMS Multinational Time Use Study (MTUS),1991,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",0,None found in our 19-paper set,,,
+IPUMS MTUS,Italy,IPUMS Multinational Time Use Study (MTUS),2008,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Same round (2008); also uses 1979, 1989, 2002
+2. Same round (2008); also uses 1988, 2002, 2013
+3. Same round (2008-09); also uses 1988-89, 2002-03, 2013-14","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+IPUMS MTUS,Netherlands,IPUMS Multinational Time Use Study (MTUS),2000,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",3,"1. Bridgman et al. 2018
+2. Charmes et al. 2025
+3. Charmes 2019 (ILO)","1. Same round (2000); also uses 1975, 1980, 1985, 1990, 1995, 2005
+2. Same round (2000); also uses 1975, 1980, 1985, 1990, 1995, 2005-06, 2010-11, 2015-16
+3. Different round: 2005","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+3. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: Charmes et al. 2025, Table 1
+3. Checked: ILO 2019 report, Table 1"
+IPUMS MTUS,Peru,IPUMS Multinational Time Use Study (MTUS),1966,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",2,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025","1. Different round: 2010
+2. Different round: 2010","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1"
+IPUMS MTUS,Serbia,IPUMS Multinational Time Use Study (MTUS),1965,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",2,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025","1. Different round: 2010
+2. Different round: 2010-11, 2015, 2021-22","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1"
+IPUMS MTUS,South Africa,IPUMS Multinational Time Use Study (MTUS),2010,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",5,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Dinkelman & Ngai 2022
+4. Charmes et al. 2025
+5. Dinkelman 2011","1. Same round (2010); also uses 2000
+2. Same round (2010); also uses 2000
+3. Same round (2010); also uses 2000 [Stats SA TUS 2000 (DataFirst); Stats SA TUS 2010 (DataFirst)]
+4. Same round (2010); also uses 2000
+5. Different source: Census 1996, 2001 (KwaZulu-Natal)","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Own market/home recode (six home-production groups); water and fuel count as home production
+4. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+5. No time-use data: census employment and hours","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: paper, data section
+4. Checked: Charmes et al. 2025, Table 1
+5. Checked: IZA 2009 working paper"
+IPUMS MTUS,South Korea,IPUMS Multinational Time Use Study (MTUS),2009,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",3,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025
+3. Bridgman et al. 2018","1. Same round (2009); also uses 1999, 2004, 2014
+2. Same round (2009); also uses 1999, 2004, 2014, 2019
+3. Different round: 1981, 1985, 1990, 1995, 2000, 2005, 2010","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+3. Ramey (2009) home-production categories; water and fuel count as home production","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1
+3. Checked: authors' data file (Mar 2017), survey-year flags"
+IPUMS MTUS,Spain,IPUMS Multinational Time Use Study (MTUS),2002,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Same round (2002); also uses 1992, 1997, 2003, 2008, 2009
+2. Same round (2002); also uses 2009
+3. Same round (2002-03); also uses 2009-10","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+IPUMS MTUS,United Kingdom,IPUMS Multinational Time Use Study (MTUS),2005,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",4,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025
+4. UN Women 2026","1. Same round (2005); also uses 1961, 1974, 1983, 1987, 1995, 2000
+2. Same round (2005); also uses 2000, 2015
+3. Same round (2005); also uses 2000, 2015, 2020-23
+4. Different round: 2014-15","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+4. Recode into 10 major categories broadly aligned with ICATUS (ICATUS 2016 for the Women Count surveys)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1
+4. Checked: UN Women 2026 report, Table 1 and Annex 1; companion guidelines p.37"
+IPUMS MTUS,United States,IPUMS Multinational Time Use Study (MTUS),2024,24-hour time diary (some light diaries; review sample),paid work; unpaid domestic and care work; personal activities; sociodemographics,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.mtusdata.org/mtus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,"IPUMS MTUS official sample list, checked 2026-11-12",12,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Dinkelman & Ngai 2022
+4. Gottlieb et al. 2024
+5. Aguiar & Hurst 2007
+6. Ngai & Petrongolo 2017
+7. Ngai, Olivetti & Petrongolo 2024
+8. Bianchi et al. 2006
+9. Bertrand et al. 2015
+10. Lyttelton et al. 2022
+11. Krueger et al. 2009
+12. Charmes et al. 2025","1. Different round: 1965, 1975, 1985, 1992, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012
+2. Different round: 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016
+3. Different round: 1965, 2010 [MTUS US 1965; MTUS US 2010]
+4. Different round: 1965-19 [US TUS 1965 to ATUS 2019]
+5. Different round: 1965-66, 1975-76, 1985, 1992-94, 2003 [US TUS 1965-66, 1975-76, 1985, 1992-94; ATUS 2003]
+6. Different round: 1965-66, 1975-76, 1985, 1992-94, 2003-09 [US TUS 1965-66, 1975-76, 1985, 1992-94; ATUS 2003-09]
+7. Different round: 1965-66, 2003-19 [US TUS 1965-66 onward; ATUS 2003-19]
+8. Different round: 1965-66, 1975-76, 1985, 1995, 1998-99, 2000 [US diaries 1965-66 to 2000 (incl. own 2000 survey)]
+9. Different round: 2003-11 [ATUS 2003-11]
+10. Different round: 2003-18 [ATUS 2003-18]
+11. Different round: 2004-05 [ATUS 2004-05 (plus own PATS 2006)]
+12. Different round: 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Own market/home recode (six home-production groups); water and fuel count as home production
+4. ICATUS 2016 divisions: market = 1+2 (incl. water, fuel, own-use farming), domestic = 3, care = 4+5
+5. Own consistent US definitions of leisure and home production
+6. Own three-way split: goods, services, home
+7. Own three-way split: market, home, leisure
+8. Two-digit activity code derived from Szalai (1972)
+9. No recode: ATUS housework categories as published
+10. ATUS activity lexicon
+11. ATUS-style episodes grouped by affect (U-index)
+12. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: paper, data section
+4. Partly checked: IZA DP 16896 text; full survey list is in an appendix table I could not read
+5. Checked: NBER WP 12082
+6. Checked: CEP DP 1204
+7. Checked: NBER w32475
+8. Checked: book tables file; ICPSR 4247
+9. Checked: NBER w19023
+10. Checked: accepted manuscript
+11. Checked: NBER chapter c5053
+12. Checked: Charmes et al. 2025, Table 1"
+IPUMS / US ATUS & AHTUS,United States,American Time Use Survey (ATUS),2025,24-hour time diary,paid work; unpaid household work; care; other activities (specific variables not audited),P1 — core diary,Open data,,Partially verified,Test download; inspect codebook,https://www.bls.gov/tus/data/datafiles-2025.htm,Person-level diary microdata — verify files/access,2025 microdata files are downloadable.,Previously indexed; variable themes are provisional,12,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Dinkelman & Ngai 2022
+4. Gottlieb et al. 2024
+5. Aguiar & Hurst 2007
+6. Ngai & Petrongolo 2017
+7. Ngai, Olivetti & Petrongolo 2024
+8. Bianchi et al. 2006
+9. Bertrand et al. 2015
+10. Lyttelton et al. 2022
+11. Krueger et al. 2009
+12. Charmes et al. 2025","1. Different round: 1965, 1975, 1985, 1992, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012
+2. Different round: 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016
+3. Different round: 1965, 2010 [MTUS US 1965; MTUS US 2010]
+4. Different round: 1965-19 [US TUS 1965 to ATUS 2019]
+5. Different round: 1965-66, 1975-76, 1985, 1992-94, 2003 [US TUS 1965-66, 1975-76, 1985, 1992-94; ATUS 2003]
+6. Different round: 1965-66, 1975-76, 1985, 1992-94, 2003-09 [US TUS 1965-66, 1975-76, 1985, 1992-94; ATUS 2003-09]
+7. Different round: 1965-66, 2003-19 [US TUS 1965-66 onward; ATUS 2003-19]
+8. Different round: 1965-66, 1975-76, 1985, 1995, 1998-99, 2000 [US diaries 1965-66 to 2000 (incl. own 2000 survey)]
+9. Different round: 2003-11 [ATUS 2003-11]
+10. Different round: 2003-18 [ATUS 2003-18]
+11. Different round: 2004-05 [ATUS 2004-05 (plus own PATS 2006)]
+12. Different round: 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Own market/home recode (six home-production groups); water and fuel count as home production
+4. ICATUS 2016 divisions: market = 1+2 (incl. water, fuel, own-use farming), domestic = 3, care = 4+5
+5. Own consistent US definitions of leisure and home production
+6. Own three-way split: goods, services, home
+7. Own three-way split: market, home, leisure
+8. Two-digit activity code derived from Szalai (1972)
+9. No recode: ATUS housework categories as published
+10. ATUS activity lexicon
+11. ATUS-style episodes grouped by affect (U-index)
+12. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: paper, data section
+4. Partly checked: IZA DP 16896 text; full survey list is in an appendix table I could not read
+5. Checked: NBER WP 12082
+6. Checked: CEP DP 1204
+7. Checked: NBER w32475
+8. Checked: book tables file; ICPSR 4247
+9. Checked: NBER w19023
+10. Checked: accepted manuscript
+11. Checked: NBER chapter c5053
+12. Checked: Charmes et al. 2025, Table 1"
+IPUMS / US ATUS & AHTUS,United States,IPUMS American Heritage Time Use Study (AHTUS),1930–2024,24-hour time diary; some historical survey designs,paid/unpaid work; historical activity allocation,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.ahtusdata.org/ahtus-action/variables/SAMPLE,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,IPUMS AHTUS official SAMPLE availability,12,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Dinkelman & Ngai 2022
+4. Gottlieb et al. 2024
+5. Aguiar & Hurst 2007
+6. Ngai & Petrongolo 2017
+7. Ngai, Olivetti & Petrongolo 2024
+8. Bianchi et al. 2006
+9. Bertrand et al. 2015
+10. Lyttelton et al. 2022
+11. Krueger et al. 2009
+12. Charmes et al. 2025","1. Same round (1965, 1975, 1985, 1992, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012)
+2. Same round (2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016)
+3. Same round (1965, 2010) [MTUS US 1965; MTUS US 2010]
+4. Same round (1965-19) [US TUS 1965 to ATUS 2019]
+5. Same round (1965-66, 1975-76, 1985, 1992-94, 2003) [US TUS 1965-66, 1975-76, 1985, 1992-94; ATUS 2003]
+6. Same round (1965-66, 1975-76, 1985, 1992-94, 2003-09) [US TUS 1965-66, 1975-76, 1985, 1992-94; ATUS 2003-09]
+7. Same round (1965-66, 2003-19) [US TUS 1965-66 onward; ATUS 2003-19]
+8. Same round (1965-66, 1975-76, 1985, 1995, 1998-99, 2000) [US diaries 1965-66 to 2000 (incl. own 2000 survey)]
+9. Same round (2003-11) [ATUS 2003-11]
+10. Same round (2003-18) [ATUS 2003-18]
+11. Same round (2004-05) [ATUS 2004-05 (plus own PATS 2006)]
+12. Same round (2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023)","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Own market/home recode (six home-production groups); water and fuel count as home production
+4. ICATUS 2016 divisions: market = 1+2 (incl. water, fuel, own-use farming), domestic = 3, care = 4+5
+5. Own consistent US definitions of leisure and home production
+6. Own three-way split: goods, services, home
+7. Own three-way split: market, home, leisure
+8. Two-digit activity code derived from Szalai (1972)
+9. No recode: ATUS housework categories as published
+10. ATUS activity lexicon
+11. ATUS-style episodes grouped by affect (U-index)
+12. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: paper, data section
+4. Partly checked: IZA DP 16896 text; full survey list is in an appendix table I could not read
+5. Checked: NBER WP 12082
+6. Checked: CEP DP 1204
+7. Checked: NBER w32475
+8. Checked: book tables file; ICPSR 4247
+9. Checked: NBER w19023
+10. Checked: accepted manuscript
+11. Checked: NBER chapter c5053
+12. Checked: Charmes et al. 2025, Table 1"
+IPUMS / US ATUS & AHTUS,United States,IPUMS American Time Use Survey (ATUS),2025,24-hour time diary,paid/unpaid work; childcare; eldercare; location; time episodes,P1 — core diary,Access through form submission,,Confirmed — source/variables,Register; request/extract country-wave files,https://www.atusdata.org/atus-action/samples,Person-level diary microdata — registration required,User confirmed suitable IPUMS time-diary source; sign-up and individual sample permissions may still apply.,IPUMS ATUS official sample list,12,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Dinkelman & Ngai 2022
+4. Gottlieb et al. 2024
+5. Aguiar & Hurst 2007
+6. Ngai & Petrongolo 2017
+7. Ngai, Olivetti & Petrongolo 2024
+8. Bianchi et al. 2006
+9. Bertrand et al. 2015
+10. Lyttelton et al. 2022
+11. Krueger et al. 2009
+12. Charmes et al. 2025","1. Different round: 1965, 1975, 1985, 1992, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012
+2. Different round: 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016
+3. Different round: 1965, 2010 [MTUS US 1965; MTUS US 2010]
+4. Different round: 1965-19 [US TUS 1965 to ATUS 2019]
+5. Different round: 1965-66, 1975-76, 1985, 1992-94, 2003 [US TUS 1965-66, 1975-76, 1985, 1992-94; ATUS 2003]
+6. Different round: 1965-66, 1975-76, 1985, 1992-94, 2003-09 [US TUS 1965-66, 1975-76, 1985, 1992-94; ATUS 2003-09]
+7. Different round: 1965-66, 2003-19 [US TUS 1965-66 onward; ATUS 2003-19]
+8. Different round: 1965-66, 1975-76, 1985, 1995, 1998-99, 2000 [US diaries 1965-66 to 2000 (incl. own 2000 survey)]
+9. Different round: 2003-11 [ATUS 2003-11]
+10. Different round: 2003-18 [ATUS 2003-18]
+11. Different round: 2004-05 [ATUS 2004-05 (plus own PATS 2006)]
+12. Different round: 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Own market/home recode (six home-production groups); water and fuel count as home production
+4. ICATUS 2016 divisions: market = 1+2 (incl. water, fuel, own-use farming), domestic = 3, care = 4+5
+5. Own consistent US definitions of leisure and home production
+6. Own three-way split: goods, services, home
+7. Own three-way split: market, home, leisure
+8. Two-digit activity code derived from Szalai (1972)
+9. No recode: ATUS housework categories as published
+10. ATUS activity lexicon
+11. ATUS-style episodes grouped by affect (U-index)
+12. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: paper, data section
+4. Partly checked: IZA DP 16896 text; full survey list is in an appendix table I could not read
+5. Checked: NBER WP 12082
+6. Checked: CEP DP 1204
+7. Checked: NBER w32475
+8. Checked: book tables file; ICPSR 4247
+9. Checked: NBER w19023
+10. Checked: accepted manuscript
+11. Checked: NBER chapter c5053
+12. Checked: Charmes et al. 2025, Table 1"
+Eurostat HETUS,Austria,Harmonised European Time Use Surveys (HETUS),2008–2015 (HETUS 2010 reference),24-hour time-use diary; fixed 10-minute time slots,Household characteristics; individual demographics and employment; diary-day activities; paid/unpaid work; care; travel.,P1 — core diary,Access through form submission,,Confirmed — source/variables,Submit Eurostat scientific-use application,https://ec.europa.eu/eurostat/web/microdata/collections-research/harmonised-european-time-use-surveys,Scientific-use person-level diaries — application required,Confirmed available scientific-use files; application and research organization approval required. 2008–2015 national fieldwork; reference year 2010.,Eurostat HETUS scientific-use page + user-confirmed 17-country list; 2008 HETUS survey guidelines,3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Same round (2008; HETUS national survey 2008-09); also uses 1981, 1992
+2. Same round (2008; HETUS national survey 2008-09)
+3. Same round (2008-09; HETUS national survey 2008-09); also uses 1992, 1998, 2021-22","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+Eurostat HETUS,Belgium,Harmonised European Time Use Surveys (HETUS),2008–2015 (HETUS 2010 reference),24-hour time-use diary; fixed 10-minute time slots,Household characteristics; individual demographics and employment; diary-day activities; paid/unpaid work; care; travel.,P1 — core diary,Access through form submission,,Confirmed — source/variables,Submit Eurostat scientific-use application,https://ec.europa.eu/eurostat/web/microdata/collections-research/harmonised-european-time-use-surveys,Scientific-use person-level diaries — application required,Confirmed available scientific-use files; application and research organization approval required. 2008–2015 national fieldwork; reference year 2010.,Eurostat HETUS scientific-use page + user-confirmed 17-country list; 2008 HETUS survey guidelines,2,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025","1. Same round (2013; HETUS national survey 2013); also uses 1999, 2005
+2. Same round (2013; HETUS national survey 2013); also uses 1966, 1999, 2005","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1"
+Eurostat HETUS,Estonia,Harmonised European Time Use Surveys (HETUS),2008–2015 (HETUS 2010 reference),24-hour time-use diary; fixed 10-minute time slots,Household characteristics; individual demographics and employment; diary-day activities; paid/unpaid work; care; travel.,P1 — core diary,Access through form submission,,Confirmed — source/variables,Submit Eurostat scientific-use application,https://ec.europa.eu/eurostat/web/microdata/collections-research/harmonised-european-time-use-surveys,Scientific-use person-level diaries — application required,Confirmed available scientific-use files; application and research organization approval required. 2008–2015 national fieldwork; reference year 2010.,Eurostat HETUS scientific-use page + user-confirmed 17-country list; 2008 HETUS survey guidelines,3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Same round (2010; HETUS national survey 2009-10); also uses 2000
+2. Same round (2009; HETUS national survey 2009-10); also uses 1999
+3. Same round (2009-10; HETUS national survey 2009-10); also uses 1999-00, 2019-21","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+Eurostat HETUS,Finland,Harmonised European Time Use Surveys (HETUS),2008–2015 (HETUS 2010 reference),24-hour time-use diary; fixed 10-minute time slots,Household characteristics; individual demographics and employment; diary-day activities; paid/unpaid work; care; travel.,P1 — core diary,Access through form submission,,Confirmed — source/variables,Submit Eurostat scientific-use application,https://ec.europa.eu/eurostat/web/microdata/collections-research/harmonised-european-time-use-surveys,Scientific-use person-level diaries — application required,Confirmed available scientific-use files; application and research organization approval required. 2008–2015 national fieldwork; reference year 2010.,Eurostat HETUS scientific-use page + user-confirmed 17-country list; 2008 HETUS survey guidelines,3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Same round (2009; HETUS national survey 2009-10); also uses 1979, 1987, 1999
+2. Same round (2009; HETUS national survey 2009-10); also uses 1979, 1987, 1999
+3. Same round (2009-10; HETUS national survey 2009-10); also uses 1979, 1987-88, 1999-00, 2020-21","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+Eurostat HETUS,France,Harmonised European Time Use Surveys (HETUS),2008–2015 (HETUS 2010 reference),24-hour time-use diary; fixed 10-minute time slots,Household characteristics; individual demographics and employment; diary-day activities; paid/unpaid work; care; travel.,P1 — core diary,Access through form submission,,Confirmed — source/variables,Submit Eurostat scientific-use application,https://ec.europa.eu/eurostat/web/microdata/collections-research/harmonised-european-time-use-surveys,Scientific-use person-level diaries — application required,Confirmed available scientific-use files; application and research organization approval required. 2008–2015 national fieldwork; reference year 2010.,Eurostat HETUS scientific-use page + user-confirmed 17-country list; 2008 HETUS survey guidelines,3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Same round (2010; HETUS national survey 2010); also uses 1965, 1974, 1985, 1998
+2. Same round (2010; HETUS national survey 2010); also uses 1974, 1986, 1999
+3. Same round (2010; HETUS national survey 2010); also uses 1974, 1986, 1999","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+Eurostat HETUS,Germany,Harmonised European Time Use Surveys (HETUS),2008–2015 (HETUS 2010 reference),24-hour time-use diary; fixed 10-minute time slots,Household characteristics; individual demographics and employment; diary-day activities; paid/unpaid work; care; travel.,P1 — core diary,Access through form submission,,Confirmed — source/variables,Submit Eurostat scientific-use application,https://ec.europa.eu/eurostat/web/microdata/collections-research/harmonised-european-time-use-surveys,Scientific-use person-level diaries — application required,Confirmed available scientific-use files; application and research organization approval required. 2008–2015 national fieldwork; reference year 2010.,Eurostat HETUS scientific-use page + user-confirmed 17-country list; 2008 HETUS survey guidelines,3,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025
+3. Bridgman et al. 2018","1. Same round (2012; HETUS national survey 2012); also uses 2001
+2. Same round (2012; HETUS national survey 2012); also uses 2001-02, 2022
+3. Different round: 1965, 1991, 2001","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+3. Ramey (2009) home-production categories; water and fuel count as home production","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1
+3. Checked: authors' data file (Mar 2017), survey-year flags"
+Eurostat HETUS,Greece,Harmonised European Time Use Surveys (HETUS),2008–2015 (HETUS 2010 reference),24-hour time-use diary; fixed 10-minute time slots,Household characteristics; individual demographics and employment; diary-day activities; paid/unpaid work; care; travel.,P1 — core diary,Access through form submission,,Confirmed — source/variables,Submit Eurostat scientific-use application,https://ec.europa.eu/eurostat/web/microdata/collections-research/harmonised-european-time-use-surveys,Scientific-use person-level diaries — application required,Confirmed available scientific-use files; application and research organization approval required. 2008–2015 national fieldwork; reference year 2010.,Eurostat HETUS scientific-use page + user-confirmed 17-country list; 2008 HETUS survey guidelines,2,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025","1. Same round (2013; HETUS national survey 2013-14)
+2. Same round (2013-14; HETUS national survey 2013-14)","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1"
+Eurostat HETUS,Hungary,Harmonised European Time Use Surveys (HETUS),2008–2015 (HETUS 2010 reference),24-hour time-use diary; fixed 10-minute time slots,Household characteristics; individual demographics and employment; diary-day activities; paid/unpaid work; care; travel.,P1 — core diary,Access through form submission,,Confirmed — source/variables,Submit Eurostat scientific-use application,https://ec.europa.eu/eurostat/web/microdata/collections-research/harmonised-european-time-use-surveys,Scientific-use person-level diaries — application required,Confirmed available scientific-use files; application and research organization approval required. 2008–2015 national fieldwork; reference year 2010.,Eurostat HETUS scientific-use page + user-confirmed 17-country list; 2008 HETUS survey guidelines,3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Same round (2010; HETUS national survey 2009-10)
+2. Same round (2009; HETUS national survey 2009-10); also uses 1999
+3. Same round (2009-10; HETUS national survey 2009-10); also uses 1976-77, 1986-87, 1999-00","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+Eurostat HETUS,Italy,Harmonised European Time Use Surveys (HETUS),2008–2015 (HETUS 2010 reference),24-hour time-use diary; fixed 10-minute time slots,Household characteristics; individual demographics and employment; diary-day activities; paid/unpaid work; care; travel.,P1 — core diary,Access through form submission,,Confirmed — source/variables,Submit Eurostat scientific-use application,https://ec.europa.eu/eurostat/web/microdata/collections-research/harmonised-european-time-use-surveys,Scientific-use person-level diaries — application required,Confirmed available scientific-use files; application and research organization approval required. 2008–2015 national fieldwork; reference year 2010.,Eurostat HETUS scientific-use page + user-confirmed 17-country list; 2008 HETUS survey guidelines,3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Same round (2008; HETUS national survey 2008-09); also uses 1979, 1989, 2002
+2. Same round (2008; HETUS national survey 2008-09); also uses 1988, 2002, 2013
+3. Same round (2008-09; HETUS national survey 2008-09); also uses 1988-89, 2002-03, 2013-14","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+Eurostat HETUS,Luxembourg,Harmonised European Time Use Surveys (HETUS),2008–2015 (HETUS 2010 reference),24-hour time-use diary; fixed 10-minute time slots,Household characteristics; individual demographics and employment; diary-day activities; paid/unpaid work; care; travel.,P1 — core diary,Access through form submission,,Confirmed — source/variables,Submit Eurostat scientific-use application,https://ec.europa.eu/eurostat/web/microdata/collections-research/harmonised-european-time-use-surveys,Scientific-use person-level diaries — application required,Confirmed available scientific-use files; application and research organization approval required. 2008–2015 national fieldwork; reference year 2010.,Eurostat HETUS scientific-use page + user-confirmed 17-country list; 2008 HETUS survey guidelines,1,1. Charmes et al. 2025,1. Same round (2014; HETUS national survey 2014),"1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: Charmes et al. 2025, Table 1"
+Eurostat HETUS,Netherlands,Harmonised European Time Use Surveys (HETUS),2008–2015 (HETUS 2010 reference),24-hour time-use diary; fixed 10-minute time slots,Household characteristics; individual demographics and employment; diary-day activities; paid/unpaid work; care; travel.,P1 — core diary,Access through form submission,,Confirmed — source/variables,Submit Eurostat scientific-use application,https://ec.europa.eu/eurostat/web/microdata/collections-research/harmonised-european-time-use-surveys,Scientific-use person-level diaries — application required,Confirmed available scientific-use files; application and research organization approval required. 2008–2015 national fieldwork; reference year 2010.,Eurostat HETUS scientific-use page + user-confirmed 17-country list; 2008 HETUS survey guidelines,3,"1. Charmes et al. 2025
+2. Bridgman et al. 2018
+3. Charmes 2019 (ILO)","1. Same round (2010-11; HETUS national survey 2010-11); also uses 1975, 1980, 1985, 1990, 1995, 2000, 2005-06, 2015-16
+2. Different round: 1975, 1980, 1985, 1990, 1995, 2000, 2005
+3. Different round: 2005","1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+2. Ramey (2009) home-production categories; water and fuel count as home production
+3. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work","1. Checked: Charmes et al. 2025, Table 1
+2. Checked: authors' data file (Mar 2017), survey-year flags
+3. Checked: ILO 2019 report, Table 1"
+Eurostat HETUS,Norway,Harmonised European Time Use Surveys (HETUS),2008–2015 (HETUS 2010 reference),24-hour time-use diary; fixed 10-minute time slots,Household characteristics; individual demographics and employment; diary-day activities; paid/unpaid work; care; travel.,P1 — core diary,Access through form submission,,Confirmed — source/variables,Submit Eurostat scientific-use application,https://ec.europa.eu/eurostat/web/microdata/collections-research/harmonised-european-time-use-surveys,Scientific-use person-level diaries — application required,Confirmed available scientific-use files; application and research organization approval required. 2008–2015 national fieldwork; reference year 2010.,Eurostat HETUS scientific-use page + user-confirmed 17-country list; 2008 HETUS survey guidelines,3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Same round (2010; HETUS national survey 2010); also uses 1970, 1980, 1990, 2000
+2. Same round (2010; HETUS national survey 2010); also uses 1970, 1980, 1990, 2000
+3. Same round (2010; HETUS national survey 2010); also uses 1970, 1980, 1990, 2000, 2023","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+Eurostat HETUS,Poland,Harmonised European Time Use Surveys (HETUS),2008–2015 (HETUS 2010 reference),24-hour time-use diary; fixed 10-minute time slots,Household characteristics; individual demographics and employment; diary-day activities; paid/unpaid work; care; travel.,P1 — core diary,Access through form submission,,Confirmed — source/variables,Submit Eurostat scientific-use application,https://ec.europa.eu/eurostat/web/microdata/collections-research/harmonised-european-time-use-surveys,Scientific-use person-level diaries — application required,Confirmed available scientific-use files; application and research organization approval required. 2008–2015 national fieldwork; reference year 2010.,Eurostat HETUS scientific-use page + user-confirmed 17-country list; 2008 HETUS survey guidelines,3,"1. Charmes et al. 2025
+2. Bridgman et al. 2018
+3. Charmes 2019 (ILO)","1. Same round (2013; HETUS national survey 2013); also uses 1976, 1984, 2003-04, 2023
+2. Different round: 2003
+3. Different round: 2003","1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+2. Ramey (2009) home-production categories; water and fuel count as home production
+3. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work","1. Checked: Charmes et al. 2025, Table 1
+2. Checked: authors' data file (Mar 2017), survey-year flags
+3. Checked: ILO 2019 report, Table 1"
+Eurostat HETUS,Romania,Harmonised European Time Use Surveys (HETUS),2008–2015 (HETUS 2010 reference),24-hour time-use diary; fixed 10-minute time slots,Household characteristics; individual demographics and employment; diary-day activities; paid/unpaid work; care; travel.,P1 — core diary,Access through form submission,,Confirmed — source/variables,Submit Eurostat scientific-use application,https://ec.europa.eu/eurostat/web/microdata/collections-research/harmonised-european-time-use-surveys,Scientific-use person-level diaries — application required,Confirmed available scientific-use files; application and research organization approval required. 2008–2015 national fieldwork; reference year 2010.,Eurostat HETUS scientific-use page + user-confirmed 17-country list; 2008 HETUS survey guidelines,2,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025","1. Same round (2011; HETUS national survey 2011-12)
+2. Same round (2011-12; HETUS national survey 2011-12); also uses 2000","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1"
+Eurostat HETUS,Serbia,Harmonised European Time Use Surveys (HETUS),2008–2015 (HETUS 2010 reference),24-hour time-use diary; fixed 10-minute time slots,Household characteristics; individual demographics and employment; diary-day activities; paid/unpaid work; care; travel.,P1 — core diary,Access through form submission,,Confirmed — source/variables,Submit Eurostat scientific-use application,https://ec.europa.eu/eurostat/web/microdata/collections-research/harmonised-european-time-use-surveys,Scientific-use person-level diaries — application required,Confirmed available scientific-use files; application and research organization approval required. 2008–2015 national fieldwork; reference year 2010.,Eurostat HETUS scientific-use page + user-confirmed 17-country list; 2008 HETUS survey guidelines,2,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025","1. Same round (2010; HETUS national survey 2010-11)
+2. Same round (2010-11; HETUS national survey 2010-11); also uses 2015, 2021-22","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1"
+Eurostat HETUS,Spain,Harmonised European Time Use Surveys (HETUS),2008–2015 (HETUS 2010 reference),24-hour time-use diary; fixed 10-minute time slots,Household characteristics; individual demographics and employment; diary-day activities; paid/unpaid work; care; travel.,P1 — core diary,Access through form submission,,Confirmed — source/variables,Submit Eurostat scientific-use application,https://ec.europa.eu/eurostat/web/microdata/collections-research/harmonised-european-time-use-surveys,Scientific-use person-level diaries — application required,Confirmed available scientific-use files; application and research organization approval required. 2008–2015 national fieldwork; reference year 2010.,Eurostat HETUS scientific-use page + user-confirmed 17-country list; 2008 HETUS survey guidelines,3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Same round (2009; HETUS national survey 2009-10); also uses 1992, 1997, 2002, 2003, 2008
+2. Same round (2009; HETUS national survey 2009-10); also uses 2002
+3. Same round (2009-10; HETUS national survey 2009-10); also uses 2002-03","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+Eurostat HETUS,United Kingdom,Harmonised European Time Use Surveys (HETUS),2008–2015 (HETUS 2010 reference),24-hour time-use diary; fixed 10-minute time slots,Household characteristics; individual demographics and employment; diary-day activities; paid/unpaid work; care; travel.,P1 — core diary,Access through form submission,,Confirmed — source/variables,Submit Eurostat scientific-use application,https://ec.europa.eu/eurostat/web/microdata/collections-research/harmonised-european-time-use-surveys,Scientific-use person-level diaries — application required,Confirmed available scientific-use files; application and research organization approval required. 2008–2015 national fieldwork; reference year 2010.,Eurostat HETUS scientific-use page + user-confirmed 17-country list; 2008 HETUS survey guidelines,4,"1. Charmes 2019 (ILO)
+2. UN Women 2026
+3. Charmes et al. 2025
+4. Bridgman et al. 2018","1. Same round (2015; HETUS national survey 2015); also uses 2000, 2005
+2. Same round (2014-15; HETUS national survey 2015)
+3. Same round (2015; HETUS national survey 2015); also uses 2000, 2005, 2020-23
+4. Different round: 1961, 1974, 1983, 1987, 1995, 2000, 2005","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Recode into 10 major categories broadly aligned with ICATUS (ICATUS 2016 for the Women Count surveys)
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+4. Ramey (2009) home-production categories; water and fuel count as home production","1. Checked: ILO 2019 report, Table 1
+2. Checked: UN Women 2026 report, Table 1 and Annex 1; companion guidelines p.37
+3. Checked: Charmes et al. 2025, Table 1
+4. Checked: authors' data file (Mar 2017), survey-year flags"
+World Bank / WAEMU EHCVM,Benin,Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM-2),2021–2022,Past 7 days: selected unpaid activity hours; NOT a full 24-hour diary,"Unpaid cooking, laundry, care, water/firewood, schoolwork; labor participation, job search, work availability, reservation wages",P1 — core diary,Access through form submission,,Confirmed — source/variables,Register with WB; download s04a; confirm hours fields,https://microdata.worldbank.org/catalog/6272,Survey microdata: catalog confirmed; actual download not tested,CONFIRMED survey and relevant Section 4A labor/time-use recall; catalog public-use files; free account may be required. Individual data download not yet tested.,World Bank Microdata Library EHCVM 2021–2022 catalog; Section 4A data dictionary,2,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025","1. Different source: TUS 1998; TUS 2015
+2. Different source: TUS 1998; TUS 2015","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1"
+World Bank / WAEMU EHCVM,Burkina Faso,Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM-2),2021–2022,Past 7 days: selected unpaid activity hours; NOT a full 24-hour diary,"Unpaid cooking, laundry, care, water/firewood, schoolwork; labor participation, job search, work availability, reservation wages",P1 — core diary,Access through form submission,,Confirmed — source/variables,Register with WB; download s04a; confirm hours fields,https://microdata.worldbank.org/catalog/6277,Survey microdata: catalog confirmed; actual download not tested,CONFIRMED survey and relevant Section 4A labor/time-use recall; catalog public-use files; free account may be required. Individual data download not yet tested.,World Bank Microdata Library EHCVM 2021–2022 catalog; Section 4A data dictionary,1,1. Charmes et al. 2025,1. Different source: TUS 2018,"1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: Charmes et al. 2025, Table 1"
+World Bank / WAEMU EHCVM,Côte d'Ivoire,Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM-2),2021–2022,Past 7 days: selected unpaid activity hours; NOT a full 24-hour diary,"Unpaid cooking, laundry, care, water/firewood, schoolwork; labor participation, job search, work availability, reservation wages",P1 — core diary,Access through form submission,,Confirmed — source/variables,Register with WB; download s04a; confirm hours fields,https://microdata.worldbank.org/catalog/6273,Survey microdata: catalog confirmed; actual download not tested,CONFIRMED survey and relevant Section 4A labor/time-use recall; catalog public-use files; free account may be required. Individual data download not yet tested.,World Bank Microdata Library EHCVM 2021–2022 catalog; Section 4A data dictionary,0,None found in our 19-paper set,,,
+World Bank / WAEMU EHCVM,Guinea-Bissau,Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM-2),2021–2022,Past 7 days: selected unpaid activity hours; NOT a full 24-hour diary,"Unpaid cooking, laundry, care, water/firewood, schoolwork; labor participation, job search, work availability, reservation wages",P1 — core diary,Access through form submission,,Confirmed — source/variables,Register with WB; download s04a; confirm hours fields,https://microdata.worldbank.org/catalog/6274,Survey microdata: catalog confirmed; actual download not tested,CONFIRMED survey and relevant Section 4A labor/time-use recall; catalog public-use files; free account may be required. Individual data download not yet tested.,World Bank Microdata Library EHCVM 2021–2022 catalog; Section 4A data dictionary,0,None found in our 19-paper set,,,
+World Bank / WAEMU EHCVM,Mali,Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM-2),2021–2022,Past 7 days: selected unpaid activity hours; NOT a full 24-hour diary,"Unpaid cooking, laundry, care, water/firewood, schoolwork; labor participation, job search, work availability, reservation wages",P1 — core diary,Access through form submission,,Confirmed — source/variables,Register with WB; download s04a; confirm hours fields,https://microdata.worldbank.org/catalog/6275,Survey microdata: catalog confirmed; actual download not tested,CONFIRMED survey and relevant Section 4A labor/time-use recall; catalog public-use files; free account may be required. Individual data download not yet tested.,World Bank Microdata Library EHCVM 2021–2022 catalog; Section 4A data dictionary,2,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025","1. Different source: TUS 2008
+2. Different source: TUS 2008","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1"
+World Bank / WAEMU EHCVM,Niger,Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM-2),2021–2022,Past 7 days: selected unpaid activity hours; NOT a full 24-hour diary,"Unpaid cooking, laundry, care, water/firewood, schoolwork; labor participation, job search, work availability, reservation wages",P1 — core diary,Access through form submission,,Confirmed — source/variables,Register with WB; download s04a; confirm hours fields,https://microdata.worldbank.org/catalog/6276,Survey microdata: catalog confirmed; actual download not tested,CONFIRMED survey and relevant Section 4A labor/time-use recall; catalog public-use files; free account may be required. Individual data download not yet tested.,World Bank Microdata Library EHCVM 2021–2022 catalog; Section 4A data dictionary,0,None found in our 19-paper set,,,
+World Bank / WAEMU EHCVM,Senegal,Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM-2),2021–2022,Past 7 days: selected unpaid activity hours; NOT a full 24-hour diary,"Unpaid cooking, laundry, care, water/firewood, schoolwork; labor participation, job search, work availability, reservation wages",P1 — core diary,Access through form submission,,Confirmed — source/variables,Register with WB; download s04a; confirm hours fields,https://microdata.worldbank.org/catalog/6278,Survey microdata: catalog confirmed; actual download not tested,CONFIRMED survey and relevant Section 4A labor/time-use recall; catalog public-use files; free account may be required. Individual data download not yet tested.,World Bank Microdata Library EHCVM 2021–2022 catalog; Section 4A data dictionary,2,"1. UN Women 2026
+2. Charmes et al. 2025","1. Different source: ENETS 2021-22
+2. Different source: TUS 2021","1. Recode into 10 major categories broadly aligned with ICATUS (ICATUS 2016 for the Women Count surveys)
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: UN Women 2026 report, Table 1 and Annex 1; companion guidelines p.37
+2. Checked: Charmes et al. 2025, Table 1"
+World Bank / WAEMU EHCVM,Togo,Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM-2),2021–2022,Past 7 days: selected unpaid activity hours; NOT a full 24-hour diary,"Unpaid cooking, laundry, care, water/firewood, schoolwork; labor participation, job search, work availability, reservation wages",P1 — core diary,Access through form submission,,Confirmed — source/variables,Register with WB; download s04a; confirm hours fields,https://microdata.worldbank.org/catalog/6279,Survey microdata: catalog confirmed; actual download not tested,CONFIRMED survey and relevant Section 4A labor/time-use recall; catalog public-use files; free account may be required. Individual data download not yet tested.,World Bank Microdata Library EHCVM 2021–2022 catalog; Section 4A data dictionary,0,None found in our 19-paper set,,,
+World Bank LSMS & household panels,Malawi,Fifth Integrated Household Survey (IHS5),2019–2020,Selected time-use and labor recall; full-day diary not established,time use; labor; farm/nonfarm activities; household consumption; shocks,P2 — verify module,Access through form submission,,Confirmed — source/variables,Create account/apply; test microdata download,https://microdata.worldbank.org/catalog/3818,Individual/household survey microdata (access requirements to verify),Catalog confirmed; Retain for longitudinal comparison; newer IHS6 / IHPS-V 2024–25 already tracked. Login/download terms must still be checked.,World Bank Microdata Library catalog 3818; reviewed 2026-11-12,0,None found in our 19-paper set,,,
+World Bank LSMS & household panels,Nigeria,"General Household Survey Panel, Wave 5",2023–2024,Time-use module; precise diary vs recall instrument to verify,time use; labor; childcare; work activities; household enterprises; farming,P2 — verify module,Access through form submission,,Confirmed — source/variables,Create account/apply; test microdata download,https://microdata.worldbank.org/catalog/6410,Individual/household survey microdata (access requirements to verify),Catalog confirmed; Recent nationally representative Wave 5. Login/download terms must still be checked.,World Bank Microdata Library catalog 6410; reviewed 2026-11-12,1,1. Charmes et al. 2025,1. Different source: TUS 2024-25,"1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: Charmes et al. 2025, Table 1"
+World Bank LSMS & household panels,Malawi,Integrated Household Panel Survey 2024 (IHPS-V),2024–2025,Selected activity time-use recall; not confirmed full-day diary,time use; paid work; domestic activities; agriculture; household welfare,P2 — verify module,Access through form submission,,Confirmed — source/variables,Create account/apply; test microdata download,https://microdata.worldbank.org/catalog/8520,Individual/household survey microdata (access requirements to verify),"Catalog confirmed; Recent 2024–25 panel, useful for transitions. Login/download terms must still be checked.",World Bank Microdata Library catalog 8520; reviewed 2026-11-12,0,None found in our 19-paper set,,,
+World Bank LSMS & household panels,Iraq,Iraq Household Socio-Economic Survey (IHSES-II) 2012,2012–2013,Time-use questionnaire module; diary not verified,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Access through form submission,,Partially verified,Create account/apply; test microdata download,https://microdata.worldbank.org/catalog/2334,Survey microdata candidate — access/variables not fully audited,World Bank microdata catalog; download terms / registration should be checked.,Previously indexed; variable themes are provisional,3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Different source: TUS 2008; TUS 2012
+2. Different source: TUS 2007
+3. Different source: TUS 2007","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+World Bank LSMS & household panels,Cambodia,Living Standards Measurement Study–Plus (LSMS+),2019–2020,24-hour diary/recall in 15-minute slots; secondary activities,paid work; own-use production; childcare; unpaid work; household assets,P1 — core diary,Access through form submission,,Confirmed — source/variables,Create account/apply; test microdata download,https://microdata.worldbank.org/catalog/4045,Individual/household survey microdata (access requirements to verify),Catalog confirmed; Highest time-use suitability; original catalog 4045. Login/download terms must still be checked.,World Bank Microdata Library catalog 4045; reviewed 2026-11-12,2,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025","1. Different source: TUS 2004
+2. Different source: TUS 2004; TUS 2019","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1"
+World Bank LSMS & household panels,Ethiopia,"Socio-Economic Panel Survey (ESPS), Wave 5",2021–2022,Time-use module; exact recall instrument to verify,labor and time use; individual employment; enterprises; assets; agriculture,P2 — verify module,Access through form submission,,Confirmed — source/variables,Create account/apply; test microdata download,https://microdata.worldbank.org/catalog/6161,Individual/household survey microdata (access requirements to verify),Catalog confirmed; More recent than 2018–19 ESS; prioritize. Login/download terms must still be checked.,World Bank Microdata Library catalog 6161; reviewed 2026-11-12,2,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025","1. Different source: TUS 2013
+2. Different source: TUS 2013","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1"
+World Bank LSMS & household panels,Ghana,Socioeconomic Panel Survey,2009–2010,Time-use questions; recall structure not verified,employment; time use; household expenditure; education; health; psychosocial characteristics,P2 — verify module,Access through form submission,,Confirmed — source/variables,Create account/apply; test microdata download,https://microdata.worldbank.org/catalog/2534,Individual/household survey microdata (access requirements to verify),"Catalog confirmed; Older, but meaningful historical time-use evidence. Login/download terms must still be checked.",World Bank Microdata Library catalog 2534; reviewed 2026-11-12,4,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Dinkelman & Ngai 2022
+4. Charmes et al. 2025","1. Different source: TUS 2009
+2. Different source: TUS 2009
+3. Different source: GTUS 2009 (GSS, restricted)
+4. Different source: TUS 2009","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Own market/home recode (six home-production groups); water and fuel count as home production
+4. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: paper, data section
+4. Checked: Charmes et al. 2025, Table 1"
+World Bank LSMS & household panels,Ethiopia,"Socioeconomic Survey (ESS), Wave 4",2018–2019,Selected activity/yesterday and working-hours recall; not a verified full-day diary,employment; unpaid activities; water/fuel collection; farm labor; household welfare,P2 — verify module,Access through form submission,,Confirmed — source/variables,Create account/apply; test microdata download,https://microdata.worldbank.org/catalog/3823,Individual/household survey microdata (access requirements to verify),Catalog confirmed; Historical comparison wave; 2021–22 Wave 5 also added. Login/download terms must still be checked.,World Bank Microdata Library catalog 3823; reviewed 2026-11-12,2,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025","1. Different source: TUS 2013
+2. Different source: TUS 2013","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1"
+World Bank LSMS & household panels,Malawi,World Bank Sixth Integrated Household Survey (IHS6),2024–2025,Selected yesterday hours + weekly and annual work recall; NOT full-day diary,water/fuel collection; unpaid services; employment; farming; household composition,P2 — verify module,Access through form submission,,Partially verified,Create account/apply; test microdata download,https://microdata.worldbank.org/catalog/8507,Survey microdata candidate — access/variables not fully audited,Login/data file access to verify; module hh_mod_e confirmed.,"WB catalog 8507, dictionary hh_mod_e",0,None found in our 19-paper set,,,
+World Bank labor-measurement experiment,El Salvador,Methodological Innovations for Measuring Informality — Survey Experiment,2022,24-hour activity recall (episode-level resolution to verify),24-hour recall; employment; informality; norms; skills; aspirations; job choice,P1 — core diary,Access through form submission,,Confirmed — source/variables,Create account/apply; test microdata download,https://microdata.worldbank.org/catalog/8575,Individual/household survey microdata (access requirements to verify),Catalog confirmed; Strong method source; NOT nationally representative; 2 departments only. Login/download terms must still be checked.,World Bank Microdata Library catalog 8575; reviewed 2026-11-12,2,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025","1. Different source: TUS 2010
+2. Different source: TUS 2010; TUS 2017; TUS 2022","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1"
+CTUR / UK Data Service,United Kingdom,CTUR UK Time Use Survey 6-wave sequence (UKDS 8741),2016–2021,24-hour time diary / multiple waves,paid work; unpaid household work; care; other activities (specific variables not audited),P1 — core diary,Access through form submission,,Partially verified,Create account/apply; test microdata download,https://datacatalogue.ukdataservice.ac.uk/studies/study/8741#details,Person-level diary microdata — verify files/access,UK Data Service registration required; commercial use may need additional approval.,Previously indexed; variable themes are provisional,4,"1. Charmes et al. 2025
+2. Bridgman et al. 2018
+3. Charmes 2019 (ILO)
+4. UN Women 2026","1. Same round (2020-23); also uses 2000, 2005, 2015
+2. Different round: 1961, 1974, 1983, 1987, 1995, 2000, 2005
+3. Different round: 2000, 2005, 2015
+4. Different round: 2014-15","1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+2. Ramey (2009) home-production categories; water and fuel count as home production
+3. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+4. Recode into 10 major categories broadly aligned with ICATUS (ICATUS 2016 for the Women Count surveys)","1. Checked: Charmes et al. 2025, Table 1
+2. Checked: authors' data file (Mar 2017), survey-year flags
+3. Checked: ILO 2019 report, Table 1
+4. Checked: UN Women 2026 report, Table 1 and Annex 1; companion guidelines p.37"
+National time-use surveys,Uruguay,Encuesta de Uso del Tiempo y Trabajo No Remunerado 2021,2021,Time-use activity recall; method to verify,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Open data,,Partially verified,Test download; inspect codebook,https://www4.ine.gub.uy/Anda5/index.php/catalog/732,Survey microdata candidate — access/variables not fully audited,Official INE catalog has Get Microdata and terms; download pathway may require acknowledgement.,Previously indexed; variable themes are provisional,3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Different round: 2007
+2. Different round: 2007, 2013
+3. Different round: 2007, 2013, 2022","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+National time-use surveys,Argentina,Encuesta Nacional de Uso del Tiempo (ENUT),2021,Time-use survey; diary vs activity-list recall to verify,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Open data,,Partially verified,Test download; inspect codebook,https://www.indec.gob.ar/indec/web/Institucional-Indec-BasesDeDatos-9,Survey microdata candidate — access/variables not fully audited,UN Women 2026 lists free microdata.,Previously indexed; variable themes are provisional,3,"1. UN Women 2026
+2. Charmes et al. 2025
+3. Charmes 2019 (ILO)","1. Same round (2021)
+2. Same round (2021); also uses 2005
+3. Different round: 2005","1. Recode into 10 major categories broadly aligned with ICATUS (ICATUS 2016 for the Women Count surveys)
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+3. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work","1. Checked: UN Women 2026 report, Table 1 and Annex 1; companion guidelines p.37
+2. Checked: Charmes et al. 2025, Table 1
+3. Checked: ILO 2019 report, Table 1"
+National time-use surveys,Colombia,Encuesta Nacional de Uso del Tiempo (ENUT),2020–2021,Activity-list recall for reference day; not established as complete episode diary,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Open data,,Partially verified,Test download; inspect codebook,https://microdatos.dane.gov.co/index.php/catalog/729,Survey microdata candidate — access/variables not fully audited,Historical 2020–21 ENUT; a new 2024–25 release is separately included.,Previously indexed; variable themes are provisional,4,"1. UN Women 2026
+2. Charmes et al. 2025
+3. Bridgman et al. 2018
+4. Charmes 2019 (ILO)","1. Same round (2020-21)
+2. Same round (2020-21); also uses 2012-13, 2016-17
+3. Different round: 2012
+4. Different round: 2012","1. Recode into 10 major categories broadly aligned with ICATUS (ICATUS 2016 for the Women Count surveys)
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+3. Ramey (2009) home-production categories; water and fuel count as home production
+4. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work","1. Checked: UN Women 2026 report, Table 1 and Annex 1; companion guidelines p.37
+2. Checked: Charmes et al. 2025, Table 1
+3. Checked: authors' data file (Mar 2017), survey-year flags
+4. Checked: ILO 2019 report, Table 1"
+National time-use surveys,Peru,Encuesta Nacional de Uso del Tiempo (ENUT) 2024,2024,Time-use activity questionnaire; verify diary versus stylized recall,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Open data,,Partially verified,Test download; inspect codebook,https://proyectos.inei.gob.pe/microdatos/index.htm,Survey microdata candidate — access/variables not fully audited,2024 survey confirmed; select ENUT 2024 in INEI microdata portal; verify files and module availability.,Previously indexed; variable themes are provisional,2,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025","1. Different round: 2010
+2. Different round: 2010","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1"
+National time-use surveys,Colombia,Encuesta Nacional de Uso del Tiempo (ENUT) 2024–2025,2024–2025,Activity-list reference-day recall; full episode diary not established,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Open data,,Partially verified,Test download; inspect codebook,https://microdatos.dane.gov.co/index.php/catalog/910,Survey microdata candidate — access/variables not fully audited,2026 official ANDA microdata catalog; publicly listed anonymized files.,Previously indexed; variable themes are provisional,4,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. UN Women 2026
+4. Charmes et al. 2025","1. Different round: 2012
+2. Different round: 2012
+3. Different round: 2020-21
+4. Different round: 2012-13, 2016-17, 2020-21","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Recode into 10 major categories broadly aligned with ICATUS (ICATUS 2016 for the Women Count surveys)
+4. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: UN Women 2026 report, Table 1 and Annex 1; companion guidelines p.37
+4. Checked: Charmes et al. 2025, Table 1"
+National time-use surveys,Mexico,Encuesta Nacional sobre Uso del Tiempo (ENUT),2024,Past-week stylized activity recall (Mon–Fri vs weekend); NOT 24-hour diary,paid work; unpaid household work; care; other activities (specific variables not audited),P1 — core diary,Open data,,Partially verified,Test download; inspect codebook,https://www.inegi.org.mx/programas/enut/2024/#microdatos,Person-level diary microdata — verify files/access,Weekly activity-list questionnaire; do not classify as 24-hour diary.,Previously indexed; variable themes are provisional,3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Different round: 1996, 2002, 2009
+2. Different round: 2002, 2009, 2014
+3. Different round: 2002, 2009, 2014, 2019","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+National time-use surveys,Morocco,Enquête Nationale sur l'Emploi du Temps,2011–2012,Time-use survey; diary vs activity-list recall to verify,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Open data,,Partially verified,Test download; inspect codebook,https://www.hcp.ma/s/?tag=Enqu%C3%AAte+nationale+sur+l%27emploi+du+temps,Survey microdata candidate — access/variables not fully audited,UN Women 2026 lists a free source; verify downloadable microdata.,Previously indexed; variable themes are provisional,4,"1. Charmes 2019 (ILO)
+2. UN Women 2026
+3. Dinkelman & Ngai 2022
+4. Charmes et al. 2025","1. Same round (2011)
+2. Same round (2011-12)
+3. Same round (2011-12) [ENET 2011-12 (HCP)]
+4. Same round (2011-12)","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Recode into 10 major categories broadly aligned with ICATUS (ICATUS 2016 for the Women Count surveys)
+3. Own market/home recode (six home-production groups); water and fuel count as home production
+4. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: ILO 2019 report, Table 1
+2. Checked: UN Women 2026 report, Table 1 and Annex 1; companion guidelines p.37
+3. Checked: paper, data section
+4. Checked: Charmes et al. 2025, Table 1"
+National time-use surveys,Senegal,Enquête Nationale sur l'Emploi du Temps,2022,Time-use survey; diary vs activity-list recall to verify,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Open data,,Partially verified,Test download; inspect codebook,https://anads.ansd.sn/index.php/catalog/249,Survey microdata candidate — access/variables not fully audited,UN Women 2026 reports free national microdata.,Previously indexed; variable themes are provisional,2,"1. UN Women 2026
+2. Charmes et al. 2025","1. Same round (2021-22)
+2. Same survey (ENETS); Charmes lists it as 2021, UN Women as 2021-22","1. Recode into 10 major categories broadly aligned with ICATUS (ICATUS 2016 for the Women Count surveys)
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: UN Women 2026 report, Table 1 and Annex 1; companion guidelines p.37
+2. Checked: Charmes et al. 2025, Table 1"
+National time-use surveys,Ghana,Ghana Time Use Survey (GTUS) 2009,2009,24-hour time diary (household and individual files),paid work; unpaid household work; care; other activities (specific variables not audited),P1 — core diary,Access through form submission,,Partially verified,Create account/apply; test microdata download,https://www.microdata.statsghana.gov.gh/index.php/catalog/53,Person-level diary microdata — verify files/access,Official Ghana Statistical Service microdata catalog; paper reported national archive application.,Previously indexed; variable themes are provisional,4,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Dinkelman & Ngai 2022
+4. Charmes et al. 2025","1. Same round (2009)
+2. Same round (2009)
+3. Same round (2009) [GTUS 2009 (GSS, restricted)]
+4. Same round (2009)","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Own market/home recode (six home-production groups); water and fuel count as home production
+4. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: paper, data section
+4. Checked: Charmes et al. 2025, Table 1"
+National time-use surveys,Kenya,Kenya Time Use Survey (KTUS),2021,24-hour retrospective time diary; main and simultaneous activities,paid work; unpaid household work; care; other activities (specific variables not audited),P1 — core diary,Open data,,Partially verified,Test download; inspect codebook,https://statistics.knbs.or.ke/nada/index.php/catalog/127,Person-level diary microdata — verify files/access,KNBS public-use catalogue; download path may require portal login.,Previously indexed; variable themes are provisional,2,"1. UN Women 2026
+2. Charmes et al. 2025","1. Same round (2021)
+2. Same round (2021)","1. Recode into 10 major categories broadly aligned with ICATUS (ICATUS 2016 for the Women Count surveys)
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: UN Women 2026 report, Table 1 and Annex 1; companion guidelines p.37
+2. Checked: Charmes et al. 2025, Table 1"
+National time-use surveys,China,National Time Use Survey 2024,2024,24-hour light diary; 15-minute intervals,employment; unpaid care; location; ICT; household work,P1 — core diary,Contact individually,,Listed — access not tested,Identify national custodian; email for person-level files,https://www.stats.gov.cn/english/,Person-level diary microdata — verify files/access,ADB reports national 2024 survey; public person-level file not confirmed.,"ADB (2026), Appendix 1",2,"1. Charmes et al. 2025
+2. Charmes 2019 (ILO)","1. Same round (2024); also uses 2008, 2018
+2. Different round: 2008","1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work","1. Checked: Charmes et al. 2025, Table 1
+2. Checked: ILO 2019 report, Table 1"
+National time-use surveys,Pakistan,Pakistan Time Use Survey 2007,2007,24-hour time diary (30-minute intervals),paid work; unpaid household work; care; other activities (specific variables not audited),P1 — core diary,Contact individually,,Partially verified,Identify national custodian; email for person-level files,https://unstats.un.org/unsd/demographic/sconcerns/tuse/profile.aspx?id=127,Person-level diary microdata — verify files/access,UNSD confirms survey design; current public microdata portal not verified.,Previously indexed; variable themes are provisional,4,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Gottlieb et al. 2024
+4. Charmes et al. 2025","1. Same round (2007)
+2. Same round (2007)
+3. Same round (2007) [TUS 2007]
+4. Same round (2007)","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. ICATUS 2016 divisions: market = 1+2 (incl. water, fuel, own-use farming), domestic = 3, care = 4+5
+4. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Partly checked: IZA DP 16896 text; full survey list is in an appendix table I could not read
+4. Checked: Charmes et al. 2025, Table 1"
+National time-use surveys,Bulgaria,Recent national time-use survey (check national microdata),2020,Time-use survey; diary vs activity-list recall to verify,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Contact individually,,Lead — verify survey/files,Identify national custodian; email for person-level files,https://www.oecd.org/en/data/datasets/time-use-database.html,Survey microdata candidate — access/variables not fully audited,"OECD confirms survey year, but this is an aggregate portal, NOT a microdata download link. Ask national NSO.",Previously indexed; variable themes are provisional,2,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025","1. Different round: 2009
+2. Different round: 2001-02, 2009-10, 2022-23","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1"
+National time-use surveys,Croatia,Recent national time-use survey (check national microdata),2022–2023,Time-use survey; diary vs activity-list recall to verify,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Contact individually,,Lead — verify survey/files,Identify national custodian; email for person-level files,https://podaci.dzs.hr/2024/en/77492,Survey microdata candidate — access/variables not fully audited,2022/23 national survey documented; ask CBS for individual diaries.,Previously indexed; variable themes are provisional,1,1. Charmes et al. 2025,1. Same round (2022-23),"1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: Charmes et al. 2025, Table 1"
+National time-use surveys,Estonia,Recent national time-use survey (check national microdata),2019–2021,Time-use survey; diary vs activity-list recall to verify,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Contact individually,,Lead — verify survey/files,Identify national custodian; email for person-level files,https://stat.ee/en/find-statistics/statistics-theme/well-being/time-use,Survey microdata candidate — access/variables not fully audited,2019–21 official statistics; request unit records from Statistics Estonia.,Previously indexed; variable themes are provisional,3,"1. Charmes et al. 2025
+2. Bridgman et al. 2018
+3. Charmes 2019 (ILO)","1. Same round (2019-21); also uses 1999-00, 2009-10
+2. Different round: 2000, 2010
+3. Different round: 1999, 2009","1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+2. Ramey (2009) home-production categories; water and fuel count as home production
+3. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work","1. Checked: Charmes et al. 2025, Table 1
+2. Checked: authors' data file (Mar 2017), survey-year flags
+3. Checked: ILO 2019 report, Table 1"
+National time-use surveys,Finland,Recent national time-use survey (check national microdata),2020–2021,Time-use survey; diary vs activity-list recall to verify,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Contact individually,,Lead — verify survey/files,Identify national custodian; email for person-level files,https://stat.fi/en/statistics/akay,Survey microdata candidate — access/variables not fully audited,Official survey data/contact; request access to 2020/21 person-level records.,Previously indexed; variable themes are provisional,3,"1. Charmes et al. 2025
+2. Bridgman et al. 2018
+3. Charmes 2019 (ILO)","1. Same round (2020-21); also uses 1979, 1987-88, 1999-00, 2009-10
+2. Different round: 1979, 1987, 1999, 2009
+3. Different round: 1979, 1987, 1999, 2009","1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+2. Ramey (2009) home-production categories; water and fuel count as home production
+3. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work","1. Checked: Charmes et al. 2025, Table 1
+2. Checked: authors' data file (Mar 2017), survey-year flags
+3. Checked: ILO 2019 report, Table 1"
+National time-use surveys,Germany,Recent national time-use survey (check national microdata),2022,Time-use survey; diary vs activity-list recall to verify,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Access through form submission,,Lead — verify survey/files,Create account/apply; test microdata download,https://www.destatis.de/EN/Themes/Society-Environment/Income-Consumption-Living-Conditions/Time-Use/_node.html,Survey microdata candidate — access/variables not fully audited,Microdata available via Destatis Research Data Centre; researcher application and/or paid file.,Previously indexed; variable themes are provisional,3,"1. Charmes et al. 2025
+2. Bridgman et al. 2018
+3. Charmes 2019 (ILO)","1. Same round (2022); also uses 2001-02, 2012
+2. Different round: 1965, 1991, 2001
+3. Different round: 2001, 2012","1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+2. Ramey (2009) home-production categories; water and fuel count as home production
+3. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work","1. Checked: Charmes et al. 2025, Table 1
+2. Checked: authors' data file (Mar 2017), survey-year flags
+3. Checked: ILO 2019 report, Table 1"
+National time-use surveys,Norway,Recent national time-use survey (check national microdata),2022,Time-use survey; diary vs activity-list recall to verify,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Contact individually,,Lead — verify survey/files,Identify national custodian; email for person-level files,https://www.ssb.no/en/statbank1/list/tidsbruk,Survey microdata candidate — access/variables not fully audited,2022 official tables; ask SSB about individual microdata.,Previously indexed; variable themes are provisional,3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Different round: 1970, 1980, 1990, 2000, 2010
+2. Different round: 1970, 1980, 1990, 2000, 2010
+3. Different round: 1970, 1980, 1990, 2000, 2010, 2023","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+National time-use surveys,Poland,Recent national time-use survey (check national microdata),2023,Time-use survey; diary vs activity-list recall to verify,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Contact individually,,Lead — verify survey/files,Identify national custodian; email for person-level files,https://stat.gov.pl/en/topics/living-conditions/living-conditions/time-use-survey-in-2023%2C17%2C1.html,Survey microdata candidate — access/variables not fully audited,2023 survey report and tables public; request individual diaries from Statistics Poland.,Previously indexed; variable themes are provisional,3,"1. Charmes et al. 2025
+2. Bridgman et al. 2018
+3. Charmes 2019 (ILO)","1. Same round (2023); also uses 1976, 1984, 2003-04, 2013
+2. Different round: 2003
+3. Different round: 2003","1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+2. Ramey (2009) home-production categories; water and fuel count as home production
+3. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work","1. Checked: Charmes et al. 2025, Table 1
+2. Checked: authors' data file (Mar 2017), survey-year flags
+3. Checked: ILO 2019 report, Table 1"
+National time-use surveys,Japan,Survey on Time Use and Leisure Activities,2021,Time-diary / activity-list survey (method varies by instrument A/B),paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Contact individually,,Partially verified,Identify national custodian; email for person-level files,https://www.stat.go.jp/english/data/shakai/index.html,Survey microdata candidate — access/variables not fully audited,2021 survey published; microdata access requires inquiry/verification.,Previously indexed; variable themes are provisional,3,"1. Charmes et al. 2025
+2. Bridgman et al. 2018
+3. Charmes 2019 (ILO)","1. Same round (2021); also uses 1976, 1981, 1986, 1991, 1996, 2001, 2006, 2011, 2016
+2. Different round: 1976, 1981, 1986, 1991, 1996, 2001, 2006, 2011
+3. Different round: 2001, 2006, 2011, 2016","1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+2. Ramey (2009) home-production categories; water and fuel count as home production
+3. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work","1. Checked: Charmes et al. 2025, Table 1
+2. Checked: authors' data file (Mar 2017), survey-year flags
+3. Checked: ILO 2019 report, Table 1"
+National time-use surveys,Georgia,Time Use Survey,2020–2021,Time-use survey; diary vs activity-list recall to verify,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Open data,,Partially verified,Test download; inspect codebook,https://www.geostat.ge/en/modules/categories/858/database,Survey microdata candidate — access/variables not fully audited,UN Women 2026 lists free microdata.,Previously indexed; variable themes are provisional,2,"1. UN Women 2026
+2. Charmes et al. 2025","1. Same round (2020-21)
+2. Same round (2021)","1. Recode into 10 major categories broadly aligned with ICATUS (ICATUS 2016 for the Women Count surveys)
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: UN Women 2026 report, Table 1 and Annex 1; companion guidelines p.37
+2. Checked: Charmes et al. 2025, Table 1"
+National time-use surveys,Mongolia,Time Use Survey,2019,Time-use survey; diary vs activity-list recall to verify,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Open data,,Partially verified,Test download; inspect codebook,https://microdata.nso.mn/en/surveydetail/50,Survey microdata candidate — access/variables not fully audited,UN Women 2026 lists free microdata.,Previously indexed; variable themes are provisional,3,"1. UN Women 2026
+2. Charmes et al. 2025
+3. Charmes 2019 (ILO)","1. Same round (2019)
+2. Same round (2019); also uses 2007, 2011, 2015, 2023
+3. Different round: 2007, 2011","1. Recode into 10 major categories broadly aligned with ICATUS (ICATUS 2016 for the Women Count surveys)
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+3. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work","1. Checked: UN Women 2026 report, Table 1 and Annex 1; companion guidelines p.37
+2. Checked: Charmes et al. 2025, Table 1
+3. Checked: ILO 2019 report, Table 1"
+National time-use surveys,South Korea,Time Use Survey,2024,Time-use survey; diary vs activity-list recall to verify,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Contact individually,,Partially verified,Identify national custodian; email for person-level files,https://mods.go.kr/board.es?act=view&bid=220&list_no=437764&mid=a10301060400&ref_bid=&tag=,Survey microdata candidate — access/variables not fully audited,2024 survey verified; direct microdata access not verified—ask KOSTAT.,Previously indexed; variable themes are provisional,3,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Charmes et al. 2025","1. Different round: 1981, 1985, 1990, 1995, 2000, 2005, 2010
+2. Different round: 1999, 2004, 2009, 2014
+3. Different round: 1999, 2004, 2009, 2014, 2019","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Checked: Charmes et al. 2025, Table 1"
+National time-use surveys,Viet Nam,Time Use Survey,2022,Time-use survey; diary vs activity-list recall to verify,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Open data,,Partially verified,Test download; inspect codebook,https://microdata.worldbank.org/index.php/catalog/5844,Survey microdata candidate — access/variables not fully audited,UN Women 2026 lists this microdata source as free.,Previously indexed; variable themes are provisional,2,"1. UN Women 2026
+2. Charmes et al. 2025","1. Same round (2022)
+2. Same round (2022)","1. Recode into 10 major categories broadly aligned with ICATUS (ICATUS 2016 for the Women Count surveys)
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: UN Women 2026 report, Table 1 and Annex 1; companion guidelines p.37
+2. Checked: Charmes et al. 2025, Table 1"
+National time-use surveys,Australia,Time Use Survey (TUS),2024,Time-use survey; diary vs activity-list recall to verify,paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Access through form submission,,Partially verified,Create account/apply; test microdata download,https://www.abs.gov.au/statistics/microdata-tablebuilder/available-microdata-tablebuilder/time-use,Survey microdata candidate — access/variables not fully audited,ABS registration / approved microdata service; not the 2020-21 release.,Previously indexed; variable themes are provisional,3,"1. Charmes et al. 2025
+2. Bridgman et al. 2018
+3. Charmes 2019 (ILO)","1. Same round (2024); also uses 1992, 1997, 2006, 2020-21
+2. Different round: 1974, 1992, 1997, 2006
+3. Different round: 1992, 1997, 2006","1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+2. Ramey (2009) home-production categories; water and fuel count as home production
+3. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work","1. Checked: Charmes et al. 2025, Table 1
+2. Checked: authors' data file (Mar 2017), survey-year flags
+3. Checked: ILO 2019 report, Table 1"
+National time-use surveys,Bangladesh,Time Use Survey (TUS),2021,24-hour reference-day activity recall; diary microdata access unconfirmed,paid work; unpaid household work; care; other activities (specific variables not audited),P1 — core diary,Contact individually,,Partially verified,Identify national custodian; email for person-level files,https://data.unwomen.org/publications/time-use-and-social-inequality-gendered-perspective,Person-level diary microdata — verify files/access,Survey report confirmed; public individual-level microdata route not verified.,Previously indexed; variable themes are provisional,4,"1. UN Women 2026
+2. Charmes et al. 2025
+3. Bridgman et al. 2018
+4. Seymour et al. 2020","1. Same round (2021)
+2. Same round (2021)
+3. Different round: 2012
+4. Different source: own WEAI pilot 2014 (farm households)","1. Recode into 10 major categories broadly aligned with ICATUS (ICATUS 2016 for the Women Count surveys)
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+3. Ramey (2009) home-production categories; water and fuel count as home production
+4. WEAI activity list; 24-hour diary compared with 7-day stylised questions","1. Checked: UN Women 2026 report, Table 1 and Annex 1; companion guidelines p.37
+2. Checked: Charmes et al. 2025, Table 1
+3. Checked: authors' data file (Mar 2017), survey-year flags
+4. Checked: World Bank PRWP 8147"
+National time-use surveys,Canada,Time Use Survey (TUS),2022,24-hour activity diary / retrospective episode recall,paid work; unpaid household work; care; other activities (specific variables not audited),P1 — core diary,Open data,,Partially verified,Test download; inspect codebook,https://www150.statcan.gc.ca/n1/daily-quotidien/250312/dq250312g-eng.htm,Person-level diary microdata — verify files/access,2022 public-use microdata released March 2025.,Previously indexed; variable themes are provisional,3,"1. Charmes et al. 2025
+2. Bridgman et al. 2018
+3. Charmes 2019 (ILO)","1. Same round (2022); also uses 1986, 1992, 1998, 2005, 2010, 2015
+2. Different round: 1971, 1981, 1986, 1992, 1998, 2005, 2010
+3. Different round: 1992, 1998, 2005, 2010, 2015","1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+2. Ramey (2009) home-production categories; water and fuel count as home production
+3. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work","1. Checked: Charmes et al. 2025, Table 1
+2. Checked: authors' data file (Mar 2017), survey-year flags
+3. Checked: ILO 2019 report, Table 1"
+National time-use surveys,India,Time Use Survey (TUS),2024,24-hour retrospective activity diary (episode start/end times),paid work; unpaid household work; care; other activities (specific variables not audited),P1 — core diary,Access through form submission,,Partially verified,Create account/apply; test microdata download,https://microdata.gov.in/NADA/index.php/catalog/236/get-microdata,Person-level diary microdata — verify files/access,Free login/registration required before download; 2024 person-level episode and household files.,Previously indexed; variable themes are provisional,4,"1. Charmes et al. 2025
+2. Bridgman et al. 2018
+3. Charmes 2019 (ILO)
+4. Afridi et al. 2018","1. Same round (2024); also uses 1998-99, 2019
+2. Different round: 1998
+3. Different round: 1998
+4. Different source: NSS employment rounds 1987-88, 1999-2000, 2011-12","1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+2. Ramey (2009) home-production categories; water and fuel count as home production
+3. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+4. No time-use data: NSS usual status employment","1. Checked: Charmes et al. 2025, Table 1
+2. Checked: authors' data file (Mar 2017), survey-year flags
+3. Checked: ILO 2019 report, Table 1
+4. Checked: J Pop Econ appendix"
+National time-use surveys,Armenia,Time Use Survey / World Bank 2022,2022,"Two typical days, stylized activity questions",employment; household work; care; time allocation,P2 — verify module,Contact individually,,Listed — access not tested,Identify national custodian; email for person-level files,https://microdata.worldbank.org/,Survey microdata candidate — access/variables not fully audited,Check country catalog / national statistical service for 2022 microdata.,"ADB (2026), Appendix 1",2,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025","1. Different round: 2008
+2. Different round: 2008, 2023-24","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1"
+National time-use surveys,Azerbaijan,Time Use Survey 2012,2012,24-hour diary; weekday/weekend,market work; domestic work; time allocation,P1 — core diary,Contact individually,,Listed — access not tested,Identify national custodian; email for person-level files,https://www.stat.gov.az/?lang=en,Person-level diary microdata — verify files/access,Older wave; no more recent official diary verified.,"ADB (2026), Appendix 1",2,"1. Charmes 2019 (ILO)
+2. Charmes et al. 2025","1. Same round (2012); also uses 2008
+2. Same round (2012); also uses 2008","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: ILO 2019 report, Table 1
+2. Checked: Charmes et al. 2025, Table 1"
+National time-use surveys,Uganda,Uganda Time Use Survey (TUS),2017–2018,24-hour diary / recall (survey-specific instrument; verify exact format),paid work; unpaid household work; care; other activities (specific variables not audited),P1 — core diary,Contact individually,,Partially verified,Identify national custodian; email for person-level files,https://www.ubos.org/2020/05/28/uganda-time-use-survey-report-2017-2018-released/,Person-level diary microdata — verify files/access,Report published; contact UBOS for individual-level diary files.,Previously indexed; variable themes are provisional,3,"1. Charmes et al. 2025
+2. Bridgman et al. 2018
+3. Seymour et al. 2020","1. Same round (2017-18)
+2. Different round: 2005
+3. Different source: own WEAI pilot 2014 (farm households)","1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+2. Ramey (2009) home-production categories; water and fuel count as home production
+3. WEAI activity list; 24-hour diary compared with 7-day stylised questions","1. Checked: Charmes et al. 2025, Table 1
+2. Checked: authors' data file (Mar 2017), survey-year flags
+3. Checked: World Bank PRWP 8147"
+National time-use surveys,United Kingdom,UK Time Use Survey,2014–2015,24-hour time diary,paid work; unpaid household work; care; other activities (specific variables not audited),P1 — core diary,Access through form submission,,Partially verified,Create account/apply; test microdata download,https://beta.ukdataservice.ac.uk/datacatalogue/studies/study?id=8128,Person-level diary microdata — verify files/access,UN Women 2026 reports access request required.,Previously indexed; variable themes are provisional,4,"1. Charmes 2019 (ILO)
+2. UN Women 2026
+3. Charmes et al. 2025
+4. Bridgman et al. 2018","1. Same round (2015); also uses 2000, 2005
+2. Same round (2014-15)
+3. Same round (2015); also uses 2000, 2005, 2020-23
+4. Different round: 1961, 1974, 1983, 1987, 1995, 2000, 2005","1. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+2. Recode into 10 major categories broadly aligned with ICATUS (ICATUS 2016 for the Women Count surveys)
+3. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+4. Ramey (2009) home-production categories; water and fuel count as home production","1. Checked: ILO 2019 report, Table 1
+2. Checked: UN Women 2026 report, Table 1 and Annex 1; companion guidelines p.37
+3. Checked: Charmes et al. 2025, Table 1
+4. Checked: authors' data file (Mar 2017), survey-year flags"
+Other household time-use modules,Guatemala,Encuesta Nacional de Condiciones de Vida (ENCOVI) 2023,2023,Time-use module (diary versus stylized recall to verify),paid work; unpaid household work; care; other activities (specific variables not audited),P2 — verify module,Open data,,Partially verified,Test download; inspect codebook,https://www.ine.gob.gt/,Survey microdata candidate — access/variables not fully audited,INE posts downloadable ENCOVI 2023 datasets; navigate Surveys → ENCOVI → Bases de datos.,Previously indexed; variable themes are provisional,2,"1. Bridgman et al. 2018
+2. Charmes et al. 2025","1. Different source: TUS 2000
+2. Different source: TUS 2000; TUS 2011","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: Charmes et al. 2025, Table 1"
+Other household time-use modules,Bhutan,Gross National Happiness Survey 2022 time-use content,2022,Time-use included; detailed method to verify,household time; well-being; demographic characteristics,P2 — verify module,Contact individually,,Partially verified,Identify national custodian; email for person-level files,https://www.nsb.gov.bt/,Survey microdata candidate — access/variables not fully audited,Verify individual-level access and 2022 question structure.,"ADB (2026), Appendix 1",1,1. Charmes et al. 2025,1. Different source: TUS 2006-07; TUS 2015,"1. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: Charmes et al. 2025, Table 1"
+National labor force surveys with time use,Tanzania,Integrated Labour Force Survey 2020–2021,2020–2021,Time-use module (diary vs activity-list recall to verify),labor force status; employment; working hours; occupation/sector (verify wave),P2 — verify module,Access through form submission,,Partially verified,Create account/apply; test microdata download,https://microdata.nbs.go.tz/index.php/catalog/34/study-description,Survey microdata candidate — access/variables not fully audited,"TNADA catalog; includes LF, informal sector, working children, time use; free login likely required.",Previously indexed; variable themes are provisional,4,"1. Gottlieb et al. 2024
+2. Charmes et al. 2025
+3. Bridgman et al. 2018
+4. Charmes 2019 (ILO)","1. Same round (2021); also uses 2006 [ILFS 2006 time-use module; ILFS 2020-21 time-use module]
+2. Same round (2020-21); also uses 2006, 2014, 2017-18
+3. Different round: 1991, 2006, 2014
+4. Different round: 2006, 2014","1. ICATUS 2016 divisions: market = 1+2 (incl. water, fuel, own-use farming), domestic = 3, care = 4+5
+2. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)
+3. Ramey (2009) home-production categories; water and fuel count as home production
+4. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work","1. Partly checked: IZA DP 16896 text; full survey list is in an appendix table I could not read
+2. Checked: Charmes et al. 2025, Table 1
+3. Checked: authors' data file (Mar 2017), survey-year flags
+4. Checked: ILO 2019 report, Table 1"
+National labor force surveys with time use,Tanzania,Integrated Labour Force Survey 2024,2024,Time-use module mentioned; reference period / diary format to verify,labor force status; employment; working hours; occupation/sector (verify wave),P2 — verify module,Access through form submission,,Partially verified,Create account/apply; test microdata download,https://microdata.nbs.go.tz/index.php/catalog/63,Survey microdata candidate — access/variables not fully audited,Free TNADA registration needed; verify time-use module is in downloadable files.,Previously indexed; variable themes are provisional,4,"1. Bridgman et al. 2018
+2. Charmes 2019 (ILO)
+3. Gottlieb et al. 2024
+4. Charmes et al. 2025","1. Different round: 1991, 2006, 2014
+2. Different round: 2006, 2014
+3. Different round: 2006, 2021 [ILFS 2006 time-use module; ILFS 2020-21 time-use module]
+4. Different round: 2006, 2014, 2017-18, 2020-21","1. Ramey (2009) home-production categories; water and fuel count as home production
+2. Published national tables regrouped into trial ICATUS 2005 groups; water and fuel in paid (SNA) work
+3. ICATUS 2016 divisions: market = 1+2 (incl. water, fuel, own-use farming), domestic = 3, care = 4+5
+4. Indicators as published by each office (ICATUS 2016, HETUS 2018 or CAUTAL 2016 groups)","1. Checked: authors' data file (Mar 2017), survey-year flags
+2. Checked: ILO 2019 report, Table 1
+3. Partly checked: IZA DP 16896 text; full survey list is in an appendix table I could not read
+4. Checked: Charmes et al. 2025, Table 1"

@@ -1,0 +1,354 @@
+iso3,year_label,start_year,end_year,dataset,instrument_rank,access_rank,access_detail,scheme_labels,legacy_flag
+ZWE,2025,2025,2025,Zimbabwe TUS (QLFS add-on),3,2,Not yet published (Charmes et al. 2025),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",0
+VNM,2022,2022,2022,Viet Nam TUS (World Bank-led); Time Use Survey,4,6,Open data (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS-aligned, 10 groups (UN Women 2026)",2
+VEN,2023,2023,2023,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+URY,2007,2007,2007,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+URY,2013,2013,2013,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+URY,2022,2022,2022,Encuesta de Uso del Tiempo y Trabajo No Remunerado 2021,4,6,Open data (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+USA,1965,1965,1965,Sample in IPUMS MTUS,4,5,IPUMS MTUS (registration),"Goods, services, home (Ngai & Petrongolo 2017) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Market, home, leisure (Ngai, Olivetti & Petrongolo 2024) | Own US definitions (Aguiar & Hurst 2007) | Own market/home recode (Dinkelman & Ngai 2022) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Szalai two-digit code (Bianchi et al. 2006)",1
+USA,1975,1975,1975,Sample in IPUMS MTUS,4,5,IPUMS MTUS (registration),"Goods, services, home (Ngai & Petrongolo 2017) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Own US definitions (Aguiar & Hurst 2007) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Szalai two-digit code (Bianchi et al. 2006)",1
+USA,1985,1985,1985,Sample in IPUMS MTUS,4,5,IPUMS MTUS (registration),"Goods, services, home (Ngai & Petrongolo 2017) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Own US definitions (Aguiar & Hurst 2007) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Szalai two-digit code (Bianchi et al. 2006)",1
+USA,1993,1993,1993,Sample in IPUMS MTUS,4,5,IPUMS MTUS (registration),"Goods, services, home (Ngai & Petrongolo 2017) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Own US definitions (Aguiar & Hurst 2007) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+USA,1995,1995,1995,Sample in IPUMS MTUS,4,5,IPUMS MTUS (registration),ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Szalai two-digit code (Bianchi et al. 2006),1
+USA,1998,1998,1998,Sample in IPUMS MTUS,4,5,IPUMS MTUS (registration),ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Szalai two-digit code (Bianchi et al. 2006),1
+USA,2003,2003,2003,American Time Use Survey,6,5,Public (registration),"ATUS categories (Bertrand et al. 2015) | ATUS lexicon (Lyttelton et al. 2022) | As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Goods, services, home (Ngai & Petrongolo 2017) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Market, home, leisure (Ngai, Olivetti & Petrongolo 2024) | Own US definitions (Aguiar & Hurst 2007) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+USA,2004,2004,2004,American Time Use Survey,6,5,Public (registration),"ATUS categories (Bertrand et al. 2015) | ATUS episodes by affect (Krueger et al. 2009) | ATUS lexicon (Lyttelton et al. 2022) | As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Goods, services, home (Ngai & Petrongolo 2017) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Market, home, leisure (Ngai, Olivetti & Petrongolo 2024) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+USA,2005,2005,2005,American Time Use Survey,6,5,Public (registration),"ATUS categories (Bertrand et al. 2015) | ATUS episodes by affect (Krueger et al. 2009) | ATUS lexicon (Lyttelton et al. 2022) | As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Goods, services, home (Ngai & Petrongolo 2017) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Market, home, leisure (Ngai, Olivetti & Petrongolo 2024) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+USA,2006,2006,2006,American Time Use Survey,6,5,Public (registration),"ATUS categories (Bertrand et al. 2015) | ATUS lexicon (Lyttelton et al. 2022) | As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Goods, services, home (Ngai & Petrongolo 2017) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Market, home, leisure (Ngai, Olivetti & Petrongolo 2024) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+USA,2007,2007,2007,American Time Use Survey,6,5,Public (registration),"ATUS categories (Bertrand et al. 2015) | ATUS lexicon (Lyttelton et al. 2022) | As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Goods, services, home (Ngai & Petrongolo 2017) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Market, home, leisure (Ngai, Olivetti & Petrongolo 2024) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+USA,2008,2008,2008,American Time Use Survey,6,5,Public (registration),"ATUS categories (Bertrand et al. 2015) | ATUS lexicon (Lyttelton et al. 2022) | As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Goods, services, home (Ngai & Petrongolo 2017) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Market, home, leisure (Ngai, Olivetti & Petrongolo 2024) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+USA,2009,2009,2009,American Time Use Survey,6,5,Public (registration),"ATUS categories (Bertrand et al. 2015) | ATUS lexicon (Lyttelton et al. 2022) | As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Goods, services, home (Ngai & Petrongolo 2017) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Market, home, leisure (Ngai, Olivetti & Petrongolo 2024) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+USA,2010,2010,2010,American Time Use Survey,6,5,Public (registration),"ATUS categories (Bertrand et al. 2015) | ATUS lexicon (Lyttelton et al. 2022) | As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Market, home, leisure (Ngai, Olivetti & Petrongolo 2024) | Own market/home recode (Dinkelman & Ngai 2022) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+USA,2011,2011,2011,American Time Use Survey,6,5,Public (registration),"ATUS categories (Bertrand et al. 2015) | ATUS lexicon (Lyttelton et al. 2022) | As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Market, home, leisure (Ngai, Olivetti & Petrongolo 2024) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+USA,2012,2012,2012,American Time Use Survey,6,5,Public (registration),"ATUS lexicon (Lyttelton et al. 2022) | As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Market, home, leisure (Ngai, Olivetti & Petrongolo 2024) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+USA,2013,2013,2013,American Time Use Survey,6,5,Public (registration),"ATUS lexicon (Lyttelton et al. 2022) | As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Market, home, leisure (Ngai, Olivetti & Petrongolo 2024) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+USA,2014,2014,2014,American Time Use Survey,6,5,Public (registration),"ATUS lexicon (Lyttelton et al. 2022) | As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Market, home, leisure (Ngai, Olivetti & Petrongolo 2024) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+USA,2015,2015,2015,American Time Use Survey,6,5,Public (registration),"ATUS lexicon (Lyttelton et al. 2022) | As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Market, home, leisure (Ngai, Olivetti & Petrongolo 2024) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+USA,2016,2016,2016,American Time Use Survey,6,5,Public (registration),"ATUS lexicon (Lyttelton et al. 2022) | As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Market, home, leisure (Ngai, Olivetti & Petrongolo 2024) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+USA,2017,2017,2017,American Time Use Survey,6,5,Public (registration),"ATUS lexicon (Lyttelton et al. 2022) | As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Market, home, leisure (Ngai, Olivetti & Petrongolo 2024)",2
+USA,2018,2018,2018,American Time Use Survey,6,5,Public (registration),"ATUS lexicon (Lyttelton et al. 2022) | As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Market, home, leisure (Ngai, Olivetti & Petrongolo 2024)",2
+USA,2019,2019,2019,American Time Use Survey,6,5,Public (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS 2016 divisions (Gottlieb et al. 2024) | MTUS harmonised activity codes (IPUMS) | Market, home, leisure (Ngai, Olivetti & Petrongolo 2024)",2
+USA,2020,2020,2020,American Time Use Survey,6,5,Public (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS)",2
+USA,2021,2021,2021,American Time Use Survey,6,5,Public (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS)",2
+USA,2022,2022,2022,American Time Use Survey,6,5,Public (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS)",2
+USA,2023,2023,2023,American Time Use Survey,6,5,Public (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS)",2
+USA,2024,2024,2024,Sample in IPUMS MTUS; IPUMS Multinational Time Use Study (MTUS),5,5,IPUMS MTUS (registration),MTUS harmonised activity codes (IPUMS),1
+USA,2025,2025,2025,American Time Use Survey (ATUS); IPUMS American Time Use Survey (ATUS),5,6,Open data,,1
+GBR,1961,1961,1961,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+GBR,1974,1974,1974,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+GBR,1983,1983,1983,Sample in IPUMS MTUS,4,5,IPUMS MTUS (registration),MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018),1
+GBR,1987,1987,1987,Sample in IPUMS MTUS,4,5,IPUMS MTUS (registration),MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018),1
+GBR,1995,1995,1995,Sample in IPUMS MTUS,4,5,IPUMS MTUS (registration),MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018),1
+GBR,2000,2000,2000,National time-use survey,4,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+GBR,2005,2005,2005,IPUMS Multinational Time Use Study (MTUS),5,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+GBR,2015,2015,2015,Harmonised European Time Use Surveys (HETUS); UK Time Use Survey,5,5,Access through form submission (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | HETUS 2008 activity coding list (Eurostat) | ICATUS-aligned, 10 groups (UN Women 2026) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+GBR,2020-23,2020,2023,CTUR UK Time Use Survey 6-wave sequence (UKDS 8741),5,5,Access through form submission (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+UGA,2005,2005,2005,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+UGA,2014,2014,2014,WEAI pilot (farm households),5,6,Public (Dataverse),WEAI activity list (Seymour et al. 2020),0
+UGA,2017-18,2017,2018,UBOS national Time Use Survey; Uganda Time Use Survey (TUS),4,3,On request from UBOS,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",2
+TUR,2006,2006,2006,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+TUR,2014-15,2014,2015,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+TUN,2005-06,2005,2006,National time-use survey,4,1,No microdata listing found,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+TGO,2021-22,2021,2022,Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM-2),2,5,Access through form submission,,1
+THA,2001,2001,2001,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+THA,2004,2004,2004,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+THA,2009,2009,2009,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+THA,2014-15,2014,2015,NSO Time Use Survey,4,3,On NSO permission,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+TZA,1991,1991,1991,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+TZA,2006,2006,2006,ILFS time-use module,5,6,Public use (NBS catalogue),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS 2016 divisions (Gottlieb et al. 2024) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+TZA,2014,2014,2014,ILFS time-use module,5,6,Public use (NBS catalogue),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+TZA,2017-18,2017,2018,Zanzibar HBS time-use module,5,1,Not checked,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",2
+TZA,2020-21,2020,2021,ILFS time-use module; Integrated Labour Force Survey 2020–2021,5,6,Public use (NBS catalogue),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS 2016 divisions (Gottlieb et al. 2024)",2
+TZA,2025-26,2025,2026,Zanzibar HBS time-use module; Integrated Labour Force Survey 2024,5,5,Access through form submission (tracker),,2
+TJK,2023,2023,2023,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+TWN,1987,1987,1987,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+TWN,1990,1990,1990,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+TWN,1994,1994,1994,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+TWN,2000,2000,2000,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+TWN,2004,2004,2004,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+CHE,1997,1997,1997,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+CHE,2000,2000,2000,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+CHE,2004,2004,2004,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+CHE,2007,2007,2007,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+CHE,2010,2010,2010,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+CHE,2013,2013,2013,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+CHE,2016,2016,2016,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+CHE,2020,2020,2020,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+SWE,1984,1984,1984,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+SWE,1990-91,1990,1991,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+SWE,2000-01,2000,2001,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+SWE,2010-11,2010,2011,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+SWE,2021,2021,2021,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+LKA,2017,2017,2017,DCS Time Use Survey,4,5,"DCS portal, free account","As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS 2016 divisions (Gottlieb et al. 2024)",2
+ESP,2002-03,2002,2003,IPUMS Multinational Time Use Study (MTUS),5,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+ESP,2009-10,2009,2010,Harmonised European Time Use Surveys (HETUS),5,5,Access through form submission (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | HETUS 2008 activity coding list (Eurostat) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+KOR,1981,1981,1981,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+KOR,1985,1985,1985,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+KOR,1990,1990,1990,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+KOR,1995,1995,1995,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+KOR,1999,1999,1999,National time-use survey,4,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+KOR,2004,2004,2004,National time-use survey,4,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+KOR,2009,2009,2009,IPUMS Multinational Time Use Study (MTUS),5,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+KOR,2014,2014,2014,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+KOR,2019,2019,2019,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+KOR,2024,2024,2024,KOSTAT Time Use Survey; Time Use Survey,4,3,Contact individually (tracker),,0
+ZAF,2000,2000,2000,Stats SA Time Use Survey,4,6,Public (DataFirst),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Own market/home recode (Dinkelman & Ngai 2022) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+ZAF,2010,2010,2010,Stats SA Time Use Survey; IPUMS Multinational Time Use Study (MTUS),5,6,Public (DataFirst),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Own market/home recode (Dinkelman & Ngai 2022) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+SVN,2000-01,2000,2001,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+SLE,2003-04,2003,2004,Integrated Household Survey (time-use section),2,5,World Bank library (free login),,2
+SLE,2023,2023,2023,Stand-alone time-use survey (World Bank supported),6,2,Not yet published (Charmes et al. 2025),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",2
+SRB,1965,1965,1965,Sample in IPUMS MTUS; IPUMS Multinational Time Use Study (MTUS),5,5,IPUMS MTUS (registration),MTUS harmonised activity codes (IPUMS),1
+SRB,2010-11,2010,2011,Harmonised European Time Use Surveys (HETUS),5,5,Access through form submission (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | HETUS 2008 activity coding list (Eurostat) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+SRB,2015,2015,2015,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+SRB,2021-22,2021,2022,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+SEN,2021-22,2021,2022,ANSD ENETS; Enquête Nationale sur l'Emploi du Temps,6,6,Open data (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS-aligned, 10 groups (UN Women 2026)",2
+SEN,2021-22,2021,2022,Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM-2),2,5,Access through form submission,,1
+RUS,1993,1993,1993,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+RUS,1995,1995,1995,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+RUS,1998,1998,1998,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+RUS,2006,2006,2006,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+RUS,2008,2008,2008,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+RUS,2014,2014,2014,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+RUS,2019,2019,2019,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+ROU,2000,2000,2000,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+ROU,2011-12,2011,2012,Harmonised European Time Use Surveys (HETUS),5,5,Access through form submission (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | HETUS 2008 activity coding list (Eurostat) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+QAT,2012-13,2012,2013,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+PRT,1999,1999,1999,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+PRT,2015,2015,2015,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+POL,1976,1976,1976,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+POL,1984,1984,1984,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+POL,2003-04,2003,2004,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+POL,2013,2013,2013,Harmonised European Time Use Surveys (HETUS),5,5,Access through form submission (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | HETUS 2008 activity coding list (Eurostat)",1
+POL,2023,2023,2023,Recent national time-use survey (check national microdata),4,3,Contact individually (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+PER,1966,1966,1966,Sample in IPUMS MTUS; IPUMS Multinational Time Use Study (MTUS),5,5,IPUMS MTUS (registration),MTUS harmonised activity codes (IPUMS),1
+PER,2010,2010,2010,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+PER,2024,2024,2024,Encuesta Nacional de Uso del Tiempo (ENUT) 2024,2,6,Open data,,1
+PRY,2016,2016,2016,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+PAN,2011,2011,2011,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+PAK,2007,2007,2007,PBS Time Use Survey; Pakistan Time Use Survey 2007,5,4,PBS request,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS 2016 divisions (Gottlieb et al. 2024) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+OMN,1999-2000,1999,2000,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+OMN,2007-08,2007,2008,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+NOR,1970,1970,1970,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+NOR,1980,1980,1980,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+NOR,1990,1990,1990,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+NOR,2000,2000,2000,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+NOR,2010,2010,2010,Harmonised European Time Use Surveys (HETUS),5,5,Access through form submission (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | HETUS 2008 activity coding list (Eurostat) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+NOR,2023,2023,2023,Recent national time-use survey (check national microdata),4,3,Contact individually (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+NGA,2023-24,2023,2024,"General Household Survey Panel, Wave 5",4,5,Access through form submission,,1
+NGA,2024-25,2024,2025,Nigeria National Time Use Survey,6,5,NBS catalogue (login),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",2
+NER,2021-22,2021,2022,Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM-2),2,5,Access through form submission,,1
+NIC,1998,1998,1998,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+NZL,1998-99,1998,1999,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+NZL,2009-10,2009,2010,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+NLD,1975,1975,1975,National time-use survey,4,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+NLD,1980,1980,1980,National time-use survey,4,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+NLD,1985,1985,1985,National time-use survey,4,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+NLD,1990,1990,1990,National time-use survey,4,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+NLD,1995,1995,1995,National time-use survey,4,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+NLD,2000,2000,2000,IPUMS Multinational Time Use Study (MTUS),5,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+NLD,2005-06,2005,2006,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+NLD,2010-11,2010,2011,Harmonised European Time Use Surveys (HETUS),5,5,Access through form submission (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | HETUS 2008 activity coding list (Eurostat)",1
+NLD,2015-16,2015,2016,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+MAR,2011-12,2011,2012,HCP ENET; Enquête Nationale sur l'Emploi du Temps,4,6,"Public (HCP, open since 2020)","As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS-aligned, 10 groups (UN Women 2026) | Own market/home recode (Dinkelman & Ngai 2022) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+MNG,2007,2007,2007,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+MNG,2011,2011,2011,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+MNG,2015,2015,2015,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+MNG,2019,2019,2019,NSO Mongolia TUS; Time Use Survey,4,6,Open data (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS-aligned, 10 groups (UN Women 2026)",2
+MNG,2023,2023,2023,NSO Mongolia TUS,4,1,Not checked,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+MDA,2011-12,2011,2012,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+MDA,2025,2025,2025,Moldova time-use module,3,1,,,2
+MEX,1996,1996,1996,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+MEX,2002,2002,2002,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+MEX,2009,2009,2009,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+MEX,2014,2014,2014,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+MEX,2019,2019,2019,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+MEX,2024,2024,2024,Encuesta Nacional sobre Uso del Tiempo (ENUT),2,6,Open data,,1
+MUS,2003,2003,2003,National time-use survey,4,1,Unclear,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",0
+MUS,2018-19,2018,2019,National time-use survey,4,1,Unclear,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",0
+MLT,2002,2002,2002,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+MLI,2008,2008,2008,National time-use survey,4,1,Unclear,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",0
+MLI,2021-22,2021,2022,Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM-2),2,5,Access through form submission,,1
+MWI,2019-20,2019,2020,Fifth Integrated Household Survey (IHS5),2,5,Access through form submission,,1
+MWI,2024,2024,2024,IHS-VI time-use module,3,5,World Bank library,,2
+MWI,2024-25,2024,2025,Integrated Household Panel Survey 2024 (IHPS-V),2,5,Access through form submission,,1
+MWI,2024-25,2024,2025,World Bank Sixth Integrated Household Survey (IHS6),2,5,Access through form submission,,1
+MDG,2001,2001,2001,National time-use survey,4,1,Unclear,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",0
+MKD,2004,2004,2004,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+MKD,2009,2009,2009,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+MKD,2014-15,2014,2015,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+LUX,2014,2014,2014,Harmonised European Time Use Surveys (HETUS),5,5,Access through form submission (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | HETUS 2008 activity coding list (Eurostat)",1
+LTU,1990,1990,1990,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+LTU,2003,2003,2003,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+LBR,2010,2010,2010,National time-use survey,4,1,Not checked,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+LSO,2003,2003,2003,National time-use survey,4,1,Not checked,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+LVA,1996,1996,1996,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+LVA,2003,2003,2003,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+KGZ,1993,1993,1993,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+KGZ,2000,2000,2000,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+KGZ,2005,2005,2005,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+KGZ,2010,2010,2010,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+KGZ,2015,2015,2015,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+KGZ,2021,2021,2021,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+KEN,2021,2021,2021,Kenya Time Use Survey (KCHS module); Kenya Time Use Survey (KTUS),5,5,"Public use, free KeNADA login needed (checked 30 Nov)","As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS-aligned, 10 groups (UN Women 2026)",2
+KAZ,2003,2003,2003,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+KAZ,2006,2006,2006,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+KAZ,2012,2012,2012,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+KAZ,2018,2018,2018,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+KAZ,2024,2024,2024,Time-use survey attached to household survey,5,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",2
+JPN,1976,1976,1976,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+JPN,1981,1981,1981,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+JPN,1986,1986,1986,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+JPN,1991,1991,1991,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+JPN,1996,1996,1996,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+JPN,2001,2001,2001,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+JPN,2006,2006,2006,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+JPN,2011,2011,2011,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+JPN,2016,2016,2016,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+JPN,2021,2021,2021,Survey on Time Use and Leisure Activities,5,4,Anonymised files for researchers,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",2
+ITA,1979,1979,1979,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+ITA,1988-89,1988,1989,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+ITA,2002-03,2002,2003,National time-use survey,4,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+ITA,2008-09,2008,2009,IPUMS Multinational Time Use Study (MTUS); Harmonised European Time Use Surveys (HETUS),5,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | HETUS 2008 activity coding list (Eurostat) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+ITA,2013-14,2013,2014,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+ISR,1991,1991,1991,Sample in IPUMS MTUS; IPUMS Multinational Time Use Study (MTUS),5,5,IPUMS MTUS (registration),MTUS harmonised activity codes (IPUMS),1
+PSE,1999-2000,1999,2000,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+PSE,2012-13,2012,2013,PCBS TUS,4,6,Public use (PCBS),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+IRL,2005,2005,2005,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+IRQ,2007,2007,2007,COSIT IHSES time-use module,5,4,World Bank library,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+IRQ,2012,2012,2012,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+IRQ,2012-13,2012,2013,Iraq Household Socio-Economic Survey (IHSES-II) 2012,5,5,Access through form submission,,1
+IRN,2009,2009,2009,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+IRN,2014-15,2014,2015,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+IRN,2019-20,2019,2020,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+IND,1998-99,1998,1999,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+IND,2019,2019,2019,MoSPI Time Use Survey,6,5,Public (free account),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",2
+IND,2024,2024,2024,MoSPI Time Use Survey; Time Use Survey (TUS),6,5,Public (free account),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",2
+HUN,1976-77,1976,1977,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+HUN,1986-87,1986,1987,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+HUN,1999-2000,1999,2000,National time-use survey,4,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+HUN,2009-10,2009,2010,IPUMS Multinational Time Use Study (MTUS); Harmonised European Time Use Surveys (HETUS),5,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | HETUS 2008 activity coding list (Eurostat) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+GNB,2021-22,2021,2022,Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM-2),2,5,Access through form submission,,1
+GTM,2000,2000,2000,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+GTM,2011,2011,2011,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+GTM,2023,2023,2023,Encuesta Nacional de Condiciones de Vida (ENCOVI) 2023,2,6,Open data,,1
+GRC,2013-14,2013,2014,Harmonised European Time Use Surveys (HETUS),5,5,Access through form submission (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | HETUS 2008 activity coding list (Eurostat) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+GHA,2009,2009,2009,Ghana Time Use Survey; Ghana Time Use Survey (GTUS) 2009,5,5,Public use (free GSS login),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Own market/home recode (Dinkelman & Ngai 2022) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+GHA,2009-10,2009,2010,Socioeconomic Panel Survey,2,5,Access through form submission,,1
+DEU,1965,1965,1965,Sample in IPUMS MTUS; IPUMS Multinational Time Use Study (MTUS),5,5,IPUMS MTUS (registration),MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018),1
+DEU,1991,1991,1991,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+DEU,2001-02,2001,2002,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+DEU,2012,2012,2012,Harmonised European Time Use Surveys (HETUS),5,5,Access through form submission (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | HETUS 2008 activity coding list (Eurostat) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+DEU,2022,2022,2022,Recent national time-use survey (check national microdata),4,5,Access through form submission (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+GEO,2021,2021,2021,Geostat Time Use Survey; Time Use Survey,4,6,Geostat database (per UN Women),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS-aligned, 10 groups (UN Women 2026)",2
+FRA,1966,1966,1966,Sample in IPUMS MTUS,4,5,IPUMS MTUS (registration),MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018),1
+FRA,1974,1974,1974,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+FRA,1986,1986,1986,National time-use survey,4,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+FRA,1999,1999,1999,National time-use survey,4,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+FRA,2010,2010,2010,IPUMS Multinational Time Use Study (MTUS); Harmonised European Time Use Surveys (HETUS),5,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | HETUS 2008 activity coding list (Eurostat) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+FIN,1979,1979,1979,National time-use survey,4,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+FIN,1987-88,1987,1988,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+FIN,1999-2000,1999,2000,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+FIN,2009-10,2009,2010,IPUMS Multinational Time Use Study (MTUS); Harmonised European Time Use Surveys (HETUS),5,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | HETUS 2008 activity coding list (Eurostat) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+FIN,2020-21,2020,2021,Recent national time-use survey (check national microdata),4,3,Contact individually (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+ETH,2013,2013,2013,Ethiopian Time Use Survey,6,1,No catalogue entry found,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+ETH,2018-19,2018,2019,"Socioeconomic Survey (ESS), Wave 4",2,5,Access through form submission,,1
+ETH,2021-22,2021,2022,"Socio-Economic Panel Survey (ESPS), Wave 5",4,5,Access through form submission,,1
+EST,1999-2000,1999,2000,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+EST,2009-10,2009,2010,Harmonised European Time Use Surveys (HETUS),5,5,Access through form submission (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | HETUS 2008 activity coding list (Eurostat) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+EST,2019-21,2019,2021,Recent national time-use survey (check national microdata),4,3,Contact individually (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+SLV,2010,2010,2010,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+SLV,2017,2017,2017,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+SLV,2022,2022,2022,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+SLV,2022,2022,2022,Methodological Innovations for Measuring Informality — Survey Experiment,4,5,Access through form submission,,1
+EGY,2015,2015,2015,CAPMAS TUS,4,4,ERF portal,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",2
+ECU,2005,2005,2005,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+ECU,2007,2007,2007,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+ECU,2012,2012,2012,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+DOM,2006,2006,2006,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+DOM,2016,2016,2016,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+DOM,2021,2021,2021,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+DNK,1965,1965,1965,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+DNK,1975,1975,1975,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+DNK,1987,1987,1987,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+DNK,2001,2001,2001,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+DNK,2009,2009,2009,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+CZE,1965,1965,1965,Sample in IPUMS MTUS; IPUMS Multinational Time Use Study (MTUS),5,5,IPUMS MTUS (registration),MTUS harmonised activity codes (IPUMS),1
+CUB,2001,2001,2001,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+CUB,2016,2016,2016,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+HRV,2022-23,2022,2023,Recent national time-use survey (check national microdata),4,3,Contact individually (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+CIV,2021-22,2021,2022,Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM-2),2,5,Access through form submission,,1
+CRI,2004,2004,2004,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+CRI,2017,2017,2017,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+COL,2012-13,2012,2013,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+COL,2016-17,2016,2017,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+COL,2020-21,2020,2021,DANE ENUT; Encuesta Nacional de Uso del Tiempo (ENUT),2,6,Public (DANE),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS-aligned, 10 groups (UN Women 2026)",2
+COL,2024-25,2024,2025,Encuesta Nacional de Uso del Tiempo (ENUT) 2024–2025,2,6,Open data,,1
+CHN,2008,2008,2008,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+CHN,2018,2018,2018,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+CHN,2024,2024,2024,National Time Use Survey 2024,4,3,Contact individually (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+HKG,2002,2002,2002,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+HKG,2013,2013,2013,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+CHL,2015,2015,2015,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+CHL,2023,2023,2023,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+CPV,2012,2012,2012,National time-use survey,2,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+CAN,1971,1971,1971,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+CAN,1981,1981,1981,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+CAN,1986,1986,1986,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+CAN,1992,1992,1992,National time-use survey,4,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+CAN,1998,1998,1998,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+CAN,2005,2005,2005,National time-use survey,4,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+CAN,2010,2010,2010,IPUMS Multinational Time Use Study (MTUS),5,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+CAN,2015,2015,2015,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+CAN,2022,2022,2022,Time Use Survey (TUS),5,6,Open data (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+CMR,2014,2014,2014,National time-use survey,4,1,Not checked,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+CMR,2021,2021,2021,Cameroon TUS in ECAM5,5,2,Data to come from INS,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",2
+KHM,2004,2004,2004,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+KHM,2019,2019,2019,Cambodia LSMS+,4,5,World Bank library,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",2
+KHM,2019-20,2019,2020,Living Standards Measurement Study–Plus (LSMS+),5,5,Access through form submission,,1
+BFA,2018,2018,2018,National time-use survey,4,1,Not checked,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+BFA,2021-22,2021,2022,Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM-2),2,5,Access through form submission,,1
+BGR,1965,1965,1965,Sample in IPUMS MTUS,4,5,IPUMS MTUS (registration),MTUS harmonised activity codes (IPUMS),1
+BGR,2001-02,2001,2002,IPUMS Multinational Time Use Study (MTUS),5,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS)",1
+BGR,2009-10,2009,2010,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+BGR,2020,2020,2020,Recent national time-use survey (check national microdata),4,3,Contact individually,,1
+BGR,2022-23,2022,2023,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+BRA,2016,2016,2016,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+BRA,2017,2017,2017,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+BRA,2018,2018,2018,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+BTN,2006-07,2006,2007,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+BTN,2015,2015,2015,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+BTN,2022,2022,2022,Gross National Happiness Survey 2022 time-use content,4,3,Contact individually,,1
+BEN,1998,1998,1998,Benin time-use survey,4,1,INStaD catalogue unreachable,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+BEN,2015,2015,2015,EMICoV 2015 time-use module,5,1,INStaD catalogue unreachable,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+BEN,2021-22,2021,2022,Enquête Harmonisée sur les Conditions de Vie des Ménages (EHCVM-2),2,5,Access through form submission,,1
+BEL,1966,1966,1966,IPUMS Multinational Time Use Study (MTUS),5,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS)",1
+BEL,1999,1999,1999,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+BEL,2005,2005,2005,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+BEL,2013,2013,2013,Harmonised European Time Use Surveys (HETUS),5,5,Access through form submission (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | HETUS 2008 activity coding list (Eurostat) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+BLR,2014-15,2014,2015,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+BLR,2024-25,2024,2025,Time-use survey attached to household survey,5,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",2
+BGD,2011,2011,2011,WEAI pilot,5,6,Public,,0
+BGD,2012,2012,2012,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+BGD,2014,2014,2014,"WEAI time-use pilot (farm households, Seymour et al.)",5,6,Harvard Dataverse,WEAI activity list (Seymour et al. 2020),2
+BGD,2021,2021,2021,BBS Time Use Survey; Time Use Survey (TUS),6,3,Free on request from BBS (per UN Women),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS-aligned, 10 groups (UN Women 2026)",2
+AZE,2008,2008,2008,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+AZE,2012,2012,2012,Time Use Survey 2012,5,3,Contact individually (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+AUT,1981,1981,1981,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+AUT,1992,1992,1992,National time-use survey,4,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018)",1
+AUT,1998,1998,1998,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+AUT,2008-09,2008,2009,IPUMS Multinational Time Use Study (MTUS); Harmonised European Time Use Surveys (HETUS),5,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | HETUS 2008 activity coding list (Eurostat) | MTUS harmonised activity codes (IPUMS) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+AUT,2021-22,2021,2022,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+AUS,1974,1974,1974,National time-use survey (in Bridgman et al. 2018),4,1,Not checked,Ramey (2009) home-production groups (Bridgman et al. 2018),1
+AUS,1992,1992,1992,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+AUS,1997,1997,1997,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+AUS,2006,2006,2006,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+AUS,2020-21,2020,2021,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+AUS,2024,2024,2024,Time Use Survey (TUS),4,5,Access through form submission (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1
+ARM,2008,2008,2008,IPUMS Multinational Time Use Study (MTUS),5,5,IPUMS MTUS (registration),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | MTUS harmonised activity codes (IPUMS) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+ARM,2023-24,2023,2024,Armstat TUS (HETUS-style); Time Use Survey / World Bank 2022,4,3,Contact individually (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",2
+ARG,2005,2005,2005,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+ARG,2021,2021,2021,INDEC ENUT; IPUMS Multinational Time Use Study (MTUS); Encuesta Nacional de Uso del Tiempo (ENUT),5,6,Open data (tracker),"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | ICATUS-aligned, 10 groups (UN Women 2026) | MTUS harmonised activity codes (IPUMS)",2
+DZA,2012,2012,2012,National time-use survey,4,1,No microdata listing found,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",2
+ALB,2010-11,2010,2011,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025) | Ramey (2009) home-production groups (Bridgman et al. 2018) | Trial ICATUS 2005 groups (Charmes 2019, ILO)",1
+AFG,2018-19,2018,2019,Afghanistan time-use survey,4,1,,,2
+REU,2010,2010,2010,National time-use survey,4,1,,"As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)",1

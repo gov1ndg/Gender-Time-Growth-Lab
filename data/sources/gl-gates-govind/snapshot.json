@@ -1,0 +1,42 @@
+{
+ "source": "GL Gates Govind (Google Sheet)",
+ "how": "exported from Google Sheets (xlsx) and split into CSVs",
+ "refreshed": "2026-12-05 16:31 UTC",
+ "tabs": [
+  {
+   "tab": "Data Inventory",
+   "state": "hidden",
+   "rows": 18
+  },
+  {
+   "tab": "Papers & Data Tracker",
+   "state": "visible",
+   "rows": 25
+  },
+  {
+   "tab": "Gap Table",
+   "state": "visible",
+   "rows": 41
+  },
+  {
+   "tab": "Papers Data Map",
+   "state": "visible",
+   "rows": 32
+  },
+  {
+   "tab": "Data Overlap",
+   "state": "visible",
+   "rows": 27
+  },
+  {
+   "tab": "Survey Rounds",
+   "state": "visible",
+   "rows": 309
+  },
+  {
+   "tab": "Country Coverage",
+   "state": "visible",
+   "rows": 115
+  }
+ ]
+}

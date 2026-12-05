@@ -1,0 +1,6 @@
+dist/
+.cache/
+__pycache__/
+.pytest_cache/
+atlas_data.xlsx
+*.pyc

@@ -1,0 +1,42 @@
+{
+ "source": "Nov23_Data Tracker_Grace_with literature.xlsx (Google Drive)",
+ "how": "copy of the Google Drive file (last modified 2 Dec 2026), split into CSVs",
+ "refreshed": "2026-12-05 16:31 UTC",
+ "tabs": [
+  {
+   "tab": "01 Source overview",
+   "state": "visible",
+   "rows": 36
+  },
+  {
+   "tab": "02 Time-use data",
+   "state": "visible",
+   "rows": 99
+  },
+  {
+   "tab": "03 Labor & other data",
+   "state": "visible",
+   "rows": 134
+  },
+  {
+   "tab": "04 Access & outreach",
+   "state": "visible",
+   "rows": 38
+  },
+  {
+   "tab": "05 Time-use map data",
+   "state": "visible",
+   "rows": 65
+  },
+  {
+   "tab": "06 DLS included panels",
+   "state": "hidden",
+   "rows": 55
+  },
+  {
+   "tab": "07 DLS excluded panels",
+   "state": "hidden",
+   "rows": 23
+  }
+ ]
+}

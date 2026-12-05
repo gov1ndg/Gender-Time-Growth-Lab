@@ -1,0 +1,36 @@
+,,,,,,,
+LFS DATA DECISION MAP,,,,,,,
+"Use this page first. It separates sources we can analyze now, public microdata to test, and files that should wait for an application.",,,,,,,
+,,,,,,,
+1  USE NOW — NO APPLICATION,,,,,,,
+Source,Coverage,Data level,Panel linkable?,What we can do,Next step,Main caution,Where the details are
+Donovan–Lu–Schoellman public moments,49 countries,Harmonized country-year and subgroup aggregates,No — aggregates,Benchmark W/B/U/N transitions and gender gaps,"Build the diagnostic now; check denominators, seasonal adjustment and row sums",No respondent records. Test the 15-hour unpaid-family-work rule as a sensitivity choice.,
+Eurostat official labor-market flows,Europe,Official quarterly and annual E/U/I aggregate flows,No — aggregates,Create a current European benchmark and cross-check the DLS results,Download the open tables and map E/U/I to the DLS labor-state definitions,Only three states and limited breakdowns. Cannot build custom parent or care groups.,
+,,,,,,,
+2  PUBLIC NATIONAL PILOTS — CLEAN AND TEST FIRST,,,,,,,
+Source,Coverage,Data level,Panel linkable?,What we can do,Next step,Main caution,Where the details are
+Argentina EPH,"Urban areas, 2003–2026",Quarterly person and household microdata,Potentially — verify IDs,"Estimate custom gender, parent and labor-state transitions if linkage passes","Download two adjacent quarters; reproduce identifier, duplicate and match-rate checks",Urban coverage and pandemic fieldwork breaks require explicit flags.,
+Brazil PNAD Contínua,"National, 2012–2026",Quarterly person and household microdata,Potentially — verify IDs,"Estimate labor-state, hours and job transitions with household context","Download two adjacent quarters; test household, person and interview matching","Account for revisions, 2025 weighting changes and pandemic-period comparability.",
+Mexico ENOE,"National, 2005–2026",Quarterly person and household microdata,Potentially — verify IDs,"Study labor-state, informality and subemployment transitions by household group",Download two recent adjacent quarters; test post-2020 identifiers and match rates,The ENOEN replacement survey and later redesigns create a structural break.,
+South Africa QLFS,"National, 2008–2025",Quarterly person-level public-use microdata,Unconfirmed in recent files,Test labor-state and job transitions if current identifiers remain stable,Obtain two adjacent quarters; verify serial/person IDs and rotation group,Registration may be required. Do not assume recent releases link like the DLS sample.,
+,,,,,,,
+3  HOLD / REQUEST LATER,,,,,,,
+Source,Coverage,Data level,Panel linkable?,What we can do,Next step,Main caution,Where the details are
+Eurostat EU-LFS scientific-use files,31 European countries,Cross-sectional person microdata,No under the current SUF,"Analyze employment stocks, hours, occupation and household covariates — not person transitions",Hold until the cross-sectional sample and variable list are settled with the Data team,"Household IDs are randomized by quarter, so the same person cannot be followed over time.",
+Restricted national LFS files,Countries not covered by successful public pilots,Country-specific respondent microdata,Depends on identifiers,Fill priority country gaps after we know the diagnostic works on public files,"Rank countries and apply only after an ID, variable and safety review",A generic LFS extract is not enough. Files without stable panel IDs cannot answer transition questions.,
+,,,,,,,
+MINIMUM DATA REQUIREMENTS BEFORE REQUESTING,,,,,,,
+Requirement group,Field 1,Field 2,Field 3,Field 4,Field 5,Field 6,Why it matters
+Panel linkage,Stable household ID,Stable person ID,Rotation / interview wave,Interview date,Duplicate rules,Attrition flags,"Without these fields, person-level transitions cannot be estimated."
+Labor states,Employment status,Self-employment,Job search,Availability,Unpaid family work,Actual / usual hours,Needed to rebuild W/B/U/N consistently and test hours thresholds.
+Job characteristics,Occupation,Industry,Earnings,Formality,Tenure,Contract / hours,Supports job-to-job and job-quality transition diagnostics.
+Household context,Household roster,Child ages,Relationship codes,Partner link,Care proxies,Geography,"Needed for gender, parent and household-care subgroup analysis."
+Survey design,Longitudinal / base weights,Rotation group,Strata / PSU,Sample documentation,Redesign flags,Fieldwork mode,"Needed for representative estimates and redesign, attrition and pandemic checks."
+,,,,,,,
+Detailed tabs,"03 Labor & other data = source availability, fields and cautions",04 Access & outreach = actions and application status,,,,,The original source lists remain in the later tabs.
+,,,,,,,
+5  DLS APPENDIX 2023 — NEW REFERENCE MATRIX,,,,,,,
+Source / appendix section,Coverage,Data level,Panel linkable?,What we can do,Next step,Main caution,Where the details are
+DLS A1/A3/A6 included survey directory,49 countries; 628 country-years; ~79.7m matched obs,"Original national rotating-panel LFS inputs, respondent-quarter level",Yes for original authors' identified data,"Screen country/year, source agency, access, 3-quarter linkability, 14 variable families",Use tab 06 to shortlist current downloads and formal requests,"April 2023 authors' acquisition history, NOT present-day availability",06 DLS included panels
+DLS A2 excluded/limited source inventory,19 additional countries,"National LFS may exist, not appropriate/accessible for DLS benchmark",Not for DLS two-quarter matching as assessed in 2023,"Distinguish restricted, confidential, non-response, and incompatible rotations",Check Kenya/Nigeria availability; consider Rwanda six-month matching,Historical DLS exclusion does not imply surveys are irrelevant or still inaccessible,07 DLS excluded panels
+DLS B2 alternative LSMS retrospective surveys,"Nigeria (2010, 2012); Tajikistan (2009)",Retrospective monthly employment status,Yes for limited employment/nonemployment flows only,Measure some entry/exit flows where panel LFS absent,"Find WB catalogs, check time-status modules and permissions",No job-job; no unemployment vs inactivity distinction; not time diaries,"03 Labor & other data, rows 132–134"

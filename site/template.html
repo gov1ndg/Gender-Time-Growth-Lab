@@ -1,0 +1,407 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Time-Use Data Atlas</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: atlas sheet. Header, summary strip, a two-view switch, then the map with a country panel beside it (stacked on phones), then notes. */
+:root{
+  --bg:#f5f5f2; --surface:#ffffff; --ink:#1c2328; --muted:#5b666d; --rule:#d9ddda; --soft:#eef0ec;
+  --accent:#1f5f63; --accent-ink:#ffffff; --focus:#c2410c;
+  --r1:#ece6d8; --r2:#e4cf9c; --r3:#efb24a; --r4:#f4920b; --r5:#e0510a;
+  --q1:#d3e9e4; --q2:#9dd0c6; --q3:#56a8a0; --q4:#247d7c; --q5:#0e4a56;
+  --land-none:#e1e4e0; --stroke:#ffffff; --sel:#1c2328; --tipbg:#1c2328; --tipink:#f5f5f2;
+  --f-display:"IBM Plex Sans Condensed","Arial Narrow",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#111518; --surface:#192025; --ink:#e6ebee; --muted:#9ba7ae; --rule:#2d383f; --soft:#1f282e;
+  --accent:#6cc4bb; --accent-ink:#0d1417; --focus:#fb923c;
+  --r1:#3a352b; --r2:#6b5a33; --r3:#b0842f; --r4:#eaa526; --r5:#ffd34d;
+  --q1:#1f3a3c; --q2:#285e5d; --q3:#3b8d87; --q4:#66bdb2; --q5:#b6ecdf;
+  --land-none:#242d33; --stroke:#111518; --sel:#ffffff; --tipbg:#e6ebee; --tipink:#111518; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#111518; --surface:#192025; --ink:#e6ebee; --muted:#9ba7ae; --rule:#2d383f; --soft:#1f282e;
+  --accent:#6cc4bb; --accent-ink:#0d1417; --focus:#fb923c;
+  --r1:#3a352b; --r2:#6b5a33; --r3:#b0842f; --r4:#eaa526; --r5:#ffd34d;
+  --q1:#1f3a3c; --q2:#285e5d; --q3:#3b8d87; --q4:#66bdb2; --q5:#b6ecdf;
+  --land-none:#242d33; --stroke:#111518; --sel:#ffffff; --tipbg:#e6ebee; --tipink:#111518; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5;margin:0}
+.wrap{max-width:1280px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 48px;display:flex;flex-direction:column;gap:18px}
+h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance}
+h1{font-size:clamp(1.7rem,3.2vw,2.4rem);font-weight:700}
+h2{font-size:1.2rem;font-weight:600}
+p{margin:0}
+.lede{color:var(--muted);max-width:68ch}
+.eyebrow{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+header{display:flex;flex-direction:column;gap:8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:8px;overflow:hidden}
+.stat{background:var(--surface);padding:12px 14px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.stat b{font-family:var(--f-mono);font-size:1.45rem;font-weight:500;font-variant-numeric:tabular-nums}
+.stat span{color:var(--muted);font-size:.82rem;line-height:1.35}
+.controls{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.tabs{display:flex;gap:4px;background:var(--soft);border:1px solid var(--rule);border-radius:999px;padding:3px}
+.tab{font:600 .95rem var(--f-display);border:0;background:none;color:var(--ink);padding:7px 16px;border-radius:999px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--accent);color:var(--accent-ink)}
+.tab:focus-visible,select:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.check{display:flex;gap:6px;align-items:center;font-size:.9rem;cursor:pointer}
+.check input{accent-color:var(--accent);width:16px;height:16px}
+.vnote{font-size:.86rem;color:var(--muted);flex-basis:100%;max-width:90ch}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:16px;align-items:start}
+@media (max-width:980px){.main{grid-template-columns:minmax(0,1fr)}}
+.mapbox{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:10px;position:relative;min-width:0}
+#map{width:100%;height:auto;display:block}
+#map path.c{stroke:var(--stroke);stroke-width:.4;cursor:pointer}
+#map path.c.sel{stroke:var(--sel);stroke-width:1.6}
+#map .sphere{fill:none;stroke:var(--rule)}
+#map .grat{fill:none;stroke:var(--rule);stroke-width:.4;opacity:.6}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:.8rem;padding:8px 4px 2px}
+.legend .k{display:flex;align-items:center;gap:6px}
+.legend .sw{width:14px;height:14px;border-radius:3px;border:1px solid var(--rule)}
+.legend .t{font-family:var(--f-mono);font-size:.72rem;color:var(--muted);letter-spacing:.03em}
+.tip{position:absolute;pointer-events:none;background:var(--tipbg);color:var(--tipink);font-size:.8rem;padding:8px 10px;border-radius:6px;max-width:280px;line-height:1.4;z-index:5;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.tip b{font-family:var(--f-display);font-size:.95rem}
+.tip .yr{font-family:var(--f-mono)}
+.tip ul{margin:4px 0 0;padding-left:14px}
+.tip .lab{opacity:.7;font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;margin-top:4px}
+.panel{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.field{display:flex;flex-direction:column;gap:3px;min-width:0}
+.field label{font-size:.74rem;color:var(--muted);font-family:var(--f-mono);letter-spacing:.03em}
+select{font:inherit;font-size:.9rem;color:var(--ink);background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:6px 8px;max-width:100%}
+.meta{color:var(--muted);font-size:.85rem}
+.kv{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--rule);border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+.kv div{background:var(--surface);padding:8px 10px;display:flex;flex-direction:column}
+.kv b{font-family:var(--f-mono);font-size:1.15rem;font-weight:500}
+.kv span{font-size:.74rem;color:var(--muted)}
+.strip{position:relative;height:34px;border-bottom:1px solid var(--rule);margin:4px 6px 18px}
+.strip i{position:absolute;bottom:0;width:7px;border-radius:2px 2px 0 0;transform:translateX(-50%)}
+.strip span{position:absolute;bottom:-17px;font:.66rem var(--f-mono);color:var(--muted);transform:translateX(-50%)}
+.ds{width:100%;border-collapse:collapse;font-size:.8rem}
+.ds th{text-align:left;font-weight:600;color:var(--muted);font-size:.72rem;border-bottom:1px solid var(--rule);padding:4px 6px 4px 0}
+.ds td{border-bottom:1px solid var(--soft);padding:5px 6px 5px 0;vertical-align:top}
+.ds td.y{font-family:var(--f-mono);white-space:nowrap}
+.ds .sub{color:var(--muted);font-size:.74rem}
+.scroll{overflow-x:auto;max-height:380px;overflow-y:auto}
+.pl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;font-size:.84rem}
+.pl li b{font-weight:600}
+.pl li span{color:var(--muted)}
+.empty{color:var(--muted);font-size:.9rem}
+.card{background:var(--surface);border:1px solid var(--rule);border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.notes{font-size:.86rem;color:var(--muted);max-width:92ch}
+.notes ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
+a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.schemes{display:flex;flex-direction:column;gap:16px}
+.sch-intro p{max-width:72ch}
+.keys{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:.84rem;color:var(--muted);padding-top:4px}
+.pill{display:inline-block;font:500 .7rem var(--f-mono);letter-spacing:.04em;text-transform:uppercase;padding:3px 8px;border-radius:999px;border:1px solid var(--rule);color:var(--ink);background:var(--soft);white-space:nowrap}
+.pill.core{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.pill.cmp{background:var(--r2);border-color:var(--r3)}
+.sch-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:12px}
+.sch{background:var(--surface);border:1px solid var(--rule);border-left:4px solid var(--rule);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.sch.core{border-left-color:var(--accent)}
+.sch.cmp{border-left-color:var(--r3)}
+.sch .sh{display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.sch h3{font-size:1.15rem;font-weight:600}
+.sch .full{font-size:.8rem;color:var(--muted)}
+.sch dl{margin:0;display:flex;flex-direction:column;gap:2px;font-size:.88rem}
+.sch dt{font:500 .7rem var(--f-mono);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.sch dd{margin:0}
+.sch .cov{font:.74rem var(--f-mono);color:var(--muted);border-top:1px solid var(--soft);padding-top:8px}
+.sch .cov+.cov{border-top:0;padding-top:0}
+.proj{border-left:4px solid var(--accent)}
+.plist{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;max-width:84ch;font-size:.92rem}
+.dlrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px}
+.dlb{font:inherit;text-align:left;background:var(--soft);color:var(--ink);border:1px solid var(--rule);border-radius:8px;padding:10px 12px;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.dlb:hover{border-color:var(--accent)}
+.dlb b{font-family:var(--f-display);font-size:1rem;font-weight:600}
+.dlb span{font:.74rem var(--f-mono);color:var(--muted)}
+.dlmsg{font-size:.85rem;color:var(--muted);min-height:1.2em}
+@media (max-width:560px){.tabs{flex-wrap:wrap;border-radius:12px}.tab{padding:7px 12px}}
+</style>
+
+<div class="wrap">
+<header>
+  <p class="eyebrow">Growth Lab · Female labour supply and time use</p>
+  <h1>Time-use data atlas</h1>
+  <p class="lede">Where time-use data is available, how recent it is and how many survey rounds each country has. Hover a country for its latest year, datasets and classification schemes; click it for the full list.</p>
+</header>
+<section class="stats mapview" id="stats" aria-label="Summary"></section>
+<section class="controls" aria-label="Map view">
+  <div class="tabs" role="tablist" aria-label="Map view">
+    <button class="tab" role="tab" data-view="recency" aria-selected="true">Recency: latest year</button>
+    <button class="tab" role="tab" data-view="depth" aria-selected="false">Depth: rounds available</button>
+    <button class="tab" role="tab" data-view="schemes" aria-selected="false">Classification schemes</button>
+  </div>
+  <label class="check" id="diarywrap"><input type="checkbox" id="diary"> Diaries only (drop recall-question modules)</label>
+  <p class="vnote" id="vnote"></p>
+</section>
+<section class="main mapview">
+  <div class="mapbox">
+    <svg id="map" role="img" aria-label="World map of time-use data availability"></svg>
+    <div class="legend" id="legend"></div>
+    <div class="tip" id="tip" hidden></div>
+  </div>
+  <aside class="panel" aria-live="polite">
+    <div class="field"><label for="pick">Country</label><select id="pick"><option value="">Choose a country, or click the map</option></select></div>
+    <div id="pbody"><p class="empty">Click a country to see every dataset we have for it, with its year, instrument, access route and the classification scheme used to harmonise it.</p></div>
+  </aside>
+</section>
+<section class="schemes" id="schemes" hidden aria-labelledby="sch-h">
+  <div class="sch-intro card">
+    <h2 id="sch-h">Classification schemes, in plain terms</h2>
+    <p>A time-use survey asks people to record what they did through a full day, usually in 10 to 30 minute slots. Someone then gives every activity a code from a fixed list, so that "fetched water", "cooked lunch" and "fed the baby" can be added up and compared. That list is the <b>classification scheme</b>. It works like an industry code list, but for how people spend their day.</p>
+    <p>The scheme matters because it decides what counts as work. The key line is the <b>production boundary</b> from the national accounts (SNA). Anything inside it, such as a job, farming for the household or collecting water and firewood, counts as economic production. Cooking, cleaning and care sit outside it as unpaid services. Two papers can study the same survey and report different hours of women's work only because they drew this line in different places.</p>
+    <div class="keys"><span class="pill core">Core for us</span> scheme our Kenya and Uganda data comes in <span class="pill cmp">For comparisons</span> needed to line our numbers up with the literature <span class="pill bg">Background</span> mostly high-income or US data</div>
+  </div>
+  <div class="sch-grid" id="schgrid"></div>
+  <div class="card proj">
+    <h2>What this means for the project</h2>
+    <ol class="plist">
+      <li><b>Start from ICATUS 2016.</b> Kenya 2021 and Uganda 2017-18 come coded to it, so keep its nine divisions in the data and build our own groups on top. Never throw away the detailed codes.</li>
+      <li><b>Pick the boundary once and report it.</b> In rural East Africa, water, fuel and own-farm work are a large share of women's day. Report two totals side by side: care and domestic work only (the SDG 5.4.1 definition, divisions 3 and 4), and all unpaid work including own-use production (divisions 2 to 5).</li>
+      <li><b>Recode before comparing with papers.</b> Bridgman et al. count water and fuel as home production; Dinkelman and Ngai count family-farm work as market work. Put our Kenya and Uganda numbers on their boundary before setting them beside their figures.</li>
+      <li><b>Older African rounds need a crosswalk.</b> Many are published only in the trial ICATUS 2005 groups (Charmes 2019). Map them to the 2016 divisions with the correspondence tables before building any trend.</li>
+      <li><b>Keep diaries and recall questions apart.</b> Short recall modules give different hours from full diaries for the same activity (Seymour et al. 2020). Use the "Diaries only" switch on the map and don't mix the two in one series.</li>
+      <li><b>MTUS, HETUS and ATUS are for method, not coverage.</b> They barely cover Africa, but their harmonisation rules are a good template for ours.</li>
+    </ol>
+  </div>
+</section>
+<section class="card dl" aria-labelledby="dl-h">
+  <h2 id="dl-h">Download the data</h2>
+  <p class="notes">Everything behind the atlas, for all 112 countries. Filter by the instrument and access columns to match the map's switches.</p>
+  <div class="dlrow" id="dlrow">
+    <button class="dlb" data-file="rounds"><b>Survey rounds</b><span>CSV · one row per round</span></button>
+    <button class="dlb" data-file="countries"><b>Countries</b><span>CSV · one row per country</span></button>
+    <button class="dlb" data-file="schemes"><b>Schemes by country</b><span>CSV · scheme, country, rounds</span></button>
+    <button class="dlb" data-file="json"><b>Full atlas data</b><span>JSON · everything above</span></button>
+  </div>
+  <p class="dlmsg" id="dlmsg" aria-live="polite"></p>
+</section>
+<section class="card mapview">
+  <h2>What sits behind the map</h2>
+  <div class="notes"><ul>
+    <li><b>Sources:</b> <a href="https://drive.google.com/file/d/10-DDxnJgvAbhcbhX9I5rEnnQ2EjIOGT1/view" target="_blank" rel="noopener">the tracker</a> (tab 02, with the literature columns added on 2 Dec), the Survey Rounds list (Charmes et al. 2025 Table 1, IPUMS MTUS samples, our Gap Table) and the survey years in Bridgman et al.'s data file.</li>
+    <li><b>A round</b> is one survey in one fieldwork period. Household-survey modules (EHCVM, LSMS) count as their own rounds. Rounds are repeated cross-sections, not a panel of the same people, except where the dataset name says panel.</li>
+    <li><b>Classification scheme</b> is the coding used by the harmonised set that carries the round (MTUS, HETUS, Charmes 2019, Bridgman et al.) or by the papers that use the country's data.</li>
+    <li><b>Instrument</b> for many rounds was not checked one by one and reads "Diary or list (not checked)".</li>
+    <li><b>Kenya 2021</b> now reads free account: KNBS releases it as public use, but the download needs a free KeNADA login.</li>
+  </ul></div>
+</section>
+</div>
+
+<script type="application/json" id="atlas-data">{{ATLAS_DATA}}</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+(function(){
+const C = JSON.parse(document.getElementById('atlas-data').textContent);
+const INSTR={6:'Stand-alone diary',5:'Diary',4:'Diary or list (not checked)',3:'Light diary',2:'Recall questions'};
+const ACC={6:'Open download',5:'Free account',4:'Licensed',3:'On request',2:'Not public',1:'Not checked'};
+const S={view:'recency',diary:false,sel:null};
+const numToIso={}; Object.keys(C).forEach(k=>{numToIso[C[k].num]=k});
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function rounds(iso){const c=C[iso]; if(!c) return []; return c.ds.filter(d=>!S.diary||d[4]>=3);}
+function m(iso){
+  const r=rounds(iso); if(!r.length) return {n:0};
+  const latest=Math.max(...r.map(d=>d[2])), first=Math.min(...r.map(d=>d[1]));
+  const lr=r.filter(d=>d[2]===latest);
+  return {n:r.length,latest,first,lastLabel:lr.map(d=>d[0])[0],r};
+}
+const RB=[[2020,'2020 or later',5],[2015,'2015 to 2019',4],[2010,'2010 to 2014',3],[2000,'2000 to 2009',2],[0,'Before 2000',1]];
+const DB=[[11,'11 or more',5],[7,'7 to 10',4],[4,'4 to 6',3],[2,'2 or 3',2],[1,'1',1]];
+function bin(o){
+  if(!o.n) return -1;
+  if(S.view==='recency'){for(const b of RB) if(o.latest>=b[0]) return b[2];}
+  for(const b of DB) if(o.n>=b[0]) return b[2];
+}
+const fill=b=>b<0?'var(--land-none)':(S.view==='recency'?'var(--r'+b+')':'var(--q'+b+')');
+function schemes(iso,r){
+  const s=new Set(); (r||rounds(iso)).forEach(d=>d[7].forEach(x=>s.add(x)));
+  (C[iso].sets||[]).forEach(x=>s.add(x));
+  return [...s];
+}
+// ---------- stats ----------
+function stats(){
+  const ms=Object.keys(C).map(m).filter(o=>o.n);
+  const recent=ms.filter(o=>o.latest>=2020).length, deep=ms.filter(o=>o.n>=5).length;
+  const ns=ms.map(o=>o.n).sort((a,b)=>a-b), med=ns.length?ns[Math.floor(ns.length/2)]:0;
+  document.getElementById('stats').innerHTML=[
+    [ms.length,'countries with any time-use data'],[recent,'with a round from 2020 or later'],
+    [med,'rounds in the median country'],[deep,'countries with 5 or more rounds']]
+    .map(([b,s])=>`<div class="stat"><b>${b}</b><span>${s}</span></div>`).join('');
+}
+// ---------- map ----------
+const svg=d3.select('#map'); const W=960,H=470; svg.attr('viewBox',`0 0 ${W} ${H}`);
+const proj=d3.geoEqualEarth(), path=d3.geoPath(proj), g=svg.append('g');
+const tip=document.getElementById('tip'), box=document.querySelector('.mapbox');
+let paths=null;
+fetch('countries-50m.json').then(r=>r.json()).then(topo=>{
+  const fc=topojson.feature(topo,topo.objects.countries);
+  const feats=fc.features.filter(f=>f.id!=='010'); feats.forEach(f=>{f.iso=numToIso[f.id]||null});
+  proj.fitExtent([[4,4],[W-4,H-4]],{type:'FeatureCollection',features:feats});
+  g.append('path').attr('class','sphere').attr('d',path({type:'Sphere'}));
+  g.append('path').attr('class','grat').attr('d',path(d3.geoGraticule10()));
+  paths=g.selectAll('path.c').data(feats).join('path').attr('class','c').attr('d',path)
+    .on('mousemove',(e,f)=>showTip(e,f)).on('mouseleave',()=>{tip.hidden=true})
+    .on('click',(e,f)=>{if(f.iso&&C[f.iso]) select(f.iso)});
+  render();
+}).catch(()=>{document.getElementById('legend').textContent='The map shapes could not load. The country list still works.'; render();});
+function showTip(e,f){
+  const iso=f.iso, rect=box.getBoundingClientRect(); let h;
+  if(!iso||!C[iso]) h='<b>'+esc(f.properties&&f.properties.name||'')+'</b><br>No time-use data in our sources';
+  else{
+    const o=m(iso);
+    if(!o.n) h='<b>'+esc(C[iso].n)+'</b><br>No diary round in our sources';
+    else{
+      const latest=o.r.filter(d=>d[2]===o.latest), sc=schemes(iso,o.r);
+      const pap=(C[iso].papers||[]).length;
+      h='<b>'+esc(C[iso].n)+'</b><br>Latest: <span class="yr">'+esc(o.lastLabel)+'</span> · '+o.n+' round'+(o.n>1?'s':'')+' since <span class="yr">'+o.first+'</span>'
+       +'<div class="lab">Latest datasets</div><ul>'+latest.slice(0,3).map(d=>'<li>'+esc(d[3])+' ('+esc(INSTR[d[4]])+')</li>').join('')+'</ul>'
+       +'<div class="lab">Classification schemes</div>'+(sc.length?'<ul>'+sc.slice(0,3).map(s=>'<li>'+esc(s)+'</li>').join('')+(sc.length>3?'<li>and '+(sc.length-3)+' more</li>':'')+'</ul>':'None mapped yet')
+       +(pap?'<div class="lab">'+pap+' paper'+(pap>1?'s':'')+' use its data</div>':'');
+    }
+  }
+  tip.innerHTML=h; tip.hidden=false;
+  let x=e.clientX-rect.left+14, y=e.clientY-rect.top+14;
+  if(x>rect.width-290) x=Math.max(4,e.clientX-rect.left-294);
+  if(y>rect.height-180) y=Math.max(4,e.clientY-rect.top-190);
+  tip.style.left=x+'px'; tip.style.top=y+'px';
+}
+function legend(){
+  const L=S.view==='recency'?RB:DB;
+  document.getElementById('legend').innerHTML='<span class="t">'+(S.view==='recency'?'LATEST ROUND':'ROUNDS AVAILABLE')+'</span>'
+    +L.map(b=>`<span class="k"><span class="sw" style="background:${fill(b[2])}"></span>${b[1]}</span>`).join('')
+    +'<span class="k"><span class="sw" style="background:var(--land-none)"></span>None in our sources</span>';
+  document.getElementById('vnote').textContent=S.view==='recency'
+    ?'Colour shows the year of the most recent round. Brighter means more recent.'
+    :'Colour shows how many rounds of time-use data each country has, across all years.';
+}
+function render(){
+  stats(); legend();
+  if(paths) paths.style('fill',f=>f.iso&&C[f.iso]?fill(bin(m(f.iso))):'var(--land-none)').classed('sel',f=>f.iso===S.sel);
+  panel();
+}
+// ---------- panel ----------
+const pick=document.getElementById('pick');
+Object.keys(C).sort((a,b)=>C[a].n.localeCompare(C[b].n)).forEach(k=>{const o=document.createElement('option');o.value=k;o.textContent=C[k].n;pick.appendChild(o)});
+pick.addEventListener('change',()=>select(pick.value||null));
+function select(iso){S.sel=iso; pick.value=iso||''; render();}
+function panel(){
+  const el=document.getElementById('pbody'), iso=S.sel;
+  if(!iso){return;}
+  const c=C[iso], o=m(iso);
+  if(!o.n){el.innerHTML=`<h2>${esc(c.n)}</h2><p class="empty">No round under this view.</p>`;return;}
+  const lo=Math.min(o.first,1990), hi=2026, X=y=>((y-lo)/(hi-lo)*100).toFixed(2)+'%';
+  const ticks=o.r.map(d=>`<i style="left:${X(d[1])};height:${10+d[4]*3.5}px;background:${S.view==='recency'?'var(--r4)':'var(--q3)'}" title="${esc(d[0]+' '+d[3])}"></i>`).join('');
+  const lbl=[lo,Math.round((lo+hi)/2),hi].map(y=>`<span style="left:${X(y)}">${y}</span>`).join('');
+  const rows=o.r.slice().reverse().map(d=>`<tr><td class="y">${esc(d[0])}</td><td>${esc(d[3])}<div class="sub">${esc(INSTR[d[4]])} · ${esc(ACC[d[5]])}${d[6]&&d[6]!==ACC[d[5]]?' ('+esc(d[6])+')':''}</div></td><td>${d[7].length?d[7].map(esc).join('<br>'):'<span class="sub">None mapped</span>'}</td></tr>`).join('');
+  const pap=(c.papers||[]).map(([p,s])=>`<li><b>${esc(p)}</b><br><span>${esc(s)}</span></li>`).join('');
+  el.innerHTML=`<div><h2>${esc(c.n)}</h2><p class="meta">${esc(c.r)} · ${esc(c.i)} income</p></div>
+   <div class="kv"><div><b>${esc(o.lastLabel)}</b><span>latest round</span></div><div><b>${o.n}</b><span>rounds</span></div><div><b>${o.first}</b><span>first round</span></div></div>
+   <div class="strip" aria-hidden="true">${ticks}${lbl}</div>
+   <div class="scroll"><table class="ds"><thead><tr><th>Year</th><th>Dataset</th><th>Scheme it is coded to</th></tr></thead><tbody>${rows}</tbody></table></div>
+   ${pap?`<div><h3 style="font-size:.95rem;margin-bottom:6px">Papers using its data, and their scheme</h3><ul class="pl">${pap}</ul></div>`:''}`;
+}
+
+// ---------- classification schemes ----------
+const FAM=[
+ {k:'core',name:'ICATUS 2016',full:'International Classification of Activities for Time-Use Statistics, UN Statistics Division, 2016',
+  what:'The UN standard list. Nine divisions: 1 employment, 2 production of goods for own use, 3 unpaid domestic services, 4 unpaid caregiving, 5 volunteer and other unpaid work, 6 learning, 7 socialising and religion, 8 leisure and sport, 9 self-care. Each splits into finer codes.',
+  boundary:'Water and firewood collection and own-farm work sit in division 2, inside the production boundary. SDG 5.4.1 counts only divisions 3 and 4, so it leaves them out.',
+  why:'Kenya 2021 and Uganda 2017-18 are coded to it, and so are most recent national surveys. This is the scheme to build on.',
+  labels:['As published: ICATUS 2016, HETUS or CAUTAL (Charmes et al. 2025)','ICATUS 2016 divisions (Gottlieb et al. 2024)','ICATUS-aligned, 10 groups (UN Women 2026)'],
+  note:'Charmes et al. 2025 list each survey as published, which for some countries is HETUS or CAUTAL instead.'},
+ {k:'core',name:'Trial ICATUS 2005',full:'The UN trial classification that came before ICATUS 2016',
+  what:'An earlier, coarser UN list. Charmes (2019, ILO) regrouped the published tables of many developing-country surveys into its broad groups so they could be compared.',
+  boundary:'Separates SNA work, unpaid domestic and care work, and non-work, but in fewer and broader groups than 2016.',
+  why:'Many older African and Asian rounds exist only in this form. Use it for trends, after a crosswalk to the 2016 divisions.',
+  labels:['Trial ICATUS 2005 groups (Charmes 2019, ILO)']},
+ {k:'cmp',name:'Economists’ market, home and leisure groups',full:'Ramey (2009) home production; Ngai, Olivetti and Petrongolo; Dinkelman and Ngai; Aguiar and Hurst',
+  what:'Papers often collapse the detailed codes into three or four buckets: market work, home production, leisure, sometimes childcare. Each paper sets its own rules.',
+  boundary:'This is where papers differ most. Bridgman et al. (2018, using Ramey) count water and fuel as home production. Dinkelman and Ngai (2022) count family-farm work as market work. Ngai and Petrongolo (2017) split by goods and services.',
+  why:'Needed whenever we set our numbers beside these papers. Recode ours to their rules first, or the gap will be an artefact.',
+  labels:['Ramey (2009) home-production groups (Bridgman et al. 2018)','Market, home, leisure (Ngai, Olivetti & Petrongolo 2024)','Goods, services, home (Ngai & Petrongolo 2017)','Own market/home recode (Dinkelman & Ngai 2022)','Own US definitions (Aguiar & Hurst 2007)']},
+ {k:'cmp',name:'WEAI activity list',full:'Women’s Empowerment in Agriculture Index, time module',
+  what:'A short list of farm-household activities. Respondents recall the past 24 hours in 15-minute slots, choosing from the list, instead of filling in a full diary.',
+  boundary:'Farm work, processing and domestic tasks are listed separately, so the boundary can be redrawn, but the list is short.',
+  why:'Used in many agricultural surveys in East Africa. Seymour et al. (2020) show it gives different hours from a full diary, so treat it as its own series.',
+  labels:['WEAI activity list (Seymour et al. 2020)']},
+ {k:'bg',name:'MTUS',full:'Multinational Time Use Study, harmonised by the Centre for Time Use Research and served through IPUMS',
+  what:'Takes national diaries after the fact and recodes them to one common list of about 69 activities, so countries and decades line up.',
+  boundary:'Has separate codes for paid work, domestic work, care and shopping. Few African surveys are in it.',
+  why:'Mainly high-income countries, so little coverage for us. Its recoding rules are a good template for our own harmonisation.',
+  labels:['MTUS harmonised activity codes (IPUMS)']},
+ {k:'bg',name:'HETUS',full:'Harmonised European Time Use Surveys, Eurostat guidelines (2008 and 2018)',
+  what:'Europe’s common rules: the same diary design and one activity coding list, so each country’s survey is comparable from the start.',
+  boundary:'Close to ICATUS at the top level, with its own detailed codes.',
+  why:'European benchmarks only.',labels:['HETUS 2008 activity coding list (Eurostat)']},
+ {k:'bg',name:'CAUTAL',full:'Classification of Time-Use Activities for Latin America and the Caribbean (ECLAC, 2016)',
+  what:'The Latin American regional list, built to fit ICATUS while adding detail on unpaid care.',
+  boundary:'Follows ICATUS, with water and fuel inside own-use production.',
+  why:'Latin American comparisons only. Its rounds sit under the Charmes et al. 2025 label on the map.',labels:[]},
+ {k:'bg',name:'ATUS lexicon',full:'American Time Use Survey activity lexicon, US Bureau of Labor Statistics',
+  what:'The US survey’s own three-level coding of each diary episode. Several papers group it further for their own questions, for example how people feel during activities (Krueger et al.).',
+  boundary:'US definitions; no subsistence production to speak of.',
+  why:'US benchmarks only.',labels:['ATUS lexicon (Lyttelton et al. 2022)','ATUS categories (Bertrand et al. 2015)','ATUS episodes by affect (Krueger et al. 2009)']},
+ {k:'bg',name:'Szalai two-digit code',full:'The 1965-66 Multinational Comparative Time-Budget study led by Alexander Szalai',
+  what:'The first cross-country diary study and its two-digit activity code, the ancestor of MTUS.',
+  boundary:'Built for industrial countries in the 1960s.',
+  why:'History and long-run comparisons only.',labels:['Szalai two-digit code (Bianchi et al. 2006)']}
+];
+const TAG={core:'Core for us',cmp:'For comparisons',bg:'Background'};
+function famStats(f){let r=0;const cs=new Set();Object.keys(C).forEach(k=>C[k].ds.forEach(d=>{if(d[7].some(x=>f.labels.includes(x))){r++;cs.add(k)}}));return [r,cs]}
+(function(){
+  const g=document.getElementById('schgrid');
+  g.innerHTML=FAM.map(f=>{const [r,cs]=famStats(f);const ke=cs.has('KEN'),ug=cs.has('UGA');
+    const cov=r?`${r} round${r===1?"":"s"} in ${cs.size} countr${cs.size===1?"y":"ies"} on the map${ke||ug?` · includes ${[ke?'Kenya':'',ug?'Uganda':''].filter(Boolean).join(' and ')}`:''}`:'Counted under ICATUS 2016 on the map';
+    return `<article class="sch ${f.k}"><div class="sh"><span class="pill ${f.k}">${TAG[f.k]}</span><h3>${esc(f.name)}</h3><p class="full">${esc(f.full)}</p></div>
+    <dl><dt>What it is</dt><dd>${esc(f.what)}</dd><dt>Water, fuel and farm work</dt><dd>${esc(f.boundary)}</dd><dt>Why it matters for us</dt><dd>${esc(f.why)}</dd></dl>
+    <p class="cov">${esc(cov)}</p>${f.note?`<p class="cov">${esc(f.note)}</p>`:''}</article>`}).join('');
+})();
+// ---------- downloads ----------
+let DL=null;
+if(window.claude&&typeof window.claude.use==='function'){window.claude.use('downloads').then(x=>{DL=x}).catch(()=>{});}
+const q=v=>{const t=String(v==null?'':v);return /[",\n]/.test(t)?'"'+t.replace(/"/g,'""')+'"':t};
+const csv=rows=>'﻿'+rows.map(r=>r.map(q).join(',')).join('\r\n')+'\r\n';
+const ISOs=()=>Object.keys(C).sort((a,b)=>C[a].n.localeCompare(C[b].n));
+function build(kind){
+  if(kind==='rounds'){const R=[['country','iso3','region','income_group','year','start_year','end_year','dataset','instrument','access','access_detail','classification_schemes']];
+    ISOs().forEach(k=>{const c=C[k];c.ds.forEach(d=>R.push([c.n,k,c.r,c.i,d[0],d[1],d[2],d[3],INSTR[d[4]]||'',ACC[d[5]]||'',d[6]||'',d[7].join('; ')]))});return ['time-use-atlas-rounds.csv',csv(R)];}
+  if(kind==='countries'){const R=[['country','iso3','region','income_group','rounds','diary_rounds','first_year','latest_year','latest_dataset','best_access','classification_schemes','papers_using_data']];
+    ISOs().forEach(k=>{const c=C[k],ds=c.ds.slice().sort((a,b)=>a[2]-b[2]),last=ds[ds.length-1];
+      R.push([c.n,k,c.r,c.i,ds.length,ds.filter(d=>d[4]>=3).length,ds.length?ds[0][1]:'',last?last[0]:'',last?last[3]:'',ds.length?ACC[Math.max(...ds.map(d=>d[5]))]:'',(c.sets||[]).join('; '),(c.papers||[]).map(p=>p[0]).join('; ')])});return ['time-use-atlas-countries.csv',csv(R)];}
+  if(kind==='schemes'){const R=[['scheme_family','relevance','scheme_label','country','iso3','rounds']];
+    FAM.forEach(f=>f.labels.forEach(l=>ISOs().forEach(k=>{const n=C[k].ds.filter(d=>d[7].includes(l)).length;if(n)R.push([f.name,TAG[f.k],l,C[k].n,k,n])})));return ['time-use-atlas-schemes.csv',csv(R)];}
+  const out={notes:{instrument_rank:INSTR,access_rank:ACC,round_fields:['year','start_year','end_year','dataset','instrument_rank','access_rank','access_detail','schemes']},scheme_families:FAM.map(f=>({name:f.name,full_name:f.full,relevance:TAG[f.k],labels:f.labels})),countries:Object.fromEntries(Object.entries(C).map(([k,c])=>[k,Object.assign({},c,{ds:c.ds.map(d=>d.slice(0,8))})]))};
+  return ['time-use-atlas.json',JSON.stringify(out,null,1)];
+}
+const msg=document.getElementById('dlmsg');
+document.querySelectorAll('.dlb').forEach(b=>b.addEventListener('click',()=>{
+  const [fn,data]=build(b.dataset.file);
+  if(DL){DL.save({filename:fn,data}).then(()=>{msg.textContent='Saved '+fn+'.'}).catch(e=>{const c=e&&e.code;
+      if(c==='declined'){msg.textContent='Not saved.';}
+      else if(c==='rate_limited'){msg.textContent='A save is already waiting. Finish that one, then try again.';}
+      else if(c==='host_unavailable'){msg.textContent='This app can’t save files. Open the atlas in a browser or on a computer to download.';}
+      else {copyFallback(fn,data);}});}
+  else copyFallback(fn,data);
+}));
+function copyFallback(fn,data){
+  const t=data.replace(/^﻿/,'');
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(()=>{msg.textContent='Downloads aren’t available in this view, so '+fn+' was copied to your clipboard. Paste it into a spreadsheet or text file.'}).catch(()=>{msg.textContent='Downloads and copying aren’t available in this view. Open the atlas on claude.ai in a browser to download.'});}
+  else msg.textContent='Downloads aren’t available in this view. Open the atlas on claude.ai in a browser to download.';
+}
+// ---------- controls ----------
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{
+  const v=t.dataset.view; document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-selected',x===t?'true':'false'));
+  const sch=v==='schemes'; document.getElementById('schemes').hidden=!sch;
+  document.querySelectorAll('.mapview').forEach(e=>{e.hidden=sch}); document.getElementById('diarywrap').hidden=sch; document.getElementById('vnote').hidden=sch;
+  if(!sch){S.view=v; render();}}));
+document.getElementById('diary').addEventListener('change',e=>{S.diary=e.target.checked; render();});
+render();
+})();
+
+</script>
+
+</body></html>
