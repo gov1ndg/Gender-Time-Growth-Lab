@@ -1,0 +1,50 @@
+<header>
+  <p class="eyebrow">Harmonisation · Bridgman, Duernecker &amp; Herrendorf (2018, JDE 133)</p>
+  <h1>How raw activity codes become five categories</h1>
+  <p class="lede">Each national time-use survey records what people did with its own activity codes. Bridgman et al. wrote one MATLAB script per survey that sorts every raw code into five buckets, then computes weekly hours by age and sex. This page shows that sorting for all 65 country-years, so you can see what was mapped to what, and where it breaks down.</p>
+</header>
+
+<section class="card">
+  <h2>The idea in one picture</h2>
+  <div id="flow" style="display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:10px;align-items:center;margin-top:10px"></div>
+  <p class="small muted" style="margin-top:10px">A diary gives one raw code per episode. The script holds a list of raw codes for each bucket. Hours in each bucket per day are scaled to a week, by age group and sex. Codes that are missing or unclassifiable are left out of the five buckets.</p>
+</section>
+
+<section class="stats" id="stats"></section>
+
+<section class="card">
+  <h2>The five buckets</h2>
+  <div class="grid3" id="cats" style="margin-top:10px"></div>
+  <p class="small muted" style="margin-top:10px">What each raw code actually means (for example "washing clothes" or "farm work") lives in each survey's own codebook, which is not in the replication package. The only thing the package records is which bucket each code number goes into. There is no separate care bucket: care time sits inside Home Work or elsewhere, depending on how each survey's codes were sorted.</p>
+</section>
+
+<section class="card">
+  <h2>1 · Look inside one survey</h2>
+  <div class="controls" style="margin:8px 0 12px"><label>Survey<select id="pick"></select></label></div>
+  <div id="one"></div>
+</section>
+
+<section class="card">
+  <h2>2 · Same code number, different meaning</h2>
+  <p class="small muted">Raw codes are not comparable across surveys. Pick a code number and see which bucket each survey put it in.</p>
+  <div class="controls" style="margin:8px 0 12px"><label>Raw code<input type="number" id="codeq" value="1" min="-9" max="9999"></label><span id="agree" class="small"></span></div>
+  <div id="same"></div>
+</section>
+
+<section class="card">
+  <h2>3 · All 65 surveys at a glance</h2>
+  <p class="small muted">Bars show how many distinct raw codes the survey assigns to each bucket. This is the size of the mapping, not time spent. Click a row to open it above.</p>
+  <div class="controls" style="margin:8px 0"><label>Sort by<select id="sortall"><option value="name">Country</option><option value="year">Year</option><option value="n">Number of codes</option></select></label></div>
+  <div id="all"></div>
+</section>
+
+<section class="card">
+  <h2>When a code alone cannot say</h2>
+  <div class="grid2" id="amb" style="margin-top:8px"></div>
+</section>
+
+<section class="card small">
+  <h3>Download and reuse</h3>
+  <p>The full table (5,674 rows: survey, raw code, bucket, note) is <code>harmonisation/bridgman/activity_crosswalk.csv</code> in the repo; <code>country_coverage.csv</code> has one row per survey. The extractor is <code>harmonisation/bridgman/parse_bridgman.py</code>. For a new survey, add one row per raw code in the same format, and decide the rules for water and fuel collection, ambiguous codes and residual codes before pooling.</p>
+  <p style="margin-top:8px"><button id="dlcsv" class="primary">Download this view as CSV</button></p>
+</section>

@@ -5,6 +5,11 @@ rounds each country has, how it is classified and how to get it.
 
 **Live atlas:** https://gov1ndg.github.io/Gender-Time-Growth-Lab/
 
+Pages on the same site: `countries.html` (filterable country table), `heatmap.html`
+(country x year coverage), `bridgman.html` and `donovan.html` (how the two
+harmonisations map raw data to categories) and `plan.html` (one-pager: what to do
+for each source). See `docs/GUIDE.md`, "The other pages".
+
 ## What builds what
 
 | This | builds this | with |
@@ -13,6 +18,7 @@ rounds each country has, how it is classified and how to get it.
 | `data/sources/tracker-with-literature/` (merged data tracker, tab 02 with the literature columns) | dataset names, access levels and the papers using each country in `data/atlas/` | same |
 | `data/atlas/` (four tables: countries, rounds, papers, country_papers) | the atlas's data | `scripts/build.py` |
 | `site/template.html` + `site/countries-50m.json` (page and world map shapes) | the atlas page `dist/index.html` | `scripts/build.py` |
+| `site/pages/` + `harmonisation/` + the atlas tables | the other five pages | `scripts/build_pages.py` (called by `build.py`) |
 | `dist/` | the live site | GitHub Actions (`.github/workflows/build.yml`) on every push to `main` |
 
 `data/atlas/` is the source of truth for the page. The source sheets are kept beside

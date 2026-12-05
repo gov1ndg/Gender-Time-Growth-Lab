@@ -39,7 +39,7 @@ CATEGORY_LABELS = {
     "personal_care":      "Personal Care",
     "leisure":            "Leisure",
     "education":          "Education",
-    # context-dependent: split at episode level by within-household / paid flags
+    # context-dependent: split at episode level (India 1998: withinHH flag; Bangladesh 2012: location code loc2)
     "market_or_home_work": "Market or Home Work (context-dependent)",
     "market_home_work":    "Market or Home Work (context-dependent)",
     # residual / dropped from final hours calculations
@@ -49,6 +49,10 @@ CATEGORY_LABELS = {
 }
 
 AMBIGUOUS_KEYS = {"market_or_home_work", "market_home_work"}
+AMBIGUOUS_NOTES = {
+    "market_or_home_work": "Split per episode by the withinHH flag (withinHH=1 -> Home Work; otherwise Market Work). The paid flag is read but not used",
+    "market_home_work": "Split per episode by location code loc2 (loc2=1 -> Home Work; otherwise Market Work)",
+}
 
 # ── Helpers ────────────────────────────────────────────────────────────────────
 
@@ -111,11 +115,7 @@ def main():
         total_codes = 0
         for array_name, codes in arrays.items():
             label = CATEGORY_LABELS.get(array_name, f"other:{array_name}")
-            note  = (
-                "Ambiguous codes split at episode level by within-household "
-                "flag (withinHH=1 → Home Work; otherwise → Market Work)"
-                if array_name in AMBIGUOUS_KEYS else ""
-            )
+            note  = AMBIGUOUS_NOTES.get(array_name, "")
             for code in codes:
                 crosswalk_rows.append(
                     {

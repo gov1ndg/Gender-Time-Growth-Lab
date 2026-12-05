@@ -1,0 +1,54 @@
+<header>
+  <p class="eyebrow">Harmonisation · Donovan, Lu &amp; Schoellman (QJE, forthcoming)</p>
+  <h1>How labour force surveys become one comparable panel</h1>
+  <p class="lede">Donovan, Lu and Schoellman harmonise rotating-panel labour force surveys (LFS) from about 50 countries into one panel of people seen in two consecutive quarters. It covers the labour-market side that a time-use diary cannot: who is employed, unemployed or inactive, and how that changes. This page explains what was mapped to what, step by step, and what we can reuse.</p>
+</header>
+
+<section class="card">
+  <h2>1 · Four labour-market states</h2>
+  <div class="grid2" id="states" style="margin-top:10px"></div>
+  <p class="small muted" style="margin-top:10px">These definitions follow the ILO. They are the "to" side of the mapping: every national LFS employment-status question is recoded into one of these four.</p>
+</section>
+
+<section class="card">
+  <h2>2 · Sixteen transitions</h2>
+  <p class="small muted">Two letters: state last quarter, then state this quarter. Hover a cell. Switch the highlight to see the flows the paper focuses on or the ones that matter most for female labour supply.</p>
+  <div class="controls" style="margin:8px 0"><div class="tabs" id="hl"><button class="tab" data-h="paper" aria-selected="true">Paper's four key flows</button><button class="tab" data-h="fls" aria-selected="false">Female labour supply flows</button><button class="tab" data-h="none" aria-selected="false">None</button></div></div>
+  <div id="matrix" style="max-width:560px"></div>
+</section>
+
+<section class="card">
+  <h2>3 · The five-step pipeline</h2>
+  <div id="steps" class="grid3" style="margin-top:10px"></div>
+</section>
+
+<section class="card">
+  <h2>4 · What each variable is mapped to</h2>
+  <div class="grid3" style="margin-top:10px">
+    <div><h3>Education → 7 Barro-Lee bins</h3><div id="edu" class="small" style="margin-top:6px"></div><p class="small muted" style="margin-top:6px">Every country needs its own recode from national schooling levels. Before raking, bins 1–3 merge to 3, 4 to 5 and 6 to 7, so sparse cells do not block convergence.</p></div>
+    <div><h3>Occupation → ISCO-08</h3><p class="small" style="margin-top:6px">National occupation codes are merged to a crosswalk file (<code>occupation.dta</code>) on a key <code>std</code> shaped <code>[source scheme]_[target 1]_[target 2]</code>, for example <code>ISCO88-2_occisco_isco2</code> for India. Outputs: 2-digit <code>isco2</code> and 1-digit <code>occisco</code>.</p></div>
+    <div><h3>Industry → IPUMS indgen → 3 sectors</h3><div id="ind" class="small" style="margin-top:6px"></div><p class="small muted" style="margin-top:6px"><code>sector.dta</code> maps national ISIC codes to <code>indgen</code>, which collapses to <code>sector_ams</code>: agriculture, manufacturing, services.</p></div>
+  </div>
+</section>
+
+<section class="card">
+  <h2>5 · Output variables</h2>
+  <div class="controls" style="margin:8px 0"><label>Search<input type="search" id="vq" placeholder="variable, description"></label><label>Availability<select id="vav"></select></label></div>
+  <div class="tablewrap"><table class="dt" id="vt"><thead><tr><th>Variable</th><th>Type</th><th>Values</th><th>Description</th><th>Relevance to female labour supply</th><th>Availability</th></tr></thead><tbody></tbody></table></div>
+  <p class="small muted" id="vcount" style="margin-top:6px"></p>
+</section>
+
+<section class="card">
+  <h2>6 · Countries and how the data was obtained</h2>
+  <div id="ctry" class="grid2" style="margin-top:8px"></div>
+</section>
+
+<section class="card">
+  <h2>7 · What this means for us</h2>
+  <ul class="tight small">
+    <li><b>Reuse directly:</b> the B/W/U/N state definitions, <code>occupation.dta</code>, <code>sector.dta</code>, the raking script, and the match-and-validate checks (match on person × date, age within a window, same sex, drop duplicates).</li>
+    <li><b>Copy the India block</b> for household context (married, children under 4 and 14, partner's work). It is the only country where these are built, and they matter most for women's participation.</li>
+    <li><b>Link to time use (our proposal, not in the paper):</b> a diary's Market Work should line up with the B and W states and Home Work with N. A country with both an LFS panel and a time-use survey lets us check that, using the same age, sex and education bins.</li>
+    <li><b>Caution:</b> the panel covers urban areas by default and ages 16–65, and gives employment status, not time use. It tells us who works for pay, not how much unpaid work they do.</li>
+  </ul>
+</section>

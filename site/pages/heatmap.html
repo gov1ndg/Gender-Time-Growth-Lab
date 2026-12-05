@@ -1,0 +1,27 @@
+<header>
+  <p class="eyebrow">Growth Lab · Female labour supply and time use</p>
+  <h1>Coverage heat map</h1>
+  <p class="lede">Every country against every year. A filled cell means a time-use survey round was in the field that year. Switch what the colour means, hover a cell for the dataset, access and papers.</p>
+</header>
+<section class="controls">
+  <div class="tabs" role="tablist" id="viewtabs">
+    <button class="tab" data-v="country" aria-selected="true">Country × year</button>
+    <button class="tab" data-v="region" aria-selected="false">Region × year (count)</button>
+  </div>
+  <label id="l-color">Colour by<select id="color">
+    <option value="status">Harmonisation status</option>
+    <option value="family">Source</option>
+    <option value="access">Access</option>
+    <option value="instr">Instrument</option>
+  </select></label>
+  <label id="l-sort">Order rows<select id="sort">
+    <option value="name">Region, then name</option>
+    <option value="last">Region, then latest year</option>
+    <option value="k">Region, then number of rounds</option>
+  </select></label>
+  <label>Region<select id="f-region"></select></label>
+  <label>Source<select id="f-fam"></select></label>
+</section>
+<div class="legend" id="legend"></div>
+<div class="card" style="overflow:auto;padding:10px"><div id="hm"></div></div>
+<p class="small muted">Rounds that span several fieldwork years fill every year in the span, with the first and last year shown solid and the years between paler. Where two rounds overlap, the colour of the better-quality one shows and the tooltip lists both.</p>

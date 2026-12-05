@@ -22,12 +22,33 @@ data/sources/          snapshots of the sheets the data was compiled from (xlsx 
   gl-gates-govind/           GL Gates Govind (Google Sheet): Survey Rounds, Country Coverage, Gap Table...
   tracker-with-literature/   the merged data tracker with the literature columns (2 Dec 2026)
 site/template.html     the page; its data is injected at {{ATLAS_DATA}}
+site/pages/           the extra pages (layout, CSS, one .html + .js per page)
+harmonisation/         Bridgman crosswalk and Donovan pipeline guide, which feed the explainer pages
 site/countries-50m.json  world map shapes (Natural Earth 1:50m, TopoJSON)
 scripts/               build, fetch, check, Excel export/import
 tests/                 checks that the data still rebuilds the reference atlas
 sources.json           where each source sheet lives
 .github/workflows/     builds and tests on every push; can deploy to GitHub Pages
 ```
+
+## The other pages
+
+`scripts/build.py` also writes five pages next to `index.html` (code in
+`scripts/build_pages.py` and `scripts/pages_data.py`; templates in `site/pages/`):
+
+| Page | What it shows | Where its data comes from |
+|---|---|---|
+| `countries.html` | one row per country: rounds, years, source family, access, papers harmonised with, harmonisation level, Grace's tracker next action. Filters, sort, CSV download | atlas tables + tracker tab 02 + `harmonisation/bridgman/` |
+| `heatmap.html` | country x year and region x year coverage, hover for details, colour by harmonisation status, source, access or instrument | atlas rounds |
+| `bridgman.html` | raw activity codes to five buckets for 65 surveys, same code across surveys, the two ambiguous cases | `harmonisation/bridgman/*.csv` |
+| `donovan.html` | B/W/U/N states, 16 transitions, five steps, education/occupation/industry mapping, variable dictionary | `harmonisation/donovan/` |
+| `plan.html` | the one-pager: what to do for each source type, with counts. Print to PDF from the page | all of the above |
+
+Harmonisation level (countries page) is the best a country has: harmonised diary set
+(IPUMS MTUS/ATUS or HETUS), Bridgman crosswalk, paper-specific recode, published tables
+only (Charmes, UN Women), nothing yet. Rules are in `pages_data.py` (`tier_of`).
+The page text on plan.html is in `site/pages/plan.js`; counts update when the data does.
+Changing these pages never touches the atlas reference test.
 
 ## Quick start
 

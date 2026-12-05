@@ -1,0 +1,44 @@
+<header>
+  <p class="eyebrow">One-pager · Growth Lab · Female labour supply and time use</p>
+  <h1>Time-use harmonisation: what to do for each source</h1>
+  <p class="lede" id="lede"></p>
+  <p class="noprint small"><button onclick="window.print()">Print / save as PDF</button></p>
+</header>
+
+<section class="stats" id="stats"></section>
+
+<section class="card">
+  <h2>The plan by source</h2>
+  <div class="tablewrap" style="max-height:none"><table class="dt" id="plan" style="font-size:.8rem">
+    <thead><tr><th style="cursor:default">Source</th><th style="cursor:default">Countries</th><th style="cursor:default">Harmonised base already there</th><th style="cursor:default">Granularity</th><th style="cursor:default">What we do</th><th style="cursor:default">Extra work</th></tr></thead>
+    <tbody></tbody></table></div>
+</section>
+
+<div class="grid2">
+<section class="card">
+  <h2>What the harmonised work teaches us</h2>
+  <ul class="tight small">
+    <li><b>Raw codes do not travel.</b> Across the code numbers that recur in 10 or more surveys, Bridgman's own mapping shows surveys disagree on the bucket in about <span id="dis"></span> of cases. Always cross-walk; never pool codes.</li>
+    <li><b>Five buckets lose the care split.</b> Bridgman has no care bucket, which is what female labour supply work needs. Keep a finer layer (ICATUS divisions: domestic, care, volunteer) and derive the five buckets from it.</li>
+    <li><b>Some codes need an episode-level variable.</b> India 1998 and Bangladesh 2012 split market from home work using a within-household flag and a location code. Ask for those variables at request time.</li>
+    <li><b>Boundary rules must be switches.</b> Water and fuel count as home production (Bridgman, Ramey 2009) but as paid or market work in ILO (Charmes 2019) and Gottlieb et al. (2024). Own-farm production is the other boundary case.</li>
+    <li><b>Do what Donovan did for infrastructure.</b> One schema, one crosswalk file keyed by source scheme, a validation step with a failure threshold, a variable dictionary, and a country log of how each source was handled.</li>
+    <li><b>Pair with labour-force states.</b> <span id="dlsn"></span> countries with time use also have a Donovan LFS panel (B/W/U/N), so diary Market Work can be checked against employment state.</li>
+  </ul>
+</section>
+<section class="card">
+  <h2>Granularity ladder</h2>
+  <div id="ladder" class="small"></div>
+  <p class="small muted" style="margin-top:8px">Proposed target: store the finest level each source allows (MTUS/HETUS/ICATUS codes), and derive the five-bucket and market / domestic / care layers from it with a documented crosswalk. Anything coarser than a source's native detail cannot be recovered later.</p>
+</section>
+</div>
+
+<section class="card">
+  <h2>Order of work</h2>
+  <ol class="tight small" id="steps"></ol>
+</section>
+
+<section class="card small">
+  <h3>Where this comes from</h3>
+  <p>Counts are computed from the atlas tables (<code>data/atlas/</code>), Grace's data tracker (<code>data/sources/tracker-with-literature/</code>) and the harmonisation folder, using the same definitions as the <a href="countries.html">country table</a>: filter it by <i>Harmonisation level</i> to see the countries behind each number. See <a href="bridgman.html">Bridgman</a> and <a href="donovan.html">Donovan</a> for how each mapping works. Items marked "check" are from memory of the published codebooks and should be confirmed before use.</p>
+</section>

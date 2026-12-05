@@ -40,23 +40,27 @@ scripts. This folder makes it human-readable.
 
 A sixth bucket — **Not Specified / Missing** — catches codes like `-8` (item missing).
 
-### The ambiguous case: India 1998 (and similar)
+### The ambiguous cases: India 1998 and Bangladesh 2012
 
-Some surveys — particularly South Asian ones — use activity codes that cannot
-be classified without additional context. India 1998 has a large block of codes
-(`ac_market_or_home_work`) that cover agricultural and trade activities. Whether
-any given episode counts as Market Work or Home Work depends on two episode-level
-flags: `withinHH` (activity performed within the household) and `paid`.
+Two surveys have a block of activity codes that cannot be assigned to Market Work
+or Home Work from the code alone. India 1998 (`ac_market_or_home_work`, 143 codes
+in the crosswalk together with Bangladesh) is split episode by episode with the
+`withinHH` flag: within the household -> Home Work, otherwise Market Work. (The
+script also reads a `paid` flag but does not use it in the split.) Bangladesh 2012
+(`ac_market_home_work`) is split with the location variable `loc2`: `loc2 == 1`
+-> Home Work, otherwise Market Work. Check the Bangladesh codebook for what
+location 1 means before reusing the rule.
 
 The crosswalk flags these rows with `has_ambiguous_codes = True` and a note in
-the `note` column. When building a new TUS pipeline for a similar survey, apply
-the same logic: within-household unpaid → Home Work; otherwise → Market Work.
+the `note` column. The lesson for a new survey: ask for the episode-level
+within-household or location variable at request time, because the activity code
+alone will not settle the market/home boundary.
 
 ---
 
 ## Country and year coverage
 
-68 country-year observations across 1964–2014. Regions covered:
+65 country-year observations across 1964–2014. Regions covered:
 
 | Region | Countries |
 |---|---|

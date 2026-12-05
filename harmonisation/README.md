@@ -28,8 +28,8 @@ harmonisation/
 
 ### 1. Bridgman — time-use activity codes
 
-Bridgman, Duernecker & Herrendorf (2018) harmonised 68 country-year time-use
-surveys (1964–2014) into five aggregate categories: **Market Work, Home Work,
+Bridgman, Duernecker & Herrendorf (2018) harmonised country-year time-use
+surveys (65 MATLAB scripts in the replication package, 1964–2014) into five aggregate categories: **Market Work, Home Work,
 Personal Care, Leisure, Education**. Their mapping was encoded in MATLAB scripts.
 `bridgman/activity_crosswalk.csv` makes those mappings human-readable and
 machine-readable as a flat CSV.
