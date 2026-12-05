@@ -1,0 +1,66 @@
+source_file,country,survey_year,total_codes_mapped,categories_present,has_ambiguous_codes
+TimeUseAlbania2010.m,Albania,2010,103,"education, home_work, leisure, market_work, personal_care",False
+TimeUseAustralia1974.m,Australia,1974,94,"education, home_work, leisure, market_work, personal_care",False
+TimeUseAustria2008.m,Austria,2008,314,"education, home_work, leisure, market_work, personal_care",False
+TimeUseBangladesh2012.m,Bangladesh,2012,186,"education, home_work, leisure, market_home_work, market_work, personal_care",True
+TimeUseBasqueCountry1992to2008.m,Basque Country,1992–2008,69,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseCanada1971.m,Canada,1971,41,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseCanada1981.m,Canada,1981,41,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseCanada1986.m,Canada,1986,96,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseCanada1992.m,Canada,1992,167,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseCanada1998.m,Canada,1998,178,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseCanada2005.m,Canada,2005,182,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseCanada2010.m,Canada,2010,265,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseColombia2012.m,Colombia,2012,140,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseDenmark1964.m,Denmark,1964,24,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseDenmark1975.m,Denmark,1975,38,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseDenmark1987.m,Denmark,1987,40,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseDenmark2001.m,Denmark,2001,168,"education, home_work, leisure, market_work, personal_care",False
+TimeUseEcuador2012.m,Ecuador,2012,132,"education, home_work, leisure, market_work, personal_care",False
+TimeUseFrance1965.m,France,1965,41,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseFrance1975.m,France,1975,41,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseFrance1998.m,France,1998,69,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseGermany1965.m,Germany,1965,41,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseGermany1991.m,Germany,1991,69,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseGermany2001.m,Germany,2001,41,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseGhana2009.m,Ghana,2009,187,"education, home_work, leisure, market_home_work, market_work, personal_care",True
+TimeUseGuatemala2000.m,Guatemala,2000,0,,False
+TimeUseHungary2010.m,Hungary,2010,31,"education, home_work, leisure, market_work, other, personal_care",False
+TimeUseIndia1998.m,India,1998,155,"education, home_work, leisure, market_or_home_work, personal_care",True
+TimeUseIraq2008.m,Iraq,2008,27,"education, home_work, leisure, market_work, other, personal_care",False
+TimeUseIraq2012.m,Iraq,2012,12,"education, home_work, leisure, market_work",False
+TimeUseItaly1979.m,Italy,1979,41,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseItaly1989.m,Italy,1989,69,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseItaly2003.m,Italy,2003,173,"education, home_work, leisure, market_work, personal_care",False
+TimeUseItaly2008.m,Italy,2008,136,"education, home_work, leisure, market_work, personal_care",False
+TimeUseKyrgyzstan1993.m,Kyrgyzstan,1993,0,,False
+TimeUseMexico1996.m,Mexico,1996,27,"education, home_work, leisure, market_work, other, personal_care",False
+TimeUseMexico2002.m,Mexico,2002,90,"education, home_work, leisure, market_work, personal_care",False
+TimeUseMexico2009.m,Mexico,2009,73,"education, home_work, leisure, market_work, personal_care",False
+TimeUseNetherlands1975to2005.m,Netherlands,1975–2005,69,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseNicaragua1998.m,Nicaragua,1998,22,"education, home_work, leisure, market_work, personal_care",False
+TimeUsePakistan2007.m,Pakistan,2007,125,"education, home_work, leisure, market_home_work, market_work, personal_care",True
+TimeUsePoland2003.m,Poland,2003,197,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseRussia1993.m,Russia,1993,0,,False
+TimeUseRussia1994to1998.m,Russia,1994–1998,0,,False
+TimeUseRussia2006to2009.m,Russia,2006–2009,0,,False
+TimeUseSlovenia2000.m,Slovenia,2000,174,"education, home_work, leisure, market_work, other, personal_care",False
+TimeUseSouthAfrica2000.m,South Africa,2000,179,"education, home_work, leisure, market_work, personal_care, unclass",False
+TimeUseSouthAfrica2010.m,South Africa,2010,107,"education, home_work, leisure, market_work, personal_care",False
+TimeUseSpain2003.m,Spain,2003,176,"education, home_work, leisure, market_work, personal_care",False
+TimeUseSpain2009.m,Spain,2009,116,"education, home_work, leisure, market_work, personal_care",False
+TimeUseSweden1984.m,Sweden,1984,72,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseTaiwan1987.m,Taiwan,1987,21,"education, home_work, leisure, market_work, other, personal_care",False
+TimeUseTaiwan1990.m,Taiwan,1990,21,"education, home_work, leisure, market_work, other, personal_care",False
+TimeUseTaiwan1994.m,Taiwan,1994,21,"education, home_work, leisure, market_work, other, personal_care",False
+TimeUseTanzania1991to1994.m,Tanzania,1991–1994,0,,False
+TimeUseTanzania2006.m,Tanzania,2006,144,"education, home_work, leisure, market_home_work, market_work, personal_care",True
+TimeUseTanzania2014.m,Tanzania,2014,54,"education, home_work, leisure, market_home_work, market_work, personal_care",True
+TimeUseUSA1965.m,USA,1965,93,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseUSA1975.m,USA,1975,93,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseUSA1985.m,USA,1985,93,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseUSA1992.m,USA,1992,93,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseUSA2003to2012.m,USA,2003–2012,93,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseUganda2005to2009.m,Uganda,2005–2009,0,,False
+TimeUseUnitedKingdom1974to2005.m,United Kingdom,1974–2005,69,"education, home_work, leisure, market_work, nnspec, personal_care",False
+TimeUseUruguay2007.m,Uruguay,2007,41,"education, home_work, leisure, market_work, personal_care",False

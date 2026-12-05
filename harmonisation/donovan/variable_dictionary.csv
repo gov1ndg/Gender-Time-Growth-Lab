@@ -1,0 +1,49 @@
+variable,type,values,description,female_labour_supply_relevance,availability
+country,string,,Country name,Context,All countries
+ccode,string,,ISO3 country code,Context,All countries
+year,numeric,,Year of t=0 observation,Context,All countries
+qtr,numeric,1-4,Quarter of t=0 observation,Context,All countries
+date,numeric,,Stata quarterly date (%tq format),Context,All countries
+age,numeric,16-65,Age in years,Key control,All countries
+agebin,numeric,1-6,"Age bin: floor(age/10), so 1=10s, 2=20s, ..., 6=60s",Key control,All countries
+sex,binary,1=male / 0=female,Sex of respondent,Core stratifier,All countries
+edu,numeric,1-7,"Barro-Lee education: 1=No primary, 2=Some primary, 3=Primary complete, 4=Some secondary, 5=Secondary complete, 6=Some tertiary, 7=Tertiary complete",Key determinant of FLFP,All countries
+urban,binary,1=urban / 0=rural,Urban/rural residence. Main results are urban-only.,Affects FLFP strongly,All countries
+emp,numeric,1=B / 2=W / 3=U / 4=N,"Employment state at t=0: B=self-employed, W=wage, U=unemployed, N=inactive",Core outcome,All countries
+emp_t1,numeric,1=B / 2=W / 3=U / 4=N,Employment state at t=1 (one quarter later),Core outcome,All countries
+trans,string,"BB BW BU BN WB WW WU WN UB UW UU UN NB NW NU NN","Employment transition: t=0 state + t=1 state. E.g. NW = inactive → wage worker.",Core outcome,All countries
+hours,numeric,>=0,Weekly hours worked at t=0. Defined for emp=1 or emp=2 only.,Hours as proxy for labour supply intensity,Most countries
+hours_t1,numeric,>=0,Weekly hours worked at t=1.,Hours as proxy for labour supply intensity,Most countries
+earnings,numeric,>=0,"Monthly labour earnings at t=0, local currency. For emp=1 and emp=2.",Wage determinant of FLFP,Most countries
+earnings_t1,numeric,>=0,Monthly labour earnings at t=1.,Wage determinant of FLFP,Most countries
+years_employed,numeric,>=0,Tenure at current job in years (with fractional months),Seniority / job stability,Partial coverage
+sector,string/numeric,,Sector of employment — original national code,Context,Most countries
+indgen,numeric,10-120,Industry: IPUMS 15-category scheme (10=Agr 20=Mining 30=Food ... 120=Services),Sector segregation,Most countries
+indgen_t1,numeric,10-120,Industry at t=1,Sector segregation,Most countries
+sector_ams,numeric,1=Agriculture / 2=Manufacturing / 3=Services,Broad sector (AMS classification),Sector segregation,Most countries
+sector_ams_t1,numeric,1=Agriculture / 2=Manufacturing / 3=Services,Broad sector at t=1,Sector segregation,Most countries
+occ,string/numeric,,Occupation — original national code,Occupational segregation,Most countries
+isco2,numeric,,2-digit ISCO-08 occupation code,Occupational segregation,Most countries
+occisco,numeric,1-10,1-digit ISCO-08 occupation (floor(isco2/10); 10=armed forces),Occupational segregation,Most countries
+occisco_t1,numeric,1-10,1-digit ISCO-08 occupation at t=1,Occupational segregation,Most countries
+firmcheck,numeric,1-5,"Firm size: 1=1 person, 2=2–5, 3=6–10, 4=11–49, 5=50+",Employer size affects FLFP and formality,Partial coverage
+formal,binary,0/1,1 if employer pays social security / benefits on worker's behalf,Formality strongly correlated with FLFP,Partial coverage
+formal_t1,binary,0/1,Formal at t=1,Formality,Partial coverage
+state_run,binary,0/1,1 if public sector employer,Public vs private employment,Partial coverage
+search_length,numeric,weeks,Duration of unemployment spell (weeks). emp=3 only.,Labour market attachment,Partial coverage
+temp,binary,0/1,1 if temporary or fixed-term job,Job quality / stability,Partial coverage
+employer,binary,0/1,"Among self-employed (emp=1): 1 if hires others, 0 if own-account",Firm creation,Partial coverage
+weight,numeric,>=0,Original cross-sectional survey weight (normalised within year to sum to 1),Sampling,All countries
+adj_weight,numeric,>=0,"Post-stratified (raked) longitudinal weight, normalised within year",Sampling,All countries
+married,numeric,"0=never married, 1=currently married, 2=widowed/divorced/separated",Marital status — key determinant of FLFP,India only (template for others)
+kids4,numeric,>=0,Number of household members aged 0–4,Young children reduce FLFP,India only (template for others)
+kids14,numeric,>=0,Number of household members aged 0–14,Children reduce FLFP,India only (template for others)
+fwork,binary,0/1,1 if unpaid family worker. Subset of self-employed (emp=1).,Distinguishes subsistence from market work,India only
+stathh,numeric,1=head / 2=spouse,Position of respondent in household,Intra-household bargaining,India only
+part_emp,numeric,1-4,Partner's employment state (B/W/U/N as 1/2/3/4),Household income / partner's work affects FLFP,India only
+part_hours,numeric,>=0,Partner's weekly hours,Household time constraint,India only
+part_earnings,numeric,>=0,Partner's monthly earnings,Household income effect on FLFP,India only
+part_edu,numeric,1-7,Partner's Barro-Lee education bin,Assortative mating / household education,India only
+part_occisco,numeric,1-10,Partner's 1-digit ISCO-08 occupation,Partner's job type,India only
+part_indgen,numeric,10-120,Partner's IPUMS industry,Partner's sector,India only
+count,numeric,>=0,Number of matched observations for the country-year-quarter cell. Quality indicator.,Data quality flag,All countries
