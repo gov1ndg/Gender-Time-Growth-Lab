@@ -292,7 +292,7 @@ function legend(){
 }
 function render(){
   stats(); legend();
-  if(paths) paths.style('fill',f=>f.iso&&C[f.iso]?fill(bin(m(f.iso))):'var(--land-none)').classed('sel',f=>f.iso===S.sel);
+  if(paths) paths.style('fill',f=>f.iso&&C[f.iso]?fill(bin(m(f.iso))):'var(--land-none)').classed('sel',f=>!!f.iso&&f.iso===S.sel);
   panel();
 }
 // ---------- panel ----------
