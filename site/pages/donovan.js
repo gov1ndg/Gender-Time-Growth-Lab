@@ -4,7 +4,7 @@ const STATES = [
   ['U', 'Unemployed', 'ILO three-part test: no job, actively looked in the last 4 weeks, available to start. Temporarily absent (sick, holiday) stays in B or W. Laid off counts as U.'],
   ['N', 'Inactive', 'Everyone else: students, homemakers, retired, discouraged workers.'],
 ];
-const SC = {B: '#c2410c', W: '#b45309', U: '#4f46e5', N: '#6b7280'};
+const SC = {B: '#1b3a6b', W: '#b5651d', U: '#a6192e', N: '#7a8494'};
 $('#states').innerHTML = STATES.map(([k, n, d]) => `<div class="card" style="display:flex;gap:12px"><div style="font:700 2rem var(--f-display);color:${SC[k]};width:2rem">${k}</div><div><b>${n}</b><div class="small muted">${d}</div></div></div>`).join('');
 
 const KEY = {fls: ['NW', 'NB', 'WN', 'BN']};

@@ -2,9 +2,9 @@ const rows = DATA.rows, Y0 = 1961, Y1 = 2026, CW = 12, CH = 13, LW = 138;
 const uniq = a => [...new Set(a)].sort();
 fillSelect($('#f-region'), uniq(rows.map(r => r.r)), 'All regions');
 fillSelect($('#f-fam'), DATA.families, 'All sources');
-const FAMCOL = {'IPUMS MTUS':'#3b82f6','IPUMS ATUS':'#6366f1','Eurostat HETUS':'#16a34a','World Bank EHCVM':'#d97706','National TUS':'#64748b'};
-const RAMP = {6:'#0e4a56',5:'#247d7c',4:'#56a8a0',3:'#9dd0c6',2:'#e07a5f',1:'#c9ced1'};
-const STATUS = [['br','In the Bridgman crosswalk','#c2410c'],['dia','In an IPUMS / HETUS harmonised diary','#247d7c'],['nat','National or recall source, not harmonised','#d9c27a']];
+const FAMCOL = {'IPUMS MTUS':'#2f5f9e','IPUMS ATUS':'#6c58a3','Eurostat HETUS':'#3b7d5c','World Bank EHCVM':'#b5651d','National TUS':'#7a8494'};
+const RAMP = {6:'#143f7a',5:'#3570ad',4:'#6a9ccc',3:'#a9c6e3',2:'#c98a4b',1:'#cfd4db'};
+const STATUS = [['br','In the Bridgman crosswalk','#a6192e'],['dia','In an IPUMS / HETUS harmonised diary','#2f5f9e'],['nat','National or recall source, not harmonised','#d4b483']];
 const statusOf = x => x.br ? 'br' : x.fam.some(f => ['IPUMS MTUS','IPUMS ATUS','Eurostat HETUS'].includes(f)) ? 'dia' : 'nat';
 const rank = {br: 3, dia: 2, nat: 1};
 let view = 'country';
@@ -70,7 +70,7 @@ function drawRegions(reg, fam) {
     const w = rows.filter(r => r.r === g && (!fam || r.fams.includes(fam)) && r.rounds.some(x => x.a <= yr && yr <= x.b && (!fam || x.fam.includes(fam)))).map(r => r.n);
     cnt[g + yr] = w.length; who[g + yr] = w; mx = Math.max(mx, w.length);
   }
-  const ramp = ['#d3e9e4', '#9dd0c6', '#56a8a0', '#247d7c', '#0e4a56'];
+  const ramp = ['#dbe7f3', '#a9c6e3', '#6a9ccc', '#3570ad', '#143f7a'];
   $('#legend').innerHTML = `<span>Countries with a round in the field that year:</span>` +
     ramp.map((c, i) => `<span><i class="sw" style="background:${c}"></i>${Math.max(1, Math.round(mx * i / 5) + 1)}–${Math.round(mx * (i + 1) / 5)}</span>`).join('');
   const CW2 = 14, CH2 = 26, top = 22, W = 200 + (Y1 - Y0 + 1) * CW2 + 6, H = top + regions.length * CH2 + 6;
