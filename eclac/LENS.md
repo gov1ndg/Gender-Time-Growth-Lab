@@ -7,9 +7,15 @@ and the Caribbean. Two doors to the same statistics:
 - **CEPALSTAT** (statistics.cepal.org), with a public API. Indicator 2503, *total working
   time by type of work and sex*: average hours per week, population aged 15+, split into paid
   work, unpaid work and their total, for women and men.
-- **Gender Equality Observatory (OIG)** (oig.cepal.org). Its time-use indicators are *total
-  work time* (OIG 2286, hours per week) and *time spent on unpaid domestic and care work*
-  (OIG 2287, share of the day, the SDG 5.4.1 measure).
+- **Gender Equality Observatory (OIG)** (oig.cepal.org). Its time-use pages, *total work
+  time* and *time spent on unpaid domestic and care work* (the SDG 5.4.1 share of the day),
+  draw on the same CEPALSTAT series: 2503 and 3201. The OIG's own page ids (2286, 2287) are
+  not CEPALSTAT ids, so the scripts use the CEPALSTAT ones.
+- The 2026-12-17 pull found **28 time-use indicators**: total working time (2503) and its
+  breakdowns by area, age, schooling, employment status, income quintile, household type,
+  children and labour market status (2506 to 2593, 2744); unpaid working time and the same
+  breakdowns (2640 to 2685); and the SDG 5.4.1 share of the day (3201, 3356 to 3358, and
+  the UN SDG database versions 3830 to 3832).
 
 These are descriptive aggregates. They cannot identify causes and they carry no microdata.
 

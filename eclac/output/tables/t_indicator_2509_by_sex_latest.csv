@@ -1,0 +1,223 @@
+indicator_id,indicator_name,unit,country,iso3,year,type_of_work,years_of_schooling,Women,Men,gap,ratio
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Chile,CHL,2015,Total working time,0 to 5,46.29193115,43.90390015,2.388031000000005,1.054392229206088
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Chile,CHL,2015,Paid work time,0 to 5,10.59741974,27.6594429,-17.06202316,0.383139305383479
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Chile,CHL,2015,Unpaid work time,0 to 5,35.69451141,16.24445724,19.450054169999998,2.1973348128927697
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Chile,CHL,2015,Total working time,6 to 9,52.48301697,44.80395889,7.679058080000004,1.171392400811124
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Chile,CHL,2015,Paid work time,6 to 9,13.39042377,27.95442009,-14.56399632,0.47900917732827847
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Chile,CHL,2015,Unpaid work time,6 to 9,39.09259415,16.8495388,22.243055349999995,2.3200987643649924
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Chile,CHL,2015,Total working time,10 to 12,64.84216309,55.90100098,8.94116211,1.1599463686383529
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Chile,CHL,2015,Paid work time,10 to 12,19.44826317,36.69490051,-17.246637339999996,0.5299990707073865
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Chile,CHL,2015,Unpaid work time,10 to 12,45.39389801,19.20609856,26.18779945,2.3635147902729496
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Chile,CHL,2015,Total working time,13 years or more,68.61826324,58.20180511,10.416458130000002,1.178971392902903
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Chile,CHL,2015,Paid work time,13 years or more,26.09932709,36.90803909,-10.808712000000003,0.7071447774929729
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Chile,CHL,2015,Unpaid work time,13 years or more,42.51893616,21.29376984,21.225166320000003,1.9967782351121723
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Chile,CHL,2015,Total working time,Total,62.17944336,53.97257233,8.206871030000002,1.1520563255688725
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Chile,CHL,2015,Paid work time,Total,19.78459167,34.60265732,-14.818065649999998,0.5717650955831274
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Chile,CHL,2015,Unpaid work time,Total,42.39485168,19.36991692,23.02493476,2.1886955868265026
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,0 to 5,40.34846115,41.23189163,-0.8834304800000012,0.978574097741438
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,0 to 5,9.116235733,25.15638733,-16.040151597,0.3623825477567092
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,0 to 5,31.23222542,16.0755024,15.156723019999998,1.9428459927946014
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,6 to 9,46.49861908,46.90054703,-0.40192795000000103,0.9914302076318448
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,6 to 9,14.78377533,34.60817719,-19.824401860000002,0.42717578706432874
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,6 to 9,31.71484375,12.29237175,19.422472,2.580042679721267
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,10 to 12,46.79698181,48.68489456,-1.8879127499999981,0.961221796471731
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,10 to 12,20.36601639,39.30903625,-18.94301986,0.5181001197911587
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,10 to 12,26.43096542,9.375855446,17.055109974,2.8190457470497994
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,13 years or more,52.25509644,51.64369965,0.6113967900000006,1.0118387488530753
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,13 years or more,28.80147552,41.26098251,-12.459506989999998,0.6980317425310869
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,13 years or more,23.453619,10.38271523,13.07090377,2.2589099749391854
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Total,46.59694672,47.2440567,-0.6471099800000033,0.9863028278009834
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Total,18.125494,35.42286682,-17.297372820000003,0.5116890762146393
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Total,28.47145271,11.82119083,16.650261880000002,2.4085096941117565
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,0 to 5,56.24081421,49.94472122,6.296092990000005,1.1260612300200161
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,0 to 5,15.49678612,37.39453888,-21.89775276,0.41441308234150365
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,0 to 5,40.74403,12.55018234,28.193847660000003,3.2464890864685243
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,6 to 9,61.1870079,54.58213806,6.604869839999999,1.1210078988246948
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,6 to 9,18.05896759,44.40451813,-26.345550539999998,0.40669211941744365
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,6 to 9,43.12804031,10.17761707,32.950423240000006,4.2375381205023075
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,10 to 12,49.35997009,44.82265854,4.537311549999998,1.1012280774454928
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,10 to 12,16.48695374,36.09201813,-19.60506439,0.45680332090645553
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,10 to 12,32.87301636,8.73063755,24.14237881,3.76524809004355
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,13 years or more,56.71428299,48.2630806,8.451202389999999,1.175106982085184
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,13 years or more,27.40214539,38.5281601,-11.12601471,0.7112238248303998
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,13 years or more,29.3121357,9.734918594,19.577217106,3.0110303868453694
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Total,55.79909134,49.63745117,6.161640169999998,1.1241328880666617
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Total,18.58640862,39.62346649,-21.037057869999998,0.4690757842878477
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Total,37.21268082,10.01398277,27.198698050000004,3.7160719840144085
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,0 to 5,41.83232498,46.00569534,-4.17337036,0.9092857888755476
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,0 to 5,10.92590427,40.33113098,-29.405226709999997,0.27090498095424353
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,0 to 5,30.90642166,5.674564362,25.231857298,5.446483586822343
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,6 to 9,44.01626587,45.34049988,-1.324234010000005,0.9707935727769924
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,6 to 9,13.87838745,38.34946823,-24.47108078,0.36189256567430633
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,6 to 9,30.13787842,6.991033077,23.146845343,4.310933461200673
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,10 to 12,43.8817749,43.18020248,0.7015724200000051,1.0162475481749988
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,10 to 12,18.46675491,34.74275208,-16.275997170000004,0.5315282700540744
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,10 to 12,25.41501999,8.437448502,16.977571488000002,3.012168902005821
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,13 years or more,47.48008347,45.76295853,1.717124939999998,1.0375221575518185
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,13 years or more,26.16397285,37.10467911,-10.940706259999999,0.7051394454169692
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,13 years or more,21.3161087,8.658278465,12.657830235,2.4619338343260364
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Total,43.37532806,45.35392761,-1.9785995499999984,0.9563742402419027
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Total,14.30924702,38.62788773,-24.318640709999997,0.3704382471031895
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Total,29.066082,6.726038456,22.340043544,4.321426674875973
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,0 to 5,45.21076202,48.59597397,-3.3852119500000057,0.9303396624566098
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Panama,PAN,2011,Paid work time,0 to 5,9.626589775,33.31180954,-23.685219765,0.28898429439687534
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,0 to 5,35.5841713,15.28416634,20.300004960000003,2.3281722083116247
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,6 to 9,50.08304977,53.33941269,-3.256362920000001,0.9389501541960079
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Panama,PAN,2011,Paid work time,6 to 9,15.27318382,39.77835083,-24.50516701,0.38395719031371417
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,6 to 9,34.80986786,13.56106281,21.248805049999998,2.5668982105392963
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,10 to 12,55.18283463,56.92698669,-1.7441520599999976,0.9693615952395671
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Panama,PAN,2011,Paid work time,10 to 12,24.38745689,43.47940826,-19.09195137,0.5608967064171356
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,10 to 12,30.79537773,13.44757462,17.34780311,2.2900321136124693
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,13 years or more,60.90748978,58.5212059,2.3862838800000006,1.040776396236223
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Panama,PAN,2011,Paid work time,13 years or more,32.61339569,43.77295685,-11.159561160000003,0.7450580915006202
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,13 years or more,28.29409409,14.74825096,13.545843130000002,1.9184711574775102
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,Total,54.79732513,55.64888382,-0.8515586900000045,0.9846976501315925
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Panama,PAN,2011,Paid work time,Total,23.28752899,41.73641205,-18.44888306,0.5579667212912711
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,Total,31.50979614,13.91247463,17.59732151,2.264859198524914
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,0 to 5,51.84558487,52.97750092,-1.1319160499999938,0.9786340233053032
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,0 to 5,11.59033966,36.604702,-25.014362340000005,0.3166352688788451
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,0 to 5,40.25524902,16.37279701,23.88245201,2.4586665916283783
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,6 to 9,62.37218475,59.78171158,2.5904731700000028,1.0433322014632087
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,6 to 9,17.02694702,43.53155136,-26.50460434,0.3911403680330496
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,6 to 9,45.34524155,16.25016022,29.095081329999996,2.7904488901094657
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,10 to 12,67.64519501,64.19972229,3.445472719999998,1.0536680315288012
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,10 to 12,21.13430977,48.28795242,-27.153642650000002,0.4376725189375922
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,10 to 12,46.51088333,15.91176796,30.59911537,2.923049371190051
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,13 years or more,66.84090424,61.83172607,5.009178169999998,1.0810130735203654
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,13 years or more,27.05963898,44.02864075,-16.969001770000002,0.6145917411724776
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,13 years or more,39.78126526,17.80308533,21.97817993,2.2345152271423734
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,Total,64.82614899,61.50671387,3.3194351199999943,1.0539686631123868
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,Total,22.06612968,44.61618805,-22.55005837,0.494576758894578
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,Total,42.7600174,16.89052582,25.869491580000002,2.5315977640771874
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,0 to 5,33.02536011,34.37781525,-1.3524551399999964,0.960659072423167
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,0 to 5,7.738852501,21.5149231,-13.776070599,0.35969696312788585
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,0 to 5,25.28650665,12.86289501,12.423611639999999,1.9658487945630831
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,6 to 9,37.14171219,37.97942352,-0.8377113299999976,0.9779430214479464
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,6 to 9,12.95959568,26.90273094,-13.943135260000002,0.4817204509424425
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,6 to 9,24.18211746,11.07669163,13.105425830000001,2.1831534421799192
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,10 to 12,40.78205109,41.35481644,-0.5727653499999974,0.9861499723779212
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,10 to 12,18.92578888,30.8067627,-11.880973820000001,0.6143387756870669
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,10 to 12,21.85626221,10.54805183,11.30821038,2.0720662509296752
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,13 years or more,42.74399185,42.87932587,-0.13533402000000194,0.9968438398399662
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,13 years or more,24.62392044,32.53136826,-7.907447820000002,0.7569285202884362
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,13 years or more,18.12007332,10.34795666,7.77211666,1.751077426719721
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Total,38.92572784,39.39606094,-0.47033309999999773,0.9880614181017663
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Total,16.79312706,28.26912308,-11.47599602,0.5940448528409039
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Total,22.13259888,11.12693882,11.00566006,1.9891004379585508
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,0 to 5,46.39608765,53.60291672,-7.206829070000005,0.8655515499717008
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,0 to 5,10.35644531,40.98336792,-30.62692261,0.2526987369660761
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,0 to 5,36.03963852,12.6195488,23.420089719999996,2.855857930514916
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,6 to 9,45.07841492,45.2932663,-0.21485137999999893,0.9952564388141731
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,6 to 9,10.23944378,33.76240921,-23.52296543,0.30327941694893046
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,6 to 9,34.83897018,11.53085995,23.308110229999997,3.0213679058689804
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,10 to 12,53.5107193,54.4306221,-0.9199028000000027,0.9830995354359545
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,10 to 12,16.71652222,42.77845383,-26.061931609999995,0.390769668451105
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,10 to 12,36.794197080000004,11.65216923,25.142027850000005,3.1577122125268002
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,13 years or more,54.87919998,50.86128616,4.017913820000004,1.0789974875460366
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,13 years or more,25.3933506,37.43229294,-12.038942340000002,0.6783808472727773
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,13 years or more,29.48584938,13.42899418,16.0568552,2.1956856176104176
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Total,50.9902153,51.87468719,-0.8844718900000004,0.982949836656162
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Total,16.90604782,39.49923706,-22.593189239999997,0.42800947760888225
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Total,34.08416748,12.37544918,21.708718299999997,2.7541761906374695
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,0 to 5,35.19801712,46.03618622,-10.838169099999995,0.7645728286829405
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,0 to 5,13.62558651,35.99596786,-22.370381350000002,0.3785309111007746
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,0 to 5,21.57243156,10.04021931,11.532212249999999,2.1486016285036706
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,6 to 9,43.38373947,47.56010056,-4.17636109,0.9121877153154615
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,6 to 9,17.71667862,37.73854446,-20.02186584,0.46945845086257465
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,6 to 9,25.66705894,9.821556091,15.845502849,2.6133393427870413
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,10 to 12,50.21203995,48.71600723,1.4960327199999952,1.030709263855243
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,10 to 12,22.97013092,37.63148499,-14.661354069999998,0.6103966114040933
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,10 to 12,27.24191093,11.08452415,16.15738678,2.4576527202568275
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,13 years or more,55.83269119,50.92049408,4.912197110000001,1.0964679781441744
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,13 years or more,30.13560867,37.4907608,-7.355152129999997,0.8038142738890485
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,13 years or more,25.69708252,13.42973423,12.26734829,1.9134468396698867
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,Total,48.08729553,48.44462967,-0.35733413999999897,0.9926238647620155
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,Total,22.61315918,37.52057266,-14.907413479999999,0.602686941505759
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,Total,25.47413635,10.92405701,14.550079339999998,2.3319300079339293
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,0 to 5,47.10231781,50.58883286,-3.486515049999994,0.9310813305448535
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,0 to 5,8.599139214,31.84542847,-23.246289256000004,0.27002743021971964
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,0 to 5,38.50318146,18.7434063,19.75977516,2.054225408323993
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,6 to 9,50.42575455,54.48603058,-4.060276029999997,0.9254804215543206
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,6 to 9,12.62144089,36.81991959,-24.198478699999995,0.3427883882024524
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,6 to 9,37.80431366,17.66611099,20.13820267,2.1399341191391437
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,10 to 12,53.53620148,53.96501923,-0.42881775000000033,0.9920537830594969
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,10 to 12,19.08111572,37.17026901,-18.08915329,0.5133434927486418
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,10 to 12,34.45508575,16.79475021,17.660335540000002,2.051539041615791
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,13 years or more,61.05226898,58.46796799,2.5843009900000027,1.0442002874196348
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,13 years or more,30.13155365,39.12580109,-8.994247440000002,0.7701197882361365
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,13 years or more,30.92071533,19.34216499,11.57855034,1.5986170806621787
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Total,53.79970551,54.9449501,-1.1452445899999972,0.9791565086888668
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Total,18.62624359,36.99349594,-18.36725235,0.5035004969578984
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Total,35.17346191,17.95145607,17.22200584,1.9593654003800263
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,0 to 5,47.10231781,50.58883286,-3.486515049999994,0.9310813305448535
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,0 to 5,8.599139214,31.84542847,-23.246289256000004,0.27002743021971964
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,0 to 5,38.50318146,18.7434063,19.75977516,2.054225408323993
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,6 to 9,50.42575455,54.48603058,-4.060276029999997,0.9254804215543206
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,6 to 9,12.62144089,36.81991959,-24.198478699999995,0.3427883882024524
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,6 to 9,37.80431366,17.66611099,20.13820267,2.1399341191391437
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,10 to 12,53.53620148,53.96501923,-0.42881775000000033,0.9920537830594969
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,10 to 12,19.08111572,37.17026901,-18.08915329,0.5133434927486418
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,10 to 12,34.45508575,16.79475021,17.660335540000002,2.051539041615791
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,13 years or more,61.05226898,58.46796799,2.5843009900000027,1.0442002874196348
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,13 years or more,30.13155365,39.12580109,-8.994247440000002,0.7701197882361365
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,13 years or more,30.92071533,19.34216499,11.57855034,1.5986170806621787
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Total,56.28871155,46.69820404,9.590507510000002,1.205372084583491
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Total,14.4067049,38.38967514,-23.98297024,0.3752755095598342
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Total,41.8820076,8.308527946,33.573479654,5.040845727691556
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Uruguay,URY,2022,Total working time,6 to 9,46,44,2,1.0454545454545454
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Uruguay,URY,2022,Paid work time,6 to 9,10.7,25.4,-14.7,0.421259842519685
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Uruguay,URY,2022,Unpaid work time,6 to 9,35.4,18.6,16.799999999999997,1.9032258064516128
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Uruguay,URY,2022,Total working time,10 to 12,54.2,50.6,3.6000000000000014,1.0711462450592886
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Uruguay,URY,2022,Paid work time,10 to 12,19.5,32.6,-13.100000000000001,0.598159509202454
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Uruguay,URY,2022,Unpaid work time,10 to 12,34.7,18,16.700000000000003,1.927777777777778
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Uruguay,URY,2022,Total working time,13 years or more,58.6,51.8,6.800000000000004,1.1312741312741315
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Uruguay,URY,2022,Paid work time,13 years or more,28.2,33.8,-5.599999999999998,0.834319526627219
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Uruguay,URY,2022,Unpaid work time,13 years or more,30.4,18.1,12.299999999999997,1.6795580110497235
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Uruguay,URY,2022,Total working time,Total,54.5,50.1,4.399999999999999,1.087824351297405
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Uruguay,URY,2022,Paid work time,Total,20.9,32.1,-11.200000000000003,0.6510903426791277
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Uruguay,URY,2022,Unpaid work time,Total,33.6,18.1,15.5,1.856353591160221
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Argentina,ARG,2021,Total working time,0 to 5,46.8,48.5,-1.7000000000000028,0.9649484536082473
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Argentina,ARG,2021,Paid work time,0 to 5,8.6,27.4,-18.799999999999997,0.31386861313868614
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Argentina,ARG,2021,Unpaid work time,0 to 5,38.2,21,17.200000000000003,1.8190476190476192
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Argentina,ARG,2021,Total working time,6 to 9,47.9,54.7,-6.800000000000004,0.8756855575868372
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Argentina,ARG,2021,Paid work time,6 to 9,10.4,37.1,-26.700000000000003,0.2803234501347709
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Argentina,ARG,2021,Unpaid work time,6 to 9,37.5,17.6,19.9,2.130681818181818
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Argentina,ARG,2021,Total working time,10 to 12,52.6,54.2,-1.6000000000000014,0.9704797047970479
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Argentina,ARG,2021,Paid work time,10 to 12,19.8,36.6,-16.8,0.5409836065573771
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Argentina,ARG,2021,Unpaid work time,10 to 12,32.9,17.5,15.399999999999999,1.88
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Argentina,ARG,2021,Total working time,13 years or more,55,51.3,3.700000000000003,1.0721247563352827
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Argentina,ARG,2021,Paid work time,13 years or more,26.2,35.1,-8.900000000000002,0.7464387464387464
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Argentina,ARG,2021,Unpaid work time,13 years or more,28.8,16.2,12.600000000000001,1.777777777777778
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Argentina,ARG,2021,Total working time,Total,52.5,54.1,-1.6000000000000014,0.9704251386321626
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Argentina,ARG,2021,Paid work time,Total,19.3,36.6,-17.3,0.5273224043715847
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Argentina,ARG,2021,Unpaid work time,Total,33.2,17.6,15.600000000000001,1.8863636363636365
+2509,"Total working time by years of study, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,0 to 5,63.4,61.9,1.5,1.024232633279483
+2509,"Total working time by years of study, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,0 to 5,12.6,32.8,-20.199999999999996,0.38414634146341464
+2509,"Total working time by years of study, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,0 to 5,50.9,29.1,21.799999999999997,1.7491408934707902
+2509,"Total working time by years of study, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,6 to 9,66.4,66.4,0,1
+2509,"Total working time by years of study, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,6 to 9,19.4,42.2,-22.800000000000004,0.45971563981042646
+2509,"Total working time by years of study, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,6 to 9,47.1,24.2,22.900000000000002,1.9462809917355373
+2509,"Total working time by years of study, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,10 to 12,69.7,70.6,-0.8999999999999915,0.9872521246458925
+2509,"Total working time by years of study, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,10 to 12,20.7,48.9,-28.2,0.4233128834355828
+2509,"Total working time by years of study, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,10 to 12,49,21.7,27.3,2.2580645161290325
+2509,"Total working time by years of study, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,13 years or more,71.2,69,2.200000000000003,1.0318840579710145
+2509,"Total working time by years of study, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,13 years or more,31.1,47.9,-16.799999999999997,0.6492693110647182
+2509,"Total working time by years of study, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,13 years or more,40.1,21.1,19,1.900473933649289
+2509,"Total working time by years of study, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Total,64.6,63.5,1.0999999999999943,1.0173228346456693
+2509,"Total working time by years of study, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Total,20.9,41,-20.1,0.5097560975609756
+2509,"Total working time by years of study, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Total,43.6,22.5,21.1,1.9377777777777778
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,0 to 5,59.9,57,2.8999999999999986,1.050877192982456
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,0 to 5,16.3,34.8,-18.499999999999996,0.4683908045977012
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,0 to 5,43.7,22.1,21.6,1.9773755656108598
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,6 to 9,50.2,42.8,7.400000000000006,1.1728971962616823
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,6 to 9,14.9,27.6,-12.700000000000001,0.5398550724637681
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,6 to 9,35.3,15.2,20.099999999999998,2.3223684210526314
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,10 to 12,62.8,58.7,4.099999999999994,1.06984667802385
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,10 to 12,23.5,43.6,-20.1,0.5389908256880733
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,10 to 12,39.2,15.1,24.1,2.5960264900662255
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,13 years or more,64.7,58.8,5.900000000000006,1.1003401360544218
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,13 years or more,29.8,43,-13.2,0.6930232558139535
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,13 years or more,34.9,15.8,19.099999999999998,2.2088607594936707
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Total,60.9,56,4.899999999999999,1.0875
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Total,22.5,39.6,-17.1,0.5681818181818181
+2509,"Total working time by years of study, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Total,38.4,16.4,22,2.3414634146341466

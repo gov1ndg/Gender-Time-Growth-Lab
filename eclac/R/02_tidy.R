@@ -4,7 +4,8 @@
 # Writes eclac/data/clean/
 #   timeuse_long.csv   one row per published value: indicator, country, year, sex,
 #                      every other breakdown, value, unit, source and note ids
-#   indicators.csv     one row per indicator: name, unit, definition, method,
+#   indicators_all_downloaded.csv  every indicator in the raw pull
+#   indicators.csv     one row per time-use indicator kept: name, unit, definition, method,
 #                      dimensions, countries, years, last update
 #   sources.csv        survey behind each source id
 #   footnotes.csv      text of every note id
@@ -30,6 +31,7 @@ clean_dim_name <- function(x) {
   x <- sub("__.*$", "", x)
   x <- tolower(gsub("[^A-Za-z0-9]+", "_", x))
   x <- sub("^years?$", "year", x)
+  x <- sub("^quintil_de_ingreso.*$", "income_quintile", x)
   gsub("^_|_$", "", x)
 }
 
@@ -44,7 +46,13 @@ read_indicator <- function(f) {
   # Lookup table: dimension id -> clean name; member id -> member label
   dim_names <- setNames(clean_dim_name(dims$name), dims$id)
   members <- map2_dfr(dims$id, dims$members, function(id, m)
-    tibble(dim_id = as.character(id), member_id = as.character(m$id), label = m$name))
+    tibble(dim_id = as.character(id), member_id = as.character(m$id), label = m$name)) %>%
+    # ECLAC sometimes leaves an English label as "Translation in progress..." for two
+    # different members; keep them apart by adding the member id.
+    group_by(dim_id) %>%
+    mutate(label = ifelse(duplicated(label) | duplicated(label, fromLast = TRUE),
+                          paste0(label, " [member ", member_id, "]"), label)) %>%
+    ungroup()
 
   dim_cols <- grep("^dim_\\d+$", names(d), value = TRUE)
   long <- d %>%
@@ -70,6 +78,14 @@ read_indicator <- function(f) {
            n_notes        = ifelse(is.na(notes_ids) | notes_ids == "", 0L,
                                    lengths(strsplit(notes_ids, ",")))) %>%
     select(-row)
+  n_blank <- sum(is.na(out$value))
+  out <- filter(out, !is.na(value))   # cells ECLAC publishes empty
+  # A few cells are published twice with the same value (differing only in source or
+  # note ids). Keep the first so each breakdown has one value.
+  key <- setdiff(names(out), c("value", "source_id", "notes_ids", "n_notes"))
+  n_before <- nrow(out)
+  out <- distinct(out, across(all_of(key)), .keep_all = TRUE)
+  n_dupes <- n_before - nrow(out)
 
   meta <- tibble(
     indicator_id = md$indicator_id, indicator_name = md$indicator_name,
@@ -77,7 +93,7 @@ read_indicator <- function(f) {
     definition = strip_html(md$definition), calculation_methodology = strip_html(md$calculation_methodology),
     last_update = md$last_update %||% NA,
     dimensions = paste(setdiff(unname(dim_names), c("country", "year")), collapse = "; "),
-    n_values = nrow(out), n_countries = n_distinct(out$country), years = paste(range(out$year, na.rm = TRUE), collapse = "-"),
+    n_values = nrow(out), n_blank_cells_dropped = n_blank, n_duplicate_cells_dropped = n_dupes, n_countries = n_distinct(out$country), years = paste(range(out$year, na.rm = TRUE), collapse = "-"),
     raw_file = basename(f))
   srcs  <- if (NROW(b$sources))   as_tibble(b$sources)   %>% transmute(source_id = id, source = description, indicator_id = md$indicator_id) else NULL
   notes <- if (NROW(b$footnotes)) as_tibble(b$footnotes) %>% transmute(note_id = id, note = strip_html(description), indicator_id = md$indicator_id) else NULL
@@ -85,6 +101,10 @@ read_indicator <- function(f) {
 }
 
 parts <- map(files, read_indicator) %>% compact()
+all_meta <- bind_rows(map(parts, "meta"))
+write_csv(all_meta, file.path(CLEAN_DIR, "indicators_all_downloaded.csv"), na = "")
+keep  <- grepl(TIME_USE_KEEP, all_meta$indicator_name, ignore.case = TRUE)
+parts <- parts[keep]
 long  <- bind_rows(map(parts, "data")) %>%
   left_join(bind_rows(map(parts, "sources")) %>% distinct(source_id, source),
             by = "source_id", relationship = "many-to-one") %>%
@@ -96,4 +116,4 @@ write_csv(distinct(bind_rows(map(parts, "sources"))),file.path(CLEAN_DIR, "sourc
 write_csv(distinct(bind_rows(map(parts, "notes"))),  file.path(CLEAN_DIR, "footnotes.csv"),    na = "")
 writeLines(raw_dir, file.path(CLEAN_DIR, "raw_folder.txt"))
 message("Tidy tables written from ", raw_dir, ": ", nrow(long), " values across ",
-        length(parts), " indicators")
+        length(parts), " time-use indicators (of ", nrow(all_meta), " downloaded)")

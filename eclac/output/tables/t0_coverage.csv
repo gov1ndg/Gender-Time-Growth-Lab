@@ -1,0 +1,30 @@
+indicator_id,indicator_name,unit,countries,country_rounds,first_year,last_year,values
+2503,Total working time by type of work and sex,Average hours per week,16,35,2007,2024,210
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,11,24,2007,2024,420
+2507,"Total working time by age group, type of work and sex",Average hours per week,15,34,2007,2024,990
+2509,"Total working time by years of study, type of work and sex",Average hours per week,15,33,2007,2024,984
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,15,34,2007,2024,1082
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,13,29,2007,2024,906
+2592,"Total working time by type of household, type of work and sex",Average hours per week,15,34,2007,2024,1356
+2593,"Total working time by presence of children in the household, type of work and sex",Average hours per week,15,32,2007,2024,576
+2640,Unpaid working time by sex,Average hours per week,16,36,2007,2024,72
+2642,Unpaid working time by geographic area and sex,Average hours per week,11,24,2007,2024,140
+2643,Unpaid working time by age group and sex,Average hours per week,15,34,2007,2024,340
+2644,Unpaid working time by years of study and sex,Average hours per week,15,33,2007,2024,328
+2645,Unpaid working time by status in employment and sex,Average hours per week,15,34,2007,2024,360
+2646,Unpaid working time by quintiles and sex,Average hours per week,13,30,2007,2024,360
+2647,Unpaid working time by type of household and sex,Average hours per week,15,33,2007,2024,450
+2648,Unpaid working time by presence of children in the household and sex,Average hours per week,15,32,2007,2024,192
+2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
+",Average hours per week,13,23,2007,2022,92
+2653,Unpaid Working Time of the Population between 20 and 59 Years Old by Poverty Status and Sex,Average hours per week,13,20,2007,2019,80
+2656,"Unpaid Work Time of the Population between 20 and 59 Years Old by Poverty Status, Presence of Children in the Household and Sex",Average hours per week,13,19,2007,2019,224
+2685,Unpaid working time by labour market status and sex,Average hours per week,15,35,2007,2024,440
+2744,Total working time by labour market status and sex,Average hours per week,15,34,2007,2024,1013
+3201,"Proportion of time spent on unpaid domestic and care work, by sex",Percentages,18,37,1998,2024,74
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,12,24,1998,2024,140
+3357,"Proportion of time spent on unpaid domestic and care work, by age groups and sex",Percentages,16,34,2001,2024,404
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,15,32,2009,2024,188
+3830,"Proportion of time spent on unpaid domestic chores and care work, by sex, age and location (%) SL_DOM_TSPD",Percentage,18,52,2001,2026,1000
+3831,"Proportion of time spent on unpaid care work, by sex, age and location (%) SL_DOM_TSPDCW",Percentage,16,43,2002,2025,632
+3832,"Proportion of time spent on unpaid domestic chores, by sex, age and location (%) SL_DOM_TSPDDC",Percentage,16,43,2002,2025,632

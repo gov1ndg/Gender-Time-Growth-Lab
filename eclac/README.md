@@ -17,7 +17,8 @@ eclac/
   report/index.qmd      Quarto report
   site/index.html       rendered report (self-contained HTML)
   data/raw/<date>/      untouched API responses, manifest.csv, inventory.csv, download_log.txt
-  data/clean/           timeuse_long.csv, indicators.csv, sources.csv, footnotes.csv
+  data/clean/           timeuse_long.csv (the 28 time-use indicators, one row per value),
+                        indicators.csv, indicators_all_downloaded.csv, sources.csv, footnotes.csv
   output/tables/        descriptive tables (CSV)
   output/figures/       figures (PNG)
 ```
@@ -42,6 +43,15 @@ quarto render eclac/report/index.qmd --output-dir ../site
 
 The download can also run on GitHub's servers: **Actions > ECLAC time-use download > Run
 workflow**. It commits the new dated folder in `eclac/data/raw/`.
+
+## What the download brings in
+`01_download.R` searches CEPALSTAT's thematic tree for time-use words and also pulls the
+ECLAC gender pages' related labour market and income indicators: 55 indicators in the
+2026-12-17 pull. All of them stay untouched in `data/raw/<date>/`. `02_tidy.R` keeps the
+28 whose names mark them as time use (`TIME_USE_KEEP` in `00_config.R`), drops cells ECLAC
+publishes empty, collapses a handful of cells published twice with the same value, and
+labels two household types that ECLAC's English labels leave as "Translation in
+progress..." by their member id.
 
 ## Where every number comes from
 - Each figure on the report is ECLAC's own published value from the API, never recomputed.

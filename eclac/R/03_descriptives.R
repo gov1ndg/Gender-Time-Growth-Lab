@@ -50,10 +50,16 @@ if (any(long$indicator_id == 2503)) {
   save_fig(fig_tradeoff(w),        "f3_women_paid_vs_unpaid.png", h = 5.5)
   save_fig(fig_gap_trend(w),       "f4_unpaid_gap_over_time.png", h = 6)
 }
+save_fig <- function(p, name, h = 6) if (!is.null(p))
+  ggsave(file.path(FIG_DIR, name), p, width = 8, height = h, dpi = 200, bg = "white")
+save_fig(fig_quintile(long), "f5_unpaid_by_income_quintile.png", h = 7)
+save_fig(fig_children(long), "f6_unpaid_by_children.png", h = 6.5)
+save_fig(fig_status(long),   "f7_unpaid_by_labour_status.png", h = 6.5)
+save_fig(fig_sdg(long),      "f8_sdg_541_share_of_day.png", h = 6.5)
 
 # Any other sex-disaggregated indicator: latest-round women vs men
 for (id in setdiff(unique(long$indicator_id), 2503)) {
   t <- sex_gap_table(long, id)
-  if (!is.null(t)) write_csv(t, file.path(TAB_DIR, sprintf("t_indicator_%s_sex_gap_latest.csv", id)))
+  if (!is.null(t)) write_csv(t, file.path(TAB_DIR, sprintf("t_indicator_%s_by_sex_latest.csv", id)))
 }
 message("Tables in ", TAB_DIR, "; figures in ", FIG_DIR)

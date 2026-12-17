@@ -1,0 +1,922 @@
+note_id,note,indicator_id
+14608,The questionnaire is structured in 2 blocks: Household block and Individual block. The individual block reveals the use of time by the population over 14 years of age. A household member is randomly selected using the Kish method.,2503
+8666,"The indicator reported is calculated on the total population between 15 and 74 years old, not on the population participating in paid and/or unpaid work.",2503
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,2503
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2503
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2503
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2503
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2503
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2503
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2503
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2503
+15052,Unpaid work excludes time dedicated to caring for household members aged 13 to 64 since it was not considered in the survey.,2503
+14063,"Unpaid work excludes time spent caring for household members between the ages of 13 and 74, as it was not considered in the survey.",2503
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2503
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2503
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2503
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2503
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2503
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2503
+6913,Paid work excludes time spent on employment-seeking or setting up a business as it was not considered in the survey.,2503
+14060,Paid work excludes unpaid time spent in training,2503
+6915,Paid work excludes time spent on commuting to and from work as they were not considered in the survey.,2503
+7066,Metropolitan area.,2503
+6918,Average daily hours.,2503
+7422,The disaggregation of unpaid work activities in the 2009 survey overestimates the hours unlike 2014 where the survey adds such activities.,2503
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2503
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2503
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2503
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2503
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2503
+7987,The survey has national urban reach.,2503
+15053,"The survey has age ranges different from those defined in CAUTAL with respect to care work. It asks about the time dedicated to unpaid care work for household members ages 0 to 12, ages 12 to 64, and ages 65 and older.",2503
+14062,"The survey has different age intervals than those defined in CAUTAL with respect to care work. Questions are asked about the time spent on unpaid care work for household members under 12 years of age, on unpaid care work for people over 75 years of age, and to household members with disabilities or dependency (any age range).",2503
+14609,"The survey has age intervals other than those defined in CAUTAL with respect to care work. Questions are asked about the time devoted to unpaid care work to household members from 0 to 14 years of age, from 15 to 64 years of age, and from 65 years and over. About people with disabilities is asked for all ages.",2503
+14606,Participation in activities is measured by evaluating whether the person dedicated at least 10 minutes to the activity,2503
+8661,"The questionnaires are differentiated by day of week (Monday to Thursday) and weekend day (Friday to Sunday), however the database does not present the variable that allows to identify this difference, and therefore for the weekly calculation it is multiply by 7 the day type, which would cause distortions.",2503
+8662,Data used in the report considers the population between 15 and 74 years old.,2503
+8034,The time commuting to and from work is measured as intervals of 30 minutes or one hour which are included in paid work as the midpoint of the respective interval.,2503
+7065,Time use module applied to population aged 18 and over.,2503
+8031,The time spent on unpaid care of household members is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2503
+8029,The time spent on unpaid domestic work for own household is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2503
+8626,"The time spent at the workplace it is composed by the number of days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data. When not distinguishing day of week of weekend day it could be overestimating the weekly total.",2503
+7991,The time spent at the workplace is measured in weekly hours.,2503
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",2503
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2503
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2503
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2503
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2503
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2503
+8050,The time spent on commuting to and from work is composed of the hours spent yesterday multiplied by 5.,2503
+7992,The time spent on commuting to and from work is composed of the hours spent on a week day multiplied by 5.,2503
+14061,"For all working times, the hours are asked on a weekly basis",2503
+14607,"A diary of activities was used to collect the information on the use of time. Everything done in the last 24 hours of the previous day is recorded, in 10-minute intervals. The questionnaire allowed recording up to 3 activities simultaneously. Variables without simultaneity were used to calculate the time use indicators.. Follow CAUTAL structure in the questionnaire.",2503
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,2506
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2506
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2506
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2506
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2506
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2506
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2506
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2506
+14063,"Unpaid work excludes time spent caring for household members between the ages of 13 and 74, as it was not considered in the survey.",2506
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2506
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2506
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2506
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2506
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2506
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2506
+6913,Paid work excludes time spent on employment-seeking or setting up a business as it was not considered in the survey.,2506
+14060,Paid work excludes unpaid time spent in training,2506
+6915,Paid work excludes time spent on commuting to and from work as they were not considered in the survey.,2506
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2506
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2506
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2506
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2506
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2506
+14062,"The survey has different age intervals than those defined in CAUTAL with respect to care work. Questions are asked about the time spent on unpaid care work for household members under 12 years of age, on unpaid care work for people over 75 years of age, and to household members with disabilities or dependency (any age range).",2506
+8661,"The questionnaires are differentiated by day of week (Monday to Thursday) and weekend day (Friday to Sunday), however the database does not present the variable that allows to identify this difference, and therefore for the weekly calculation it is multiply by 7 the day type, which would cause distortions.",2506
+8034,The time commuting to and from work is measured as intervals of 30 minutes or one hour which are included in paid work as the midpoint of the respective interval.,2506
+8626,"The time spent at the workplace it is composed by the number of days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data. When not distinguishing day of week of weekend day it could be overestimating the weekly total.",2506
+7991,The time spent at the workplace is measured in weekly hours.,2506
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",2506
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2506
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2506
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2506
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2506
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2506
+7992,The time spent on commuting to and from work is composed of the hours spent on a week day multiplied by 5.,2506
+14061,"For all working times, the hours are asked on a weekly basis",2506
+14608,The questionnaire is structured in 2 blocks: Household block and Individual block. The individual block reveals the use of time by the population over 14 years of age. A household member is randomly selected using the Kish method.,2507
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,2507
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2507
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2507
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2507
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2507
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2507
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2507
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2507
+14063,"Unpaid work excludes time spent caring for household members between the ages of 13 and 74, as it was not considered in the survey.",2507
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2507
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2507
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2507
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2507
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2507
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2507
+6913,Paid work excludes time spent on employment-seeking or setting up a business as it was not considered in the survey.,2507
+14060,Paid work excludes unpaid time spent in training,2507
+6915,Paid work excludes time spent on commuting to and from work as they were not considered in the survey.,2507
+7066,Metropolitan area.,2507
+7422,The disaggregation of unpaid work activities in the 2009 survey overestimates the hours unlike 2014 where the survey adds such activities.,2507
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2507
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2507
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2507
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2507
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2507
+7987,The survey has national urban reach.,2507
+14062,"The survey has different age intervals than those defined in CAUTAL with respect to care work. Questions are asked about the time spent on unpaid care work for household members under 12 years of age, on unpaid care work for people over 75 years of age, and to household members with disabilities or dependency (any age range).",2507
+14609,"The survey has age intervals other than those defined in CAUTAL with respect to care work. Questions are asked about the time devoted to unpaid care work to household members from 0 to 14 years of age, from 15 to 64 years of age, and from 65 years and over. About people with disabilities is asked for all ages.",2507
+14606,Participation in activities is measured by evaluating whether the person dedicated at least 10 minutes to the activity,2507
+8661,"The questionnaires are differentiated by day of week (Monday to Thursday) and weekend day (Friday to Sunday), however the database does not present the variable that allows to identify this difference, and therefore for the weekly calculation it is multiply by 7 the day type, which would cause distortions.",2507
+8034,The time commuting to and from work is measured as intervals of 30 minutes or one hour which are included in paid work as the midpoint of the respective interval.,2507
+7065,Time use module applied to population aged 18 and over.,2507
+8031,The time spent on unpaid care of household members is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2507
+8029,The time spent on unpaid domestic work for own household is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2507
+8626,"The time spent at the workplace it is composed by the number of days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data. When not distinguishing day of week of weekend day it could be overestimating the weekly total.",2507
+7991,The time spent at the workplace is measured in weekly hours.,2507
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",2507
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2507
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2507
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2507
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2507
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2507
+8050,The time spent on commuting to and from work is composed of the hours spent yesterday multiplied by 5.,2507
+7992,The time spent on commuting to and from work is composed of the hours spent on a week day multiplied by 5.,2507
+14061,"For all working times, the hours are asked on a weekly basis",2507
+14607,"A diary of activities was used to collect the information on the use of time. Everything done in the last 24 hours of the previous day is recorded, in 10-minute intervals. The questionnaire allowed recording up to 3 activities simultaneously. Variables without simultaneity were used to calculate the time use indicators.. Follow CAUTAL structure in the questionnaire.",2507
+14608,The questionnaire is structured in 2 blocks: Household block and Individual block. The individual block reveals the use of time by the population over 14 years of age. A household member is randomly selected using the Kish method.,2509
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,2509
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2509
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2509
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2509
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2509
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2509
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2509
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2509
+14063,"Unpaid work excludes time spent caring for household members between the ages of 13 and 74, as it was not considered in the survey.",2509
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2509
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2509
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2509
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2509
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2509
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2509
+6913,Paid work excludes time spent on employment-seeking or setting up a business as it was not considered in the survey.,2509
+14060,Paid work excludes unpaid time spent in training,2509
+6915,Paid work excludes time spent on commuting to and from work as they were not considered in the survey.,2509
+8860,ILO estimates based on country data; only contributory schemes,2509
+7066,Metropolitan area.,2509
+7422,The disaggregation of unpaid work activities in the 2009 survey overestimates the hours unlike 2014 where the survey adds such activities.,2509
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2509
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2509
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2509
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2509
+7987,The survey has national urban reach.,2509
+14062,"The survey has different age intervals than those defined in CAUTAL with respect to care work. Questions are asked about the time spent on unpaid care work for household members under 12 years of age, on unpaid care work for people over 75 years of age, and to household members with disabilities or dependency (any age range).",2509
+14609,"The survey has age intervals other than those defined in CAUTAL with respect to care work. Questions are asked about the time devoted to unpaid care work to household members from 0 to 14 years of age, from 15 to 64 years of age, and from 65 years and over. About people with disabilities is asked for all ages.",2509
+14606,Participation in activities is measured by evaluating whether the person dedicated at least 10 minutes to the activity,2509
+8661,"The questionnaires are differentiated by day of week (Monday to Thursday) and weekend day (Friday to Sunday), however the database does not present the variable that allows to identify this difference, and therefore for the weekly calculation it is multiply by 7 the day type, which would cause distortions.",2509
+8034,The time commuting to and from work is measured as intervals of 30 minutes or one hour which are included in paid work as the midpoint of the respective interval.,2509
+7065,Time use module applied to population aged 18 and over.,2509
+16585,It is not possible to estimate for 0 to 5 years of education due to insufficient sample size.,2509
+8031,The time spent on unpaid care of household members is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2509
+8029,The time spent on unpaid domestic work for own household is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2509
+8626,"The time spent at the workplace it is composed by the number of days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data. When not distinguishing day of week of weekend day it could be overestimating the weekly total.",2509
+7991,The time spent at the workplace is measured in weekly hours.,2509
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",2509
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2509
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2509
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2509
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2509
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2509
+8050,The time spent on commuting to and from work is composed of the hours spent yesterday multiplied by 5.,2509
+7992,The time spent on commuting to and from work is composed of the hours spent on a week day multiplied by 5.,2509
+14061,"For all working times, the hours are asked on a weekly basis",2509
+14607,"A diary of activities was used to collect the information on the use of time. Everything done in the last 24 hours of the previous day is recorded, in 10-minute intervals. The questionnaire allowed recording up to 3 activities simultaneously. Variables without simultaneity were used to calculate the time use indicators.. Follow CAUTAL structure in the questionnaire.",2509
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,2510
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2510
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2510
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2510
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2510
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2510
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2510
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2510
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2510
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2510
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2510
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2510
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2510
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2510
+6913,Paid work excludes time spent on employment-seeking or setting up a business as it was not considered in the survey.,2510
+6915,Paid work excludes time spent on commuting to and from work as they were not considered in the survey.,2510
+7066,Metropolitan area.,2510
+7994,Includes as well employers.,2510
+7422,The disaggregation of unpaid work activities in the 2009 survey overestimates the hours unlike 2014 where the survey adds such activities.,2510
+8051,The survey excludes the category of employment 'domestic service'.,2510
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2510
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2510
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2510
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2510
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2510
+7988,"The survey does not differentiate between ""Employers"" and ""Self Employed"".",2510
+7987,The survey has national urban reach.,2510
+8661,"The questionnaires are differentiated by day of week (Monday to Thursday) and weekend day (Friday to Sunday), however the database does not present the variable that allows to identify this difference, and therefore for the weekly calculation it is multiply by 7 the day type, which would cause distortions.",2510
+8059,The data for this category are not representative due to too few observations.,2510
+8034,The time commuting to and from work is measured as intervals of 30 minutes or one hour which are included in paid work as the midpoint of the respective interval.,2510
+7065,Time use module applied to population aged 18 and over.,2510
+8031,The time spent on unpaid care of household members is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2510
+8029,The time spent on unpaid domestic work for own household is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2510
+8626,"The time spent at the workplace it is composed by the number of days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data. When not distinguishing day of week of weekend day it could be overestimating the weekly total.",2510
+7991,The time spent at the workplace is measured in weekly hours.,2510
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",2510
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2510
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2510
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2510
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2510
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2510
+8050,The time spent on commuting to and from work is composed of the hours spent yesterday multiplied by 5.,2510
+7992,The time spent on commuting to and from work is composed of the hours spent on a week day multiplied by 5.,2510
+8007,The total household income is calculated as the sum of labor income and profit earnings.,2591
+8008,"The total household income is calculated as the sum of labor income, profit earnings, and transfer payments.",2591
+8006,"The total household income is calculated as the sum of labor income, profit earnings, and other income.",2591
+8003,"The total household income is calculated as the sum of labor income, profit earnings, transfer payments, and capital gains.",2591
+7989,"The total household income is calculated as the sum of labor income, profit earnings, transfer payments, and other income.",2591
+7990,"The total household income is calculated as the sum of labor income, profit earnings, transfer payments, capital gains, and other income.",2591
+8002,"The total household income is calculated as the sum of labor income, ptransfer payments, and other income.",2591
+8004,"The total household income is calculated as the sum of labor income, transfer payments, capital gains, and other income.",2591
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2591
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2591
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2591
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2591
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2591
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2591
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2591
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2591
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2591
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2591
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2591
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2591
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2591
+6913,Paid work excludes time spent on employment-seeking or setting up a business as it was not considered in the survey.,2591
+6915,Paid work excludes time spent on commuting to and from work as they were not considered in the survey.,2591
+7066,Metropolitan area.,2591
+7422,The disaggregation of unpaid work activities in the 2009 survey overestimates the hours unlike 2014 where the survey adds such activities.,2591
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2591
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2591
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2591
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2591
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2591
+16771,The survey only inquires about employment income and does not include other types of income.,2591
+7987,The survey has national urban reach.,2591
+8661,"The questionnaires are differentiated by day of week (Monday to Thursday) and weekend day (Friday to Sunday), however the database does not present the variable that allows to identify this difference, and therefore for the weekly calculation it is multiply by 7 the day type, which would cause distortions.",2591
+8034,The time commuting to and from work is measured as intervals of 30 minutes or one hour which are included in paid work as the midpoint of the respective interval.,2591
+7065,Time use module applied to population aged 18 and over.,2591
+8031,The time spent on unpaid care of household members is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2591
+8029,The time spent on unpaid domestic work for own household is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2591
+7991,The time spent at the workplace is measured in weekly hours.,2591
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2591
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2591
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2591
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2591
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2591
+8050,The time spent on commuting to and from work is composed of the hours spent yesterday multiplied by 5.,2591
+7992,The time spent on commuting to and from work is composed of the hours spent on a week day multiplied by 5.,2591
+14608,The questionnaire is structured in 2 blocks: Household block and Individual block. The individual block reveals the use of time by the population over 14 years of age. A household member is randomly selected using the Kish method.,2592
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2592
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2592
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2592
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2592
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2592
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2592
+6915,Paid work excludes time spent on commuting to and from work as they were not considered in the survey.,2592
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2592
+14609,"The survey has age intervals other than those defined in CAUTAL with respect to care work. Questions are asked about the time devoted to unpaid care work to household members from 0 to 14 years of age, from 15 to 64 years of age, and from 65 years and over. About people with disabilities is asked for all ages.",2592
+14606,Participation in activities is measured by evaluating whether the person dedicated at least 10 minutes to the activity,2592
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2592
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2592
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2592
+14607,"A diary of activities was used to collect the information on the use of time. Everything done in the last 24 hours of the previous day is recorded, in 10-minute intervals. The questionnaire allowed recording up to 3 activities simultaneously. Variables without simultaneity were used to calculate the time use indicators.. Follow CAUTAL structure in the questionnaire.",2592
+14608,The questionnaire is structured in 2 blocks: Household block and Individual block. The individual block reveals the use of time by the population over 14 years of age. A household member is randomly selected using the Kish method.,2593
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,2593
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2593
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2593
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2593
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2593
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2593
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2593
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2593
+14063,"Unpaid work excludes time spent caring for household members between the ages of 13 and 74, as it was not considered in the survey.",2593
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2593
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2593
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2593
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2593
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2593
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2593
+6913,Paid work excludes time spent on employment-seeking or setting up a business as it was not considered in the survey.,2593
+14060,Paid work excludes unpaid time spent in training,2593
+6915,Paid work excludes time spent on commuting to and from work as they were not considered in the survey.,2593
+7066,Metropolitan area.,2593
+7422,The disaggregation of unpaid work activities in the 2009 survey overestimates the hours unlike 2014 where the survey adds such activities.,2593
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2593
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2593
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2593
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2593
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2593
+7987,The survey has national urban reach.,2593
+14062,"The survey has different age intervals than those defined in CAUTAL with respect to care work. Questions are asked about the time spent on unpaid care work for household members under 12 years of age, on unpaid care work for people over 75 years of age, and to household members with disabilities or dependency (any age range).",2593
+14609,"The survey has age intervals other than those defined in CAUTAL with respect to care work. Questions are asked about the time devoted to unpaid care work to household members from 0 to 14 years of age, from 15 to 64 years of age, and from 65 years and over. About people with disabilities is asked for all ages.",2593
+14606,Participation in activities is measured by evaluating whether the person dedicated at least 10 minutes to the activity,2593
+8661,"The questionnaires are differentiated by day of week (Monday to Thursday) and weekend day (Friday to Sunday), however the database does not present the variable that allows to identify this difference, and therefore for the weekly calculation it is multiply by 7 the day type, which would cause distortions.",2593
+8034,The time commuting to and from work is measured as intervals of 30 minutes or one hour which are included in paid work as the midpoint of the respective interval.,2593
+7065,Time use module applied to population aged 18 and over.,2593
+8031,The time spent on unpaid care of household members is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2593
+8029,The time spent on unpaid domestic work for own household is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2593
+8626,"The time spent at the workplace it is composed by the number of days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data. When not distinguishing day of week of weekend day it could be overestimating the weekly total.",2593
+7991,The time spent at the workplace is measured in weekly hours.,2593
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",2593
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2593
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2593
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2593
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2593
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2593
+8050,The time spent on commuting to and from work is composed of the hours spent yesterday multiplied by 5.,2593
+7992,The time spent on commuting to and from work is composed of the hours spent on a week day multiplied by 5.,2593
+14061,"For all working times, the hours are asked on a weekly basis",2593
+14607,"A diary of activities was used to collect the information on the use of time. Everything done in the last 24 hours of the previous day is recorded, in 10-minute intervals. The questionnaire allowed recording up to 3 activities simultaneously. Variables without simultaneity were used to calculate the time use indicators.. Follow CAUTAL structure in the questionnaire.",2593
+14608,The questionnaire is structured in 2 blocks: Household block and Individual block. The individual block reveals the use of time by the population over 14 years of age. A household member is randomly selected using the Kish method.,2640
+8665,"The indicator reported is calculated on the total population between 15 and 74 years old, not on the population participating in unpaid work.",2640
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,2640
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2640
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2640
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2640
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2640
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2640
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2640
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2640
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2640
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2640
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2640
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2640
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2640
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2640
+7066,Metropolitan area.,2640
+7422,The disaggregation of unpaid work activities in the 2009 survey overestimates the hours unlike 2014 where the survey adds such activities.,2640
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2640
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2640
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2640
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2640
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2640
+7987,The survey has national urban reach.,2640
+14609,"The survey has age intervals other than those defined in CAUTAL with respect to care work. Questions are asked about the time devoted to unpaid care work to household members from 0 to 14 years of age, from 15 to 64 years of age, and from 65 years and over. About people with disabilities is asked for all ages.",2640
+8039,"The survey has different age intervals to those defined in CAUTAL regarding the care work. It is asked about the time spent on unpaid care work for household members aged 12 or less, and other household members aged 12 or older.",2640
+14606,Participation in activities is measured by evaluating whether the person dedicated at least 10 minutes to the activity,2640
+8662,Data used in the report considers the population between 15 and 74 years old.,2640
+7065,Time use module applied to population aged 18 and over.,2640
+8031,The time spent on unpaid care of household members is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2640
+8029,The time spent on unpaid domestic work for own household is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2640
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",2640
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2640
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2640
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2640
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2640
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2640
+14607,"A diary of activities was used to collect the information on the use of time. Everything done in the last 24 hours of the previous day is recorded, in 10-minute intervals. The questionnaire allowed recording up to 3 activities simultaneously. Variables without simultaneity were used to calculate the time use indicators.. Follow CAUTAL structure in the questionnaire.",2640
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,2642
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2642
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2642
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2642
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2642
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2642
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2642
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2642
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2642
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2642
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2642
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2642
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2642
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2642
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2642
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2642
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2642
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2642
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2642
+8039,"The survey has different age intervals to those defined in CAUTAL regarding the care work. It is asked about the time spent on unpaid care work for household members aged 12 or less, and other household members aged 12 or older.",2642
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",2642
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2642
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2642
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2642
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2642
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2642
+14608,The questionnaire is structured in 2 blocks: Household block and Individual block. The individual block reveals the use of time by the population over 14 years of age. A household member is randomly selected using the Kish method.,2643
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,2643
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2643
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2643
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2643
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2643
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2643
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2643
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2643
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2643
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2643
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2643
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2643
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2643
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2643
+7066,Metropolitan area.,2643
+7422,The disaggregation of unpaid work activities in the 2009 survey overestimates the hours unlike 2014 where the survey adds such activities.,2643
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2643
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2643
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2643
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2643
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2643
+7987,The survey has national urban reach.,2643
+14609,"The survey has age intervals other than those defined in CAUTAL with respect to care work. Questions are asked about the time devoted to unpaid care work to household members from 0 to 14 years of age, from 15 to 64 years of age, and from 65 years and over. About people with disabilities is asked for all ages.",2643
+8039,"The survey has different age intervals to those defined in CAUTAL regarding the care work. It is asked about the time spent on unpaid care work for household members aged 12 or less, and other household members aged 12 or older.",2643
+14606,Participation in activities is measured by evaluating whether the person dedicated at least 10 minutes to the activity,2643
+7065,Time use module applied to population aged 18 and over.,2643
+8031,The time spent on unpaid care of household members is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2643
+8029,The time spent on unpaid domestic work for own household is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2643
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",2643
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2643
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2643
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2643
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2643
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2643
+14607,"A diary of activities was used to collect the information on the use of time. Everything done in the last 24 hours of the previous day is recorded, in 10-minute intervals. The questionnaire allowed recording up to 3 activities simultaneously. Variables without simultaneity were used to calculate the time use indicators.. Follow CAUTAL structure in the questionnaire.",2643
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,2644
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2644
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2644
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2644
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2644
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2644
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2644
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2644
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2644
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2644
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2644
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2644
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2644
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2644
+7066,Metropolitan area.,2644
+7422,The disaggregation of unpaid work activities in the 2009 survey overestimates the hours unlike 2014 where the survey adds such activities.,2644
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2644
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2644
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2644
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2644
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2644
+7987,The survey has national urban reach.,2644
+8039,"The survey has different age intervals to those defined in CAUTAL regarding the care work. It is asked about the time spent on unpaid care work for household members aged 12 or less, and other household members aged 12 or older.",2644
+7065,Time use module applied to population aged 18 and over.,2644
+16585,It is not possible to estimate for 0 to 5 years of education due to insufficient sample size.,2644
+8031,The time spent on unpaid care of household members is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2644
+8029,The time spent on unpaid domestic work for own household is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2644
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",2644
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2644
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2644
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2644
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2644
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2644
+14608,The questionnaire is structured in 2 blocks: Household block and Individual block. The individual block reveals the use of time by the population over 14 years of age. A household member is randomly selected using the Kish method.,2645
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,2645
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2645
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2645
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2645
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2645
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2645
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2645
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2645
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2645
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2645
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2645
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2645
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2645
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2645
+7066,Metropolitan area.,2645
+6918,Average daily hours.,2645
+7994,Includes as well employers.,2645
+7422,The disaggregation of unpaid work activities in the 2009 survey overestimates the hours unlike 2014 where the survey adds such activities.,2645
+8051,The survey excludes the category of employment 'domestic service'.,2645
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2645
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2645
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2645
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2645
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2645
+7988,"The survey does not differentiate between ""Employers"" and ""Self Employed"".",2645
+7987,The survey has national urban reach.,2645
+14609,"The survey has age intervals other than those defined in CAUTAL with respect to care work. Questions are asked about the time devoted to unpaid care work to household members from 0 to 14 years of age, from 15 to 64 years of age, and from 65 years and over. About people with disabilities is asked for all ages.",2645
+8039,"The survey has different age intervals to those defined in CAUTAL regarding the care work. It is asked about the time spent on unpaid care work for household members aged 12 or less, and other household members aged 12 or older.",2645
+14606,Participation in activities is measured by evaluating whether the person dedicated at least 10 minutes to the activity,2645
+8059,The data for this category are not representative due to too few observations.,2645
+7065,Time use module applied to population aged 18 and over.,2645
+8031,The time spent on unpaid care of household members is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2645
+8029,The time spent on unpaid domestic work for own household is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2645
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",2645
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2645
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2645
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2645
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2645
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2645
+14607,"A diary of activities was used to collect the information on the use of time. Everything done in the last 24 hours of the previous day is recorded, in 10-minute intervals. The questionnaire allowed recording up to 3 activities simultaneously. Variables without simultaneity were used to calculate the time use indicators.. Follow CAUTAL structure in the questionnaire.",2645
+8007,The total household income is calculated as the sum of labor income and profit earnings.,2646
+8008,"The total household income is calculated as the sum of labor income, profit earnings, and transfer payments.",2646
+8006,"The total household income is calculated as the sum of labor income, profit earnings, and other income.",2646
+8003,"The total household income is calculated as the sum of labor income, profit earnings, transfer payments, and capital gains.",2646
+7989,"The total household income is calculated as the sum of labor income, profit earnings, transfer payments, and other income.",2646
+7990,"The total household income is calculated as the sum of labor income, profit earnings, transfer payments, capital gains, and other income.",2646
+8002,"The total household income is calculated as the sum of labor income, ptransfer payments, and other income.",2646
+8004,"The total household income is calculated as the sum of labor income, transfer payments, capital gains, and other income.",2646
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2646
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2646
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2646
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2646
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2646
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2646
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2646
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2646
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2646
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2646
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2646
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2646
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2646
+7066,Metropolitan area.,2646
+6918,Average daily hours.,2646
+7422,The disaggregation of unpaid work activities in the 2009 survey overestimates the hours unlike 2014 where the survey adds such activities.,2646
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2646
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2646
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2646
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2646
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2646
+16771,The survey only inquires about employment income and does not include other types of income.,2646
+7987,The survey has national urban reach.,2646
+8039,"The survey has different age intervals to those defined in CAUTAL regarding the care work. It is asked about the time spent on unpaid care work for household members aged 12 or less, and other household members aged 12 or older.",2646
+7065,Time use module applied to population aged 18 and over.,2646
+8031,The time spent on unpaid care of household members is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2646
+8029,The time spent on unpaid domestic work for own household is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2646
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2646
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2646
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2646
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2646
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2646
+14608,The questionnaire is structured in 2 blocks: Household block and Individual block. The individual block reveals the use of time by the population over 14 years of age. A household member is randomly selected using the Kish method.,2647
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,2647
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2647
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2647
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2647
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2647
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2647
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2647
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2647
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2647
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2647
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2647
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2647
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2647
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2647
+7066,Metropolitan area.,2647
+8668,Net imports,2647
+7422,The disaggregation of unpaid work activities in the 2009 survey overestimates the hours unlike 2014 where the survey adds such activities.,2647
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2647
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2647
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2647
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2647
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2647
+7987,The survey has national urban reach.,2647
+14609,"The survey has age intervals other than those defined in CAUTAL with respect to care work. Questions are asked about the time devoted to unpaid care work to household members from 0 to 14 years of age, from 15 to 64 years of age, and from 65 years and over. About people with disabilities is asked for all ages.",2647
+8039,"The survey has different age intervals to those defined in CAUTAL regarding the care work. It is asked about the time spent on unpaid care work for household members aged 12 or less, and other household members aged 12 or older.",2647
+14606,Participation in activities is measured by evaluating whether the person dedicated at least 10 minutes to the activity,2647
+7065,Time use module applied to population aged 18 and over.,2647
+8031,The time spent on unpaid care of household members is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2647
+8029,The time spent on unpaid domestic work for own household is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2647
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",2647
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2647
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2647
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2647
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2647
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2647
+14607,"A diary of activities was used to collect the information on the use of time. Everything done in the last 24 hours of the previous day is recorded, in 10-minute intervals. The questionnaire allowed recording up to 3 activities simultaneously. Variables without simultaneity were used to calculate the time use indicators.. Follow CAUTAL structure in the questionnaire.",2647
+14608,The questionnaire is structured in 2 blocks: Household block and Individual block. The individual block reveals the use of time by the population over 14 years of age. A household member is randomly selected using the Kish method.,2648
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,2648
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2648
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2648
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2648
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2648
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2648
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2648
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2648
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2648
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2648
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2648
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2648
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2648
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2648
+7066,Metropolitan area.,2648
+6918,Average daily hours.,2648
+7422,The disaggregation of unpaid work activities in the 2009 survey overestimates the hours unlike 2014 where the survey adds such activities.,2648
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2648
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2648
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2648
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2648
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2648
+7987,The survey has national urban reach.,2648
+14609,"The survey has age intervals other than those defined in CAUTAL with respect to care work. Questions are asked about the time devoted to unpaid care work to household members from 0 to 14 years of age, from 15 to 64 years of age, and from 65 years and over. About people with disabilities is asked for all ages.",2648
+14606,Participation in activities is measured by evaluating whether the person dedicated at least 10 minutes to the activity,2648
+7065,Time use module applied to population aged 18 and over.,2648
+8031,The time spent on unpaid care of household members is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2648
+8029,The time spent on unpaid domestic work for own household is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2648
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",2648
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2648
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2648
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2648
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2648
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2648
+14607,"A diary of activities was used to collect the information on the use of time. Everything done in the last 24 hours of the previous day is recorded, in 10-minute intervals. The questionnaire allowed recording up to 3 activities simultaneously. Variables without simultaneity were used to calculate the time use indicators.. Follow CAUTAL structure in the questionnaire.",2648
+6914,Unpaid work only includes unpaid domestic activities.,2652
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2652
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2652
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2652
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2652
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2652
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2652
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2652
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2652
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2652
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2652
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2652
+7422,The disaggregation of unpaid work activities in the 2009 survey overestimates the hours unlike 2014 where the survey adds such activities.,2652
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2652
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2652
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2652
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2652
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2652
+7065,Time use module applied to population aged 18 and over.,2652
+8031,The time spent on unpaid care of household members is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2652
+8029,The time spent on unpaid domestic work for own household is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2652
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2652
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2652
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2652
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2652
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2653
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2653
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2653
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2653
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2653
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2653
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2653
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2653
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2653
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2653
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2653
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2653
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2653
+7066,Metropolitan area.,2653
+7422,The disaggregation of unpaid work activities in the 2009 survey overestimates the hours unlike 2014 where the survey adds such activities.,2653
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2653
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2653
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2653
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2653
+8039,"The survey has different age intervals to those defined in CAUTAL regarding the care work. It is asked about the time spent on unpaid care work for household members aged 12 or less, and other household members aged 12 or older.",2653
+7065,Time use module applied to population aged 18 and over.,2653
+8031,The time spent on unpaid care of household members is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2653
+8029,The time spent on unpaid domestic work for own household is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2653
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2653
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2653
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2653
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2653
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2653
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2656
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2656
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2656
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2656
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2656
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2656
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2656
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2656
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2656
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2656
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2656
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2656
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2656
+7066,Metropolitan area.,2656
+7422,The disaggregation of unpaid work activities in the 2009 survey overestimates the hours unlike 2014 where the survey adds such activities.,2656
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2656
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2656
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2656
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2656
+7065,Time use module applied to population aged 18 and over.,2656
+8031,The time spent on unpaid care of household members is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2656
+8029,The time spent on unpaid domestic work for own household is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2656
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2656
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2656
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2656
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2656
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2656
+14608,The questionnaire is structured in 2 blocks: Household block and Individual block. The individual block reveals the use of time by the population over 14 years of age. A household member is randomly selected using the Kish method.,2685
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,2685
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2685
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2685
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2685
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2685
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2685
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2685
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2685
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2685
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2685
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2685
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2685
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2685
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2685
+7066,Metropolitan area.,2685
+7422,The disaggregation of unpaid work activities in the 2009 survey overestimates the hours unlike 2014 where the survey adds such activities.,2685
+8056,The survey excludes the activity condition 'disabled and/or elderly'.,2685
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2685
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2685
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2685
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2685
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2685
+8052,"The survey only distinguishes between 'employed', 'unemployed' and others.",2685
+7174,The survey only disaggregates the activity status according to employed.,2685
+7987,The survey has national urban reach.,2685
+14609,"The survey has age intervals other than those defined in CAUTAL with respect to care work. Questions are asked about the time devoted to unpaid care work to household members from 0 to 14 years of age, from 15 to 64 years of age, and from 65 years and over. About people with disabilities is asked for all ages.",2685
+8039,"The survey has different age intervals to those defined in CAUTAL regarding the care work. It is asked about the time spent on unpaid care work for household members aged 12 or less, and other household members aged 12 or older.",2685
+14606,Participation in activities is measured by evaluating whether the person dedicated at least 10 minutes to the activity,2685
+8059,The data for this category are not representative due to too few observations.,2685
+7065,Time use module applied to population aged 18 and over.,2685
+8031,The time spent on unpaid care of household members is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2685
+8029,The time spent on unpaid domestic work for own household is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2685
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",2685
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2685
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2685
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2685
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2685
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2685
+14607,"A diary of activities was used to collect the information on the use of time. Everything done in the last 24 hours of the previous day is recorded, in 10-minute intervals. The questionnaire allowed recording up to 3 activities simultaneously. Variables without simultaneity were used to calculate the time use indicators.. Follow CAUTAL structure in the questionnaire.",2685
+14608,The questionnaire is structured in 2 blocks: Household block and Individual block. The individual block reveals the use of time by the population over 14 years of age. A household member is randomly selected using the Kish method.,2744
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,2744
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,2744
+8014,Unpaid work excludes time spent on primary own-use activities as it was not considered in the survey.,2744
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,2744
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,2744
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,2744
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,2744
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,2744
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,2744
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,2744
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,2744
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,2744
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,2744
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,2744
+6913,Paid work excludes time spent on employment-seeking or setting up a business as it was not considered in the survey.,2744
+6915,Paid work excludes time spent on commuting to and from work as they were not considered in the survey.,2744
+7066,Metropolitan area.,2744
+7422,The disaggregation of unpaid work activities in the 2009 survey overestimates the hours unlike 2014 where the survey adds such activities.,2744
+8056,The survey excludes the activity condition 'disabled and/or elderly'.,2744
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,2744
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,2744
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,2744
+8010,"The survey includes only one question about the time dedicated to unpaid work outside the home, which includes work for other households and for the community.",2744
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",2744
+8052,"The survey only distinguishes between 'employed', 'unemployed' and others.",2744
+7174,The survey only disaggregates the activity status according to employed.,2744
+7987,The survey has national urban reach.,2744
+14609,"The survey has age intervals other than those defined in CAUTAL with respect to care work. Questions are asked about the time devoted to unpaid care work to household members from 0 to 14 years of age, from 15 to 64 years of age, and from 65 years and over. About people with disabilities is asked for all ages.",2744
+14606,Participation in activities is measured by evaluating whether the person dedicated at least 10 minutes to the activity,2744
+8661,"The questionnaires are differentiated by day of week (Monday to Thursday) and weekend day (Friday to Sunday), however the database does not present the variable that allows to identify this difference, and therefore for the weekly calculation it is multiply by 7 the day type, which would cause distortions.",2744
+8059,The data for this category are not representative due to too few observations.,2744
+8034,The time commuting to and from work is measured as intervals of 30 minutes or one hour which are included in paid work as the midpoint of the respective interval.,2744
+7065,Time use module applied to population aged 18 and over.,2744
+8031,The time spent on unpaid care of household members is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2744
+8029,The time spent on unpaid domestic work for own household is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2744
+8626,"The time spent at the workplace it is composed by the number of days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data. When not distinguishing day of week of weekend day it could be overestimating the weekly total.",2744
+7991,The time spent at the workplace is measured in weekly hours.,2744
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",2744
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,2744
+7993,The time spent on unpaid work is composed of the hours spent on one day which is multiplied by 7 to reconstruct the time for the entire week.,2744
+8043,The time spent on paid as well as on unpaid work is composed of the hours spent yesterday.,2744
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,2744
+7986,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day during the week as well as to an assigned day during the weekend which are multiplied respectively by 5 and 2 to reconstruct the time for the entire week.,2744
+8050,The time spent on commuting to and from work is composed of the hours spent yesterday multiplied by 5.,2744
+7992,The time spent on commuting to and from work is composed of the hours spent on a week day multiplied by 5.,2744
+14607,"A diary of activities was used to collect the information on the use of time. Everything done in the last 24 hours of the previous day is recorded, in 10-minute intervals. The questionnaire allowed recording up to 3 activities simultaneously. Variables without simultaneity were used to calculate the time use indicators.. Follow CAUTAL structure in the questionnaire.",2744
+8446,Databases not available in the TUS repository of ECLAC. The information was taken from publications of the respective countries and not processed by the DGA-ECLAC. -Cuba: http://www.one.cu/publicaciones/enfoquegenero/tiempo/Tablas.pdf -Nicaragua: http://cedoc.inmujeres.gob.mx/Seminarios/utiempo/2004/1julio/nicaraguaespinosa.pdf,3201
+14608,The questionnaire is structured in 2 blocks: Household block and Individual block. The individual block reveals the use of time by the population over 14 years of age. A household member is randomly selected using the Kish method.,3201
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,3201
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,3201
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,3201
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,3201
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,3201
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,3201
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,3201
+15052,Unpaid work excludes time dedicated to caring for household members aged 13 to 64 since it was not considered in the survey.,3201
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,3201
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,3201
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,3201
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,3201
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,3201
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,3201
+7066,Metropolitan area.,3201
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,3201
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,3201
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,3201
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",3201
+7987,The survey has national urban reach.,3201
+15053,"The survey has age ranges different from those defined in CAUTAL with respect to care work. It asks about the time dedicated to unpaid care work for household members ages 0 to 12, ages 12 to 64, and ages 65 and older.",3201
+14609,"The survey has age intervals other than those defined in CAUTAL with respect to care work. Questions are asked about the time devoted to unpaid care work to household members from 0 to 14 years of age, from 15 to 64 years of age, and from 65 years and over. About people with disabilities is asked for all ages.",3201
+14606,Participation in activities is measured by evaluating whether the person dedicated at least 10 minutes to the activity,3201
+8662,Data used in the report considers the population between 15 and 74 years old.,3201
+7065,Time use module applied to population aged 18 and over.,3201
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",3201
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,3201
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,3201
+8214,Only the population of 15 years of age and older in Old Havana who engages in unpaid work was considered.,3201
+8215,Only the population of 6 years of age and older in who engages in unpaid work was considered.,3201
+14607,"A diary of activities was used to collect the information on the use of time. Everything done in the last 24 hours of the previous day is recorded, in 10-minute intervals. The questionnaire allowed recording up to 3 activities simultaneously. Variables without simultaneity were used to calculate the time use indicators.. Follow CAUTAL structure in the questionnaire.",3201
+8446,Databases not available in the TUS repository of ECLAC. The information was taken from publications of the respective countries and not processed by the DGA-ECLAC. -Cuba: http://www.one.cu/publicaciones/enfoquegenero/tiempo/Tablas.pdf -Nicaragua: http://cedoc.inmujeres.gob.mx/Seminarios/utiempo/2004/1julio/nicaraguaespinosa.pdf,3356
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,3356
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,3356
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,3356
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,3356
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,3356
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,3356
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,3356
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,3356
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,3356
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,3356
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,3356
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,3356
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,3356
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,3356
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,3356
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,3356
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",3356
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",3356
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,3356
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,3356
+8215,Only the population of 6 years of age and older in who engages in unpaid work was considered.,3356
+14608,The questionnaire is structured in 2 blocks: Household block and Individual block. The individual block reveals the use of time by the population over 14 years of age. A household member is randomly selected using the Kish method.,3357
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,3357
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,3357
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,3357
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,3357
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,3357
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,3357
+8021,Unpaid work excludes time spent on care of household members aged 0 to 14 as it was not considered in the survey.,3357
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,3357
+8023,Unpaid work excludes time spent on care of household members aged 60 and over as it was not considered in the survey.,3357
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,3357
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,3357
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,3357
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,3357
+7066,Metropolitan area.,3357
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,3357
+8660,The survey includes a single question about time spent on unpaid domestic work along with care work for members of the household.,3357
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,3357
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",3357
+7987,The survey has national urban reach.,3357
+15127,"The survey has age ranges different from those defined in CAUTAL with respect to care work. The question is about the time dedicated to unpaid care work for household members ages 0 to 12, and ages 65 and older.",3357
+14609,"The survey has age intervals other than those defined in CAUTAL with respect to care work. Questions are asked about the time devoted to unpaid care work to household members from 0 to 14 years of age, from 15 to 64 years of age, and from 65 years and over. About people with disabilities is asked for all ages.",3357
+14606,Participation in activities is measured by evaluating whether the person dedicated at least 10 minutes to the activity,3357
+7065,Time use module applied to population aged 18 and over.,3357
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",3357
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,3357
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,3357
+14607,"A diary of activities was used to collect the information on the use of time. Everything done in the last 24 hours of the previous day is recorded, in 10-minute intervals. The questionnaire allowed recording up to 3 activities simultaneously. Variables without simultaneity were used to calculate the time use indicators.. Follow CAUTAL structure in the questionnaire.",3357
+14608,The questionnaire is structured in 2 blocks: Household block and Individual block. The individual block reveals the use of time by the population over 14 years of age. A household member is randomly selected using the Kish method.,3358
+8628,The time use module was applied randomly to a member of the household over 10 years old (according to the Kish method).,3358
+7995,Unpaid work excludes time spent on non-primary own-use activities as it was not considered in the survey.,3358
+8020,Unpaid work excludes time spent on shopping for the household as it was not considered in the survey.,3358
+7996,Unpaid work excludes time spent on construction for own final use as it was not considered in the survey.,3358
+8019,Unpaid work excludes time spent on household management as it was not considered in the survey.,3358
+8024,Unpaid work excludes time spent on care of disabled or permanently dependent household members (all ages) as it was not considered in the survey.,3358
+14063,"Unpaid work excludes time spent caring for household members between the ages of 13 and 74, as it was not considered in the survey.",3358
+8022,Unpaid work excludes time spent on care of household members aged 15 to 59 as it was not considered in the survey.,3358
+7997,Unpaid work excludes time spent on pet and plant care as it was not considered in the survey.,3358
+8018,Unpaid work excludes time spent on maintenance and minor repairs for own household as it was not considered in the survey.,3358
+8009,Unpaid work excludes unpaid work for the community as it was not considered in the survey.,3358
+6916,Unpaid work excludes unpaid work for other households as it was not considered in the survey.,3358
+7066,Metropolitan area.,3358
+8011,The survey includes only one question about the time dedicated to unpaid care of household members.,3358
+8012,The survey includes only one question about the time dedicated to unpaid domestic work for own household.,3358
+8417,"The survey includes a single question about the time dedicated to unpaid work for other households, for the community and volunteer, whichis why it was not included in the calculation for the indicator.",3358
+7987,The survey has national urban reach.,3358
+14062,"The survey has different age intervals than those defined in CAUTAL with respect to care work. Questions are asked about the time spent on unpaid care work for household members under 12 years of age, on unpaid care work for people over 75 years of age, and to household members with disabilities or dependency (any age range).",3358
+14609,"The survey has age intervals other than those defined in CAUTAL with respect to care work. Questions are asked about the time devoted to unpaid care work to household members from 0 to 14 years of age, from 15 to 64 years of age, and from 65 years and over. About people with disabilities is asked for all ages.",3358
+14606,Participation in activities is measured by evaluating whether the person dedicated at least 10 minutes to the activity,3358
+8662,Data used in the report considers the population between 15 and 74 years old.,3358
+7065,Time use module applied to population aged 18 and over.,3358
+8627,"The time spent on unpaid work is composed of the days worked last week and the number of average daily hours, then the week is reconstructed by multiplying both data.",3358
+8025,The time spent on unpaid work is composed of the hours spent yesterday which are multiplied by 7 to reconstruct the time for the entire week.,3358
+8037,The questions regarding the time spent on paid work as well as on unpaid work refer to an assigned day which is multiplied respectively 7 to reconstruct the time for the entire week.,3358
+14061,"For all working times, the hours are asked on a weekly basis",3358
+14607,"A diary of activities was used to collect the information on the use of time. Everything done in the last 24 hours of the previous day is recorded, in 10-minute intervals. The questionnaire allowed recording up to 3 activities simultaneously. Variables without simultaneity were used to calculate the time use indicators.. Follow CAUTAL structure in the questionnaire.",3358
+9029,"Travel time spent on ""domestic and care work"" is included in domestic work.",3830
+8976,"Work for other households has been included under ""unpaid care work"" as it might include other family members.",3830
+17042,"Exclude that for non-household family members, which is instead included in the calculation of time spent on total work.",3830
+17047,includes time spent for non-family households,3830
+8975,Data include domestic and care work undertaken for other households.,3830
+15992,Data was collected using a week as the reference period which UNSD converted to daily hours by dividing by 7,3830
+15951,"Exclude that for non-household family members, which is instead included in the calculation of Minimum Set of Gender Indicator I.2 on time spent on total work.",3830
+8972,Habana Vieja only. For Bayamo: 6.1%. For Guisa: 7.5%. For Pina del Rio: 7.3%. For San Juan y Martinez: 7.6%.,3830
+8971,Habana Vieja only. For Bayamo: 19.4%. For Guisa: 21.9%. For Pina del Rio: 16.2%. For San Juan y Martinez: 19%.,3830
+8976,"Work for other households has been included under ""unpaid care work"" as it might include other family members.",3831
+17042,"Exclude that for non-household family members, which is instead included in the calculation of time spent on total work.",3831
+17048,includes time spent on unpaid care work for non-family households,3831
+8973,Data include care work undertaken for other households.,3831
+15992,Data was collected using a week as the reference period which UNSD converted to daily hours by dividing by 7,3831
+15951,"Exclude that for non-household family members, which is instead included in the calculation of Minimum Set of Gender Indicator I.2 on time spent on total work.",3831
+15986,"Time spent on unpaid care work = (""Annual hours unpaid care work, in thousands"" x ""1000"") / (""Total days according to the CSTNRH calculation methodology"" x ""Population 12+"").",3831
+9029,"Travel time spent on ""domestic and care work"" is included in domestic work.",3832
+17042,"Exclude that for non-household family members, which is instead included in the calculation of time spent on total work.",3832
+17049,Includes time spent on unpaid domestic work for non-family households,3832
+8974,Data include domestic work undertaken for other households.,3832
+15992,Data was collected using a week as the reference period which UNSD converted to daily hours by dividing by 7,3832
+15951,"Exclude that for non-household family members, which is instead included in the calculation of Minimum Set of Gender Indicator I.2 on time spent on total work.",3832
+15991,"Time spent on unpaid domestic work = (""Annual hours unpaid domestic work, in thousands"" x ""1000"") / (""Total days according to the CSTNRH calculation methodology"" x ""Population 12+"").",3832

@@ -19,9 +19,16 @@ API_BASE <- "https://api-cepalstat.cepal.org/cepalstat/api/v1"
 
 # Indicators always fetched, whatever the thematic-tree search finds.
 #   2503: Total working time by type of work and sex (CEPALSTAT DataBank link Govind sent)
-#   2286, 2287: ids the Gender Equality Observatory (OIG) gives for "Total work time"
-#               and "Time spent on unpaid domestic and care work"
-CORE_INDICATORS <- c(2503L, 2286L, 2287L)
+#   3201: Proportion of time spent on unpaid domestic and care work, by sex (SDG 5.4.1)
+# These are the CEPALSTAT ids behind the OIG's "Total work time" and "Time spent on unpaid
+# domestic and care work" pages. The OIG's own page ids (2286, 2287) are not CEPALSTAT ids:
+# on CEPALSTAT 2286 does not exist and 2287 is an unrelated income indicator.
+CORE_INDICATORS <- c(2503L, 3201L)
+
+# Which downloaded indicators count as time use for the tidy tables and the report.
+# The download keeps everything the thematic-tree search finds (labour market and
+# income indicators from the same ECLAC gender pages included) in data/raw.
+TIME_USE_KEEP <- "working time|work time|time spent"
 
 # Words that mark an indicator as time use when searching the thematic tree.
 TIME_USE_PATTERN <- paste(

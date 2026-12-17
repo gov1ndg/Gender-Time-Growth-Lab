@@ -1,0 +1,32 @@
+indicator_id,indicator_name,unit,country,iso3,year,geographic_area,Women,Men,gap,ratio
+2642,Unpaid working time by geographic area and sex,Average hours per week,Ecuador,ECU,2012,Urban,35.602790830000004,10.1014843,25.501306530000004,3.5245108315418565
+2642,Unpaid working time by geographic area and sex,Average hours per week,Ecuador,ECU,2012,Rural,42.63828659,12.64597511,29.992311479999998,3.3716883213128512
+2642,Unpaid working time by geographic area and sex,Average hours per week,Ecuador,ECU,2012,Total,37.95204926,11.00463295,26.94741631,3.448733768080834
+2642,Unpaid working time by geographic area and sex,Average hours per week,Honduras,HND,2009,Urban,29.16779518,14.95864964,14.209145539999998,1.9498949358372697
+2642,Unpaid working time by geographic area and sex,Average hours per week,Honduras,HND,2009,Rural,32.0134697,13.26369381,18.749775890000002,2.413616459983707
+2642,Unpaid working time by geographic area and sex,Average hours per week,Honduras,HND,2009,Total,30.60923386,14.09420109,16.515032769999998,2.1717608301840965
+2642,Unpaid working time by geographic area and sex,Average hours per week,Uruguay,URY,2007,Total,44.14287567,19.24865913,24.894216540000002,2.293296139324381
+2642,Unpaid working time by geographic area and sex,Average hours per week,Paraguay,PRY,2016,Urban,26.22379494,10.18208027,16.04171467,2.5754849936966764
+2642,Unpaid working time by geographic area and sex,Average hours per week,Paraguay,PRY,2016,Rural,33.55945969,17.08411789,16.475341799999995,1.9643659629417363
+2642,Unpaid working time by geographic area and sex,Average hours per week,Paraguay,PRY,2016,Total,28.92603683,12.95497894,15.97105789,2.2328123390990244
+2642,Unpaid working time by geographic area and sex,Average hours per week,Uruguay,URY,2007,Urban,43.64487076,19.0795784,24.565292360000004,2.287517566950012
+2642,Unpaid working time by geographic area and sex,Average hours per week,Uruguay,URY,2007,Rural,52.21786118,21.26777649,30.95008469,2.4552571917686166
+2642,Unpaid working time by geographic area and sex,Average hours per week,Brazil,BRA,2019,Urban,21.95912552,11.81469727,10.14442825,1.8586278613975862
+2642,Unpaid working time by geographic area and sex,Average hours per week,Brazil,BRA,2019,Rural,26.57395554,15.25240326,11.32155228,1.7422798943226998
+2642,Unpaid working time by geographic area and sex,Average hours per week,Brazil,BRA,2019,Total,22.5485096,12.33250904,10.21600056,1.8283797341534322
+2642,Unpaid working time by geographic area and sex,Average hours per week,Colombia,COL,2021,Urban,33.71069336,16.18131638,17.529376980000002,2.08330969918283
+2642,Unpaid working time by geographic area and sex,Average hours per week,Colombia,COL,2021,Rural,41.73262405,19.32535934,22.40726471,2.1594746734473915
+2642,Unpaid working time by geographic area and sex,Average hours per week,Dominican Republic,DOM,2021,Urban,25.61330605,11.90877151,13.70453454,2.150793306303011
+2642,Unpaid working time by geographic area and sex,Average hours per week,Dominican Republic,DOM,2021,Rural,27.73317719,12.00990677,15.723270419999999,2.3091917132342568
+2642,Unpaid working time by geographic area and sex,Average hours per week,Guatemala,GTM,2022,Urban,39.52925491,15.67838097,23.85087394,2.5212587310920536
+2642,Unpaid working time by geographic area and sex,Average hours per week,Guatemala,GTM,2022,Rural,48.00491714,16.0537014,31.951215740000002,2.9902709626827866
+2642,Unpaid working time by geographic area and sex,Average hours per week,Guatemala,GTM,2022,Total,44.40042877,15.88731098,28.513117789999995,2.794710119660539
+2642,Unpaid working time by geographic area and sex,Average hours per week,Costa Rica,CRI,2022,Urban,33.99478531,17.64247894,16.352306369999997,1.9268712421656997
+2642,Unpaid working time by geographic area and sex,Average hours per week,Costa Rica,CRI,2022,Rural,38.7517662,19.56559181,19.186174389999998,1.9806079251941624
+2642,Unpaid working time by geographic area and sex,Average hours per week,Costa Rica,CRI,2022,Total,35.18754196,18.15541649,17.032125469999997,1.9381291516711439
+2642,Unpaid working time by geographic area and sex,Average hours per week,El Salvador,SLV,2022,Urban,42,24.7,17.3,1.7004048582995952
+2642,Unpaid working time by geographic area and sex,Average hours per week,El Salvador,SLV,2022,Rural,50.8,30.2,20.599999999999998,1.6821192052980132
+2642,Unpaid working time by geographic area and sex,Average hours per week,El Salvador,SLV,2022,Total,45.3,26.8,18.499999999999996,1.6902985074626864
+2642,Unpaid working time by geographic area and sex,Average hours per week,Peru,PER,2024,Urban,35.7,15.3,20.400000000000002,2.3333333333333335
+2642,Unpaid working time by geographic area and sex,Average hours per week,Peru,PER,2024,Rural,48.6,23.1,25.5,2.103896103896104
+2642,Unpaid working time by geographic area and sex,Average hours per week,Peru,PER,2024,Total,38.5,17.1,21.4,2.251461988304093

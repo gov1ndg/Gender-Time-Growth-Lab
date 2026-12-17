@@ -1,0 +1,79 @@
+indicator_id,indicator_name,unit,country,iso3,year,income_quintile,Men,Women,gap,ratio
+2646,Unpaid working time by quintiles and sex,Average hours per week,Argentina,ARG,2013,Quintile 1,26.8476181,60.07527161,33.22765351,2.2376387874051296
+2646,Unpaid working time by quintiles and sex,Average hours per week,Argentina,ARG,2013,Quintile 2,25.80128479,55.26942444,29.46813965,2.1421190801095764
+2646,Unpaid working time by quintiles and sex,Average hours per week,Argentina,ARG,2013,Quintile 3,24.42022705,47.65674591,23.236518859999997,1.951527551829212
+2646,Unpaid working time by quintiles and sex,Average hours per week,Argentina,ARG,2013,Quintile 4,23.16167068,40.46357346,17.30190278,1.747005819184715
+2646,Unpaid working time by quintiles and sex,Average hours per week,Argentina,ARG,2013,Quintile 5,20.88198853,31.69047928,10.80849075,1.5175987303350942
+2646,Unpaid working time by quintiles and sex,Average hours per week,Ecuador,ECU,2012,Quintile 1,12.72105694,41.76825333,29.04719639,3.283394888255252
+2646,Unpaid working time by quintiles and sex,Average hours per week,Ecuador,ECU,2012,Quintile 2,10.41509056,41.81050873,31.395418170000003,4.014416244307721
+2646,Unpaid working time by quintiles and sex,Average hours per week,Ecuador,ECU,2012,Quintile 3,9.90166378,39.02744675,29.125782970000003,3.941503934806399
+2646,Unpaid working time by quintiles and sex,Average hours per week,Ecuador,ECU,2012,Quintile 4,10.4154377,35.70820618,25.29276848,3.428392277743642
+2646,Unpaid working time by quintiles and sex,Average hours per week,Ecuador,ECU,2012,Quintile 5,11.58173752,32.7744751,21.192737579999996,2.8298409494605776
+2646,Unpaid working time by quintiles and sex,Average hours per week,Honduras,HND,2009,Quintile 1,12.05663395,32.77762222,20.72098827,2.7186379180069573
+2646,Unpaid working time by quintiles and sex,Average hours per week,Honduras,HND,2009,Quintile 2,13.35869884,31.85842514,18.4997263,2.3848449255107242
+2646,Unpaid working time by quintiles and sex,Average hours per week,Honduras,HND,2009,Quintile 3,14.11522865,31.83759308,17.72236443,2.2555492276775837
+2646,Unpaid working time by quintiles and sex,Average hours per week,Honduras,HND,2009,Quintile 4,15.03087902,30.16430092,15.133421899999998,2.0068221479172013
+2646,Unpaid working time by quintiles and sex,Average hours per week,Honduras,HND,2009,Quintile 5,14.92122173,27.35311127,12.43188954,1.8331683400297545
+2646,Unpaid working time by quintiles and sex,Average hours per week,Uruguay,URY,2013,Quintile 1,22.85924721,47.54489517,24.685647959999997,2.079897676997912
+2646,Unpaid working time by quintiles and sex,Average hours per week,Uruguay,URY,2013,Quintile 2,18.4386692,41.00945663,22.570787430000003,2.224100675877411
+2646,Unpaid working time by quintiles and sex,Average hours per week,Uruguay,URY,2013,Quintile 3,20.26766205,37.35135269,17.08369064,1.8429038632011334
+2646,Unpaid working time by quintiles and sex,Average hours per week,Uruguay,URY,2013,Quintile 4,20.56205559,36.0952301,15.533174510000002,1.7554290689474787
+2646,Unpaid working time by quintiles and sex,Average hours per week,Uruguay,URY,2013,Quintile 5,17.47287369,30.35687256,12.88399887,1.73737148786085
+2646,Unpaid working time by quintiles and sex,Average hours per week,Paraguay,PRY,2016,Quintile 1,20.61038017,32.04347229,11.433092119999998,1.5547249505199203
+2646,Unpaid working time by quintiles and sex,Average hours per week,Paraguay,PRY,2016,Quintile 2,13.64721203,32.2634964,18.616284370000002,2.3641089717868184
+2646,Unpaid working time by quintiles and sex,Average hours per week,Paraguay,PRY,2016,Quintile 3,11.43674564,30.3876667,18.95092106,2.657020419665467
+2646,Unpaid working time by quintiles and sex,Average hours per week,Paraguay,PRY,2016,Quintile 4,9.870762825,26.5089817,16.638218875,2.6856061856597186
+2646,Unpaid working time by quintiles and sex,Average hours per week,Paraguay,PRY,2016,Quintile 5,10.46698093,24.52377129,14.056790359999999,2.342965125665897
+2646,Unpaid working time by quintiles and sex,Average hours per week,Brazil,BRA,2019,Quintile 1,13.76400471,25.82576942,12.06176471,1.8763266915505146
+2646,Unpaid working time by quintiles and sex,Average hours per week,Brazil,BRA,2019,Quintile 2,12.22709179,24.48568153,12.258589740000001,2.002576078640856
+2646,Unpaid working time by quintiles and sex,Average hours per week,Brazil,BRA,2019,Quintile 3,12.65142441,22.74022293,10.088798520000001,1.7974436864220256
+2646,Unpaid working time by quintiles and sex,Average hours per week,Brazil,BRA,2019,Quintile 4,11.86869431,21.43847466,9.56978035,1.8063043920456319
+2646,Unpaid working time by quintiles and sex,Average hours per week,Brazil,BRA,2019,Quintile 5,11.59373283,19.11540031,7.521667479999998,1.6487701235047347
+2646,Unpaid working time by quintiles and sex,Average hours per week,Mexico,MEX,2019,Quintile 1,18.33414078,49.31581116,30.981670380000004,2.6898348688255247
+2646,Unpaid working time by quintiles and sex,Average hours per week,Mexico,MEX,2019,Quintile 2,16.12255096,45.89638901,29.77383805,2.8467200459696977
+2646,Unpaid working time by quintiles and sex,Average hours per week,Mexico,MEX,2019,Quintile 3,16.28645134,41.64158249,25.35513115,2.5568235596987945
+2646,Unpaid working time by quintiles and sex,Average hours per week,Mexico,MEX,2019,Quintile 4,18.14627075,38.12730026,19.98102951,2.1011094116955134
+2646,Unpaid working time by quintiles and sex,Average hours per week,Mexico,MEX,2019,Quintile 5,17.36280632,37.94454956,20.581743239999998,2.1853926641047736
+2646,Unpaid working time by quintiles and sex,Average hours per week,Argentina,ARG,2013,Total quintiles,23.72830009,45.40949631,21.68119622,1.913727327190087
+2646,Unpaid working time by quintiles and sex,Average hours per week,Brazil,BRA,2019,Total quintiles,12.33250904,22.5485096,10.21600056,1.8283797341534322
+2646,Unpaid working time by quintiles and sex,Average hours per week,Colombia,COL,2021,Quintile 1,17.80158424,36.84664536,19.045061119999996,2.069852034697334
+2646,Unpaid working time by quintiles and sex,Average hours per week,Colombia,COL,2021,Quintile 2,17.28222084,39.05741501,21.77519417,2.25997661825967
+2646,Unpaid working time by quintiles and sex,Average hours per week,Colombia,COL,2021,Quintile 3,17.06672668,38.07069778,21.003971100000005,2.230697104009637
+2646,Unpaid working time by quintiles and sex,Average hours per week,Colombia,COL,2021,Quintile 4,16.43346024,34.46306992,18.029609680000004,2.097128019095752
+2646,Unpaid working time by quintiles and sex,Average hours per week,Colombia,COL,2021,Quintile 5,16.47534561,29.69378471,13.218439099999998,1.8023163466735916
+2646,Unpaid working time by quintiles and sex,Average hours per week,Colombia,COL,2021,Total quintiles,16.89877129,35.39907455,18.500303260000003,2.094772095705427
+2646,Unpaid working time by quintiles and sex,Average hours per week,Ecuador,ECU,2012,Total quintiles,11.00463295,37.95204926,26.94741631,3.448733768080834
+2646,Unpaid working time by quintiles and sex,Average hours per week,Honduras,HND,2009,Total quintiles,14.09420109,30.60923386,16.515032769999998,2.1717608301840965
+2646,Unpaid working time by quintiles and sex,Average hours per week,Mexico,MEX,2019,Total quintiles,17.21439362,42.836586,25.622192379999998,2.488416783396405
+2646,Unpaid working time by quintiles and sex,Average hours per week,Paraguay,PRY,2016,Total quintiles,12.95497894,28.92603683,15.97105789,2.2328123390990244
+2646,Unpaid working time by quintiles and sex,Average hours per week,Uruguay,URY,2013,Total quintiles,19.63485336,37.91157532,18.276721959999996,1.9308305809521968
+2646,Unpaid working time by quintiles and sex,Average hours per week,Costa Rica,CRI,2022,Quintile 1,18.5,41.6,23.1,2.2486486486486488
+2646,Unpaid working time by quintiles and sex,Average hours per week,Costa Rica,CRI,2022,Quintile 2,17.7,37.3,19.599999999999998,2.1073446327683616
+2646,Unpaid working time by quintiles and sex,Average hours per week,Costa Rica,CRI,2022,Quintile 3,16.8,34.5,17.7,2.0535714285714284
+2646,Unpaid working time by quintiles and sex,Average hours per week,Costa Rica,CRI,2022,Quintile 4,17.5,31.4,13.899999999999999,1.7942857142857143
+2646,Unpaid working time by quintiles and sex,Average hours per week,Costa Rica,CRI,2022,Quintile 5,20.1,30.4,10.299999999999997,1.5124378109452734
+2646,Unpaid working time by quintiles and sex,Average hours per week,Costa Rica,CRI,2022,Total quintiles,18.2,35.2,17.000000000000004,1.9340659340659343
+2646,Unpaid working time by quintiles and sex,Average hours per week,Guatemala,GTM,2022,Quintile 1,19.1,47.7,28.6,2.4973821989528795
+2646,Unpaid working time by quintiles and sex,Average hours per week,Guatemala,GTM,2022,Quintile 2,16.4,47.1,30.700000000000003,2.8719512195121957
+2646,Unpaid working time by quintiles and sex,Average hours per week,Guatemala,GTM,2022,Quintile 3,14,45.2,31.200000000000003,3.2285714285714286
+2646,Unpaid working time by quintiles and sex,Average hours per week,Guatemala,GTM,2022,Quintile 4,14,42.9,28.9,3.064285714285714
+2646,Unpaid working time by quintiles and sex,Average hours per week,Guatemala,GTM,2022,Quintile 5,16.9,39.7,22.800000000000004,2.349112426035503
+2646,Unpaid working time by quintiles and sex,Average hours per week,Guatemala,GTM,2022,Total quintiles,15.9,44.4,28.5,2.792452830188679
+2646,Unpaid working time by quintiles and sex,Average hours per week,Chile,CHL,2023,Quintile 1,19.5,39.1,19.6,2.005128205128205
+2646,Unpaid working time by quintiles and sex,Average hours per week,Chile,CHL,2023,Quintile 2,19.6,37.3,17.699999999999996,1.9030612244897955
+2646,Unpaid working time by quintiles and sex,Average hours per week,Chile,CHL,2023,Quintile 3,20.6,35.7,15.100000000000001,1.7330097087378642
+2646,Unpaid working time by quintiles and sex,Average hours per week,Chile,CHL,2023,Quintile 4,21.2,33.7,12.500000000000004,1.589622641509434
+2646,Unpaid working time by quintiles and sex,Average hours per week,Chile,CHL,2023,Quintile 5,21,31.9,10.899999999999999,1.519047619047619
+2646,Unpaid working time by quintiles and sex,Average hours per week,Chile,CHL,2023,Total quintiles,20.6,35.7,15.100000000000001,1.7330097087378642
+2646,Unpaid working time by quintiles and sex,Average hours per week,El Salvador,SLV,2022,Quintile 1,29.9,54.9,25,1.8361204013377928
+2646,Unpaid working time by quintiles and sex,Average hours per week,El Salvador,SLV,2022,Quintile 2,27.2,49.7,22.500000000000004,1.8272058823529413
+2646,Unpaid working time by quintiles and sex,Average hours per week,El Salvador,SLV,2022,Quintile 3,27.6,45.3,17.699999999999996,1.6413043478260867
+2646,Unpaid working time by quintiles and sex,Average hours per week,El Salvador,SLV,2022,Quintile 4,27.8,40.6,12.8,1.460431654676259
+2646,Unpaid working time by quintiles and sex,Average hours per week,El Salvador,SLV,2022,Quintile 5,22.8,36.9,14.099999999999998,1.6184210526315788
+2646,Unpaid working time by quintiles and sex,Average hours per week,El Salvador,SLV,2022,Total quintiles,26.8,45.3,18.499999999999996,1.6902985074626864
+2646,Unpaid working time by quintiles and sex,Average hours per week,Peru,PER,2024,Quintile 1,22.8,46,23.2,2.017543859649123
+2646,Unpaid working time by quintiles and sex,Average hours per week,Peru,PER,2024,Quintile 2,17.4,42.6,25.200000000000003,2.4482758620689657
+2646,Unpaid working time by quintiles and sex,Average hours per week,Peru,PER,2024,Quintile 3,15,38.9,23.9,2.5933333333333333
+2646,Unpaid working time by quintiles and sex,Average hours per week,Peru,PER,2024,Quintile 4,14.3,33.4,19.099999999999998,2.3356643356643354
+2646,Unpaid working time by quintiles and sex,Average hours per week,Peru,PER,2024,Quintile 5,13.8,28.7,14.899999999999999,2.079710144927536
+2646,Unpaid working time by quintiles and sex,Average hours per week,Peru,PER,2024,Total quintiles,17.1,38.5,21.4,2.251461988304093

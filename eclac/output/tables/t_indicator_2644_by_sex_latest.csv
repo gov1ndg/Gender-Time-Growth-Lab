@@ -1,0 +1,75 @@
+indicator_id,indicator_name,unit,country,iso3,year,years_of_schooling,Women,Men,gap,ratio
+2644,Unpaid working time by years of study and sex,Average hours per week,Ecuador,ECU,2012,0 to 5,41.22773743,13.67228031,27.55545712,3.0154251152856886
+2644,Unpaid working time by years of study and sex,Average hours per week,Ecuador,ECU,2012,6 to 9,43.74091721,11.33231354,32.40860367,3.859840010215602
+2644,Unpaid working time by years of study and sex,Average hours per week,Ecuador,ECU,2012,10 to 12,33.62774277,9.493777275,24.133965494999998,3.5420825448003783
+2644,Unpaid working time by years of study and sex,Average hours per week,Ecuador,ECU,2012,13 years or more,30.3427887,10.71343517,19.62935353,2.832218445206683
+2644,Unpaid working time by years of study and sex,Average hours per week,Ecuador,ECU,2012,Total,37.95204926,11.00463295,26.94741631,3.448733768080834
+2644,Unpaid working time by years of study and sex,Average hours per week,Honduras,HND,2009,0 to 5,31.80883408,13.34566593,18.46316815,2.383457989046186
+2644,Unpaid working time by years of study and sex,Average hours per week,Honduras,HND,2009,6 to 9,31.45039749,14.21580219,17.234595300000002,2.2123547492890374
+2644,Unpaid working time by years of study and sex,Average hours per week,Honduras,HND,2009,10 to 12,27.62192345,14.7455616,12.87636185,1.8732364489935738
+2644,Unpaid working time by years of study and sex,Average hours per week,Honduras,HND,2009,13 years or more,25.31204414,16.10378075,9.208263390000003,1.571807548360965
+2644,Unpaid working time by years of study and sex,Average hours per week,Honduras,HND,2009,Total,30.60923386,14.09420109,16.515032769999998,2.1717608301840965
+2644,Unpaid working time by years of study and sex,Average hours per week,Panama,PAN,2011,0 to 5,35.5841713,15.34954262,20.23462868,2.3182561318559993
+2644,Unpaid working time by years of study and sex,Average hours per week,Panama,PAN,2011,6 to 9,34.80986786,13.63316917,21.176698689999995,2.553321786441237
+2644,Unpaid working time by years of study and sex,Average hours per week,Panama,PAN,2011,10 to 12,30.79909134,13.58529758,17.21379376,2.26708993002419
+2644,Unpaid working time by years of study and sex,Average hours per week,Panama,PAN,2011,13 years or more,28.37249374,14.83929825,13.533195489999999,1.9119835225361819
+2644,Unpaid working time by years of study and sex,Average hours per week,Panama,PAN,2011,Total,31.53752708,14.01305199,17.524475090000003,2.250582321574617
+2644,Unpaid working time by years of study and sex,Average hours per week,Chile,CHL,2015,0 to 5,35.88745117,16.81872749,19.068723679999998,2.1337792167295526
+2644,Unpaid working time by years of study and sex,Average hours per week,Chile,CHL,2015,6 to 9,39.19859695,17.71231651,21.48628044,2.213070036766185
+2644,Unpaid working time by years of study and sex,Average hours per week,Chile,CHL,2015,10 to 12,45.6127739,20.12264061,25.49013329,2.2667389824242354
+2644,Unpaid working time by years of study and sex,Average hours per week,Chile,CHL,2015,13 years or more,42.68160629,21.87117767,20.810428619999996,1.9515001402299885
+2644,Unpaid working time by years of study and sex,Average hours per week,Chile,CHL,2015,Total,20.14308357,20.14308357,0,1
+2644,Unpaid working time by years of study and sex,Average hours per week,Paraguay,PRY,2016,0 to 5,31.33366776,17.199049,14.134618760000002,1.8218255997758948
+2644,Unpaid working time by years of study and sex,Average hours per week,Paraguay,PRY,2016,6 to 9,31.9380188,13.41379738,18.524221419999996,2.380982647584915
+2644,Unpaid working time by years of study and sex,Average hours per week,Paraguay,PRY,2016,10 to 12,27.01477623,10.3849535,16.62982273,2.601338198577394
+2644,Unpaid working time by years of study and sex,Average hours per week,Paraguay,PRY,2016,13 years or more,24.26481438,11.56181717,12.702997210000001,2.0987024810391466
+2644,Unpaid working time by years of study and sex,Average hours per week,Paraguay,PRY,2016,Total,28.92603683,12.95497894,15.97105789,2.2328123390990244
+2644,Unpaid working time by years of study and sex,Average hours per week,Mexico,MEX,2019,0 to 5,40.40180588,16.77272797,23.62907791,2.4087796542257998
+2644,Unpaid working time by years of study and sex,Average hours per week,Mexico,MEX,2019,6 to 9,45.37743759,16.66718483,28.71025276,2.7225616115040108
+2644,Unpaid working time by years of study and sex,Average hours per week,Mexico,MEX,2019,10 to 12,46.56048203,16.27475166,30.285730370000003,2.8609027653820434
+2644,Unpaid working time by years of study and sex,Average hours per week,Mexico,MEX,2019,13 years or more,39.87372208,18.04903793,21.82468415,2.209188225690653
+2644,Unpaid working time by years of study and sex,Average hours per week,Mexico,MEX,2019,Total,42.836586,17.21439362,25.622192379999998,2.488416783396405
+2644,Unpaid working time by years of study and sex,Average hours per week,Brazil,BRA,2019,0 to 5,25.39857292,14.0468998,11.35167312,1.8081265817814118
+2644,Unpaid working time by years of study and sex,Average hours per week,Brazil,BRA,2019,6 to 9,24.37840271,12.25524807,12.12315464,1.9892214805244655
+2644,Unpaid working time by years of study and sex,Average hours per week,Brazil,BRA,2019,10 to 12,22.29063034,11.79072571,10.49990463,1.8905223383404446
+2644,Unpaid working time by years of study and sex,Average hours per week,Brazil,BRA,2019,13 years or more,18.82828903,11.49822617,7.33006286,1.6374951015596522
+2644,Unpaid working time by years of study and sex,Average hours per week,Brazil,BRA,2019,Total,22.5485096,12.33250904,10.21600056,1.8283797341534322
+2644,Unpaid working time by years of study and sex,Average hours per week,Colombia,COL,2021,0 to 5,36.70485687,18.37198067,18.3328762,1.9978715158315046
+2644,Unpaid working time by years of study and sex,Average hours per week,Colombia,COL,2021,6 to 9,35.48117447,15.34259892,20.13857555,2.3125921921707904
+2644,Unpaid working time by years of study and sex,Average hours per week,Colombia,COL,2021,10 to 12,38.03474045,16.45832062,21.576419830000003,2.310973356770103
+2644,Unpaid working time by years of study and sex,Average hours per week,Colombia,COL,2021,13 years or more,31.55554581,16.93446541,14.6210804,1.8633919079232393
+2644,Unpaid working time by years of study and sex,Average hours per week,Colombia,COL,2021,Total,35.39907455,16.89877129,18.500303260000003,2.094772095705427
+2644,Unpaid working time by years of study and sex,Average hours per week,Dominican Republic,DOM,2021,0 to 5,21.86796761,10.98111725,10.88685036,1.9914155465373982
+2644,Unpaid working time by years of study and sex,Average hours per week,Dominican Republic,DOM,2021,6 to 9,25.95854187,10.78834343,15.170198440000002,2.4061656952646717
+2644,Unpaid working time by years of study and sex,Average hours per week,Dominican Republic,DOM,2021,10 to 12,27.65124512,11.91997242,15.731272699999998,2.319740696178557
+2644,Unpaid working time by years of study and sex,Average hours per week,Dominican Republic,DOM,2021,13 years or more,26.3869381,14.5750885,11.811849599999999,1.8104135765625025
+2644,Unpaid working time by years of study and sex,Average hours per week,Dominican Republic,DOM,2021,Total,25.93222427,11.92718124,14.00504303,2.1742123095297243
+2644,Unpaid working time by years of study and sex,Average hours per week,Costa Rica,CRI,2022,0 to 5,38.54080963,19.16596222,19.374847409999997,2.01089875830925
+2644,Unpaid working time by years of study and sex,Average hours per week,Costa Rica,CRI,2022,6 to 9,37.80431366,17.829128269999998,19.97518539,2.120368034123746
+2644,Unpaid working time by years of study and sex,Average hours per week,Costa Rica,CRI,2022,10 to 12,34.47806168,17.03163338,17.446428300000004,2.0243543828560266
+2644,Unpaid working time by years of study and sex,Average hours per week,Costa Rica,CRI,2022,13 years or more,30.93564034,19.49418259,11.441457749999998,1.586916517129021
+2644,Unpaid working time by years of study and sex,Average hours per week,Costa Rica,CRI,2022,Total,34.90673065,20.95878792,13.947942730000001,1.6654937672559837
+2644,Unpaid working time by years of study and sex,Average hours per week,Argentina,ARG,2021,0 to 5,38.2,23.9,14.300000000000004,1.5983263598326363
+2644,Unpaid working time by years of study and sex,Average hours per week,Argentina,ARG,2021,6 to 9,37.8,21.6,16.199999999999996,1.7499999999999998
+2644,Unpaid working time by years of study and sex,Average hours per week,Argentina,ARG,2021,10 to 12,33.8,21.7,12.099999999999998,1.5576036866359446
+2644,Unpaid working time by years of study and sex,Average hours per week,Argentina,ARG,2021,13 years or more,30.5,18.6,11.899999999999999,1.639784946236559
+2644,Unpaid working time by years of study and sex,Average hours per week,Argentina,ARG,2021,Total,34.3,21.3,12.999999999999996,1.6103286384976523
+2644,Unpaid working time by years of study and sex,Average hours per week,Guatemala,GTM,2022,0 to 5,46.4,15.2,31.2,3.0526315789473686
+2644,Unpaid working time by years of study and sex,Average hours per week,Guatemala,GTM,2022,6 to 9,45,15.3,29.7,2.941176470588235
+2644,Unpaid working time by years of study and sex,Average hours per week,Guatemala,GTM,2022,10 to 12,41.1,17.3,23.8,2.3757225433526012
+2644,Unpaid working time by years of study and sex,Average hours per week,Guatemala,GTM,2022,13 years or more,36.4,17.1,19.299999999999997,2.1286549707602336
+2644,Unpaid working time by years of study and sex,Average hours per week,Guatemala,GTM,2022,Total,44.4,15.9,28.5,2.792452830188679
+2644,Unpaid working time by years of study and sex,Average hours per week,El Salvador,SLV,2022,0 to 5,51.1,32.6,18.5,1.5674846625766872
+2644,Unpaid working time by years of study and sex,Average hours per week,El Salvador,SLV,2022,6 to 9,48.1,29.1,19,1.6529209621993126
+2644,Unpaid working time by years of study and sex,Average hours per week,El Salvador,SLV,2022,10 to 12,50.4,26.4,24,1.9090909090909092
+2644,Unpaid working time by years of study and sex,Average hours per week,El Salvador,SLV,2022,13 years or more,43,26.3,16.7,1.6349809885931559
+2644,Unpaid working time by years of study and sex,Average hours per week,El Salvador,SLV,2022,Total,45.3,26.8,18.499999999999996,1.6902985074626864
+2644,Unpaid working time by years of study and sex,Average hours per week,Peru,PER,2024,0 to 5,43.7,23.1,20.6,1.8917748917748918
+2644,Unpaid working time by years of study and sex,Average hours per week,Peru,PER,2024,6 to 9,35.4,15.7,19.7,2.254777070063694
+2644,Unpaid working time by years of study and sex,Average hours per week,Peru,PER,2024,10 to 12,39.4,15.9,23.5,2.4779874213836477
+2644,Unpaid working time by years of study and sex,Average hours per week,Peru,PER,2024,13 years or more,32,15.9,16.1,2.0125786163522013
+2644,Unpaid working time by years of study and sex,Average hours per week,Peru,PER,2024,Total,38.5,17.1,21.4,2.251461988304093
+2644,Unpaid working time by years of study and sex,Average hours per week,Uruguay,URY,2022,6 to 9,35.4,18.6,16.799999999999997,1.9032258064516128
+2644,Unpaid working time by years of study and sex,Average hours per week,Uruguay,URY,2022,10 to 12,34.7,18,16.700000000000003,1.927777777777778
+2644,Unpaid working time by years of study and sex,Average hours per week,Uruguay,URY,2022,13 years or more,30.4,18.1,12.299999999999997,1.6795580110497235
+2644,Unpaid working time by years of study and sex,Average hours per week,Uruguay,URY,2022,Total,33.6,18.1,15.5,1.856353591160221

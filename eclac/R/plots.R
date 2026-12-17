@@ -102,7 +102,7 @@ fig_total_stack <- function(w) {
     geom_col(width = 0.75) +
     facet_grid(country ~ ., switch = "y") +
     scale_fill_manual(values = c(Paid = COL_PAID, Unpaid = COL_UNPAID), breaks = c("Paid", "Unpaid")) +
-    labs(title = "Add the two kinds of work together and women still work longer",
+    labs(title = "Men's longer paid hours and women's longer unpaid hours roughly cancel out",
          subtitle = "Total working time split into paid and unpaid hours, average hours per week, latest round",
          x = "Hours per week", y = NULL, caption = CAPTION_2503) +
     theme_eclac(10) +
@@ -118,8 +118,8 @@ fig_tradeoff <- function(w) {
     geom_path(aes(group = country), colour = "grey70", arrow = arrow(length = unit(0.12, "cm"), type = "closed")) +
     geom_point(colour = COL_WOMEN, size = 2.4, alpha = 0.85) +
     geom_text(data = lab, aes(label = iso3), size = 2.8, vjust = -0.9, colour = "grey25") +
-    labs(title = "Where women do more paid work, they do somewhat less unpaid work",
-         subtitle = "Women's average weekly hours, one point per country and survey round; arrows join a country's rounds in time order",
+    labs(title = "Across surveys, women's paid hours say little about their unpaid hours",
+         subtitle = "Women's average weekly hours, one point per country-round; lines join a country's rounds\nin time order, label at the latest",
          x = "Paid work, hours per week", y = "Unpaid work, hours per week", caption = CAPTION_2503) +
     theme_eclac() + theme(panel.grid.major.y = element_line(colour = "grey92"))
 }
@@ -132,21 +132,104 @@ fig_gap_trend <- function(w) {
     geom_line(colour = COL_WOMEN) + geom_point(colour = COL_WOMEN, size = 1.8) +
     facet_wrap(~ country) +
     scale_x_continuous(breaks = pretty_breaks(3)) +
-    labs(title = "The unpaid-work gap moves slowly where it moves at all",
+    labs(title = "The unpaid-work gap has narrowed in every country with more than one round",
          subtitle = "Women's minus men's unpaid hours per week, countries with two or more survey rounds",
          x = NULL, y = "Gap, hours per week", caption = CAPTION_2503) +
     theme_eclac(10) + theme(panel.grid.major.y = element_line(colour = "grey92"))
 }
 
-# Generic: any other indicator broken down by sex -> latest-round women vs men table.
-sex_gap_table <- function(long, id) {
+# Latest year per country for one indicator, women and men side by side for each
+# breakdown. Using one year per country keeps every breakdown from the same survey.
+latest_by <- function(long, id) {
   d <- long %>% filter(indicator_id == id) %>% mutate(sex = std_sex(sex)) %>% filter(sex %in% c("Women", "Men"))
   if (!nrow(d)) return(NULL)
   other <- setdiff(names(d), c("indicator_id","indicator_name","unit","country","iso3","year","sex","value",
                                "source_id","notes_ids","n_notes","source"))
   other <- other[vapply(other, function(v) any(!is.na(d[[v]])), logical(1))]
-  d %>% select(indicator_id, indicator_name, unit, country, iso3, year, all_of(other), sex, value) %>%
+  d %>% group_by(country) %>% filter(year == max(year)) %>% ungroup() %>%
+    select(indicator_id, indicator_name, unit, country, iso3, year, all_of(other), sex, value) %>%
     pivot_wider(names_from = sex, values_from = value) %>%
-    group_by(country, across(all_of(other))) %>% slice_max(year, n = 1, with_ties = FALSE) %>% ungroup() %>%
     mutate(gap = Women - Men, ratio = Women / Men)
+}
+sex_gap_table <- latest_by
+
+# Figure 5: unpaid hours by household income quintile (indicator 2646).
+fig_quintile <- function(long) {
+  d <- latest_by(long, 2646)
+  if (is.null(d)) return(NULL)
+  d <- d %>% filter(grepl("^Quintile [1-5]$", income_quintile)) %>%
+    mutate(q = as.integer(sub("Quintile ", "", income_quintile)), country = paste0(country, " (", year, ")")) %>%
+    pivot_longer(c(Women, Men), names_to = "sex") %>% mutate(sex = factor(sex, c("Women", "Men")))
+  ggplot(d, aes(q, value, colour = sex)) + geom_line(linewidth = 0.9) + geom_point(size = 1.4) +
+    facet_wrap(~ country, ncol = 4) +
+    scale_colour_manual(values = c(Women = COL_WOMEN, Men = COL_MEN)) +
+    scale_x_continuous(breaks = 1:5, labels = paste0("Q", 1:5)) +
+    labs(title = "Women's unpaid hours fall steeply with household income; men's mostly far less",
+         subtitle = "Unpaid work, average hours per week, by household per-capita income quintile (Q1 poorest, Q5 richest),\nlatest round (ECLAC indicator 2646)",
+         x = NULL, y = "Hours per week", caption = sub("indicator 2503", "indicator 2646", CAPTION_2503)) +
+    theme_eclac(9) + theme(panel.grid.major.y = element_line(colour = "grey92"), axis.text.x = element_text(size = 6.5))
+}
+
+# Figure 6: unpaid hours by presence of children (indicator 2648).
+fig_children <- function(long) {
+  d <- latest_by(long, 2648)
+  if (is.null(d)) return(NULL)
+  d <- d %>% rename(group = presence_of_children_in_the_household) %>%
+    mutate(group = recode(group, "Households without children" = "No children",
+                          "Households with children under 15 years old" = "Children under 15",
+                          "Households with children under 5 years old" = "Children under 5"),
+           group = factor(group, c("No children", "Children under 15", "Children under 5")),
+           country = paste0(country, " (", year, ")")) %>%
+    pivot_longer(c(Women, Men), names_to = "sex") %>% mutate(sex = factor(sex, c("Women", "Men")))
+  ord <- d %>% filter(sex == "Women", group == "Children under 5") %>% arrange(value) %>% pull(country)
+  ggplot(d, aes(value, factor(country, ord), colour = sex, shape = group)) +
+    geom_line(aes(group = interaction(country, sex)), colour = "grey80") +
+    geom_point(size = 2.2) +
+    scale_colour_manual(values = c(Women = COL_WOMEN, Men = COL_MEN)) +
+    scale_shape_manual(values = c(1, 17, 16)) +
+    labs(title = "Young children add far more to women's unpaid hours than to men's",
+         subtitle = "Unpaid work, average hours per week, by children in the household, latest round (ECLAC indicator 2648)",
+         x = "Hours per week", y = NULL, caption = sub("indicator 2503", "indicator 2648", CAPTION_2503)) +
+    theme_eclac(10) + guides(colour = guide_legend(order = 1), shape = guide_legend(order = 2))
+}
+
+# Figure 7: unpaid hours by labour market status (indicator 2685), employed vs homemakers.
+fig_status <- function(long) {
+  d <- latest_by(long, 2685)
+  if (is.null(d)) return(NULL)
+  d <- d %>% filter(activity_situation %in% c("Employed", "Full-time homemaker")) %>%
+    transmute(country = paste0(country, " (", year, ")"),
+              `Employed women` = ifelse(activity_situation == "Employed", Women, NA),
+              `Women homemakers` = ifelse(activity_situation == "Full-time homemaker", Women, NA),
+              `Employed men` = ifelse(activity_situation == "Employed", Men, NA)) %>%
+    group_by(country) %>% summarise(across(everything(), ~ suppressWarnings(max(.x, na.rm = TRUE))), .groups = "drop") %>%
+    pivot_longer(-country, names_to = "group") %>% filter(is.finite(value)) %>%
+    mutate(group = factor(group, c("Women homemakers", "Employed women", "Employed men")))
+  ord <- d %>% filter(group == "Employed women") %>% arrange(value) %>% pull(country)
+  ggplot(d, aes(value, factor(country, ord), colour = group)) +
+    geom_line(aes(group = country), colour = "grey80") + geom_point(size = 2.6) +
+    scale_colour_manual(values = c("Women homemakers" = "#E0A458", "Employed women" = COL_WOMEN, "Employed men" = COL_MEN)) +
+    labs(title = "Employed women do less unpaid work than homemakers, and far more than employed men",
+         subtitle = "Unpaid work, average hours per week, by labour market status, latest round (ECLAC indicator 2685)",
+         x = "Hours per week", y = NULL, caption = sub("indicator 2503", "indicator 2685", CAPTION_2503)) +
+    theme_eclac(10)
+}
+
+# Figure 8: SDG 5.4.1, share of the day spent on unpaid domestic and care work (indicator 3201).
+fig_sdg <- function(long) {
+  d <- latest_by(long, 3201)
+  if (is.null(d)) return(NULL)
+  d <- d %>% mutate(country = sub(" \\(Plurinational State of\\)", "", country),
+                    label = fct_reorder(paste0(country, " (", year, ")"), gap))
+  ggplot(d, aes(y = label)) +
+    geom_segment(aes(x = Men, xend = Women, yend = label), colour = "grey75", linewidth = 1.6) +
+    geom_point(aes(x = Men, colour = "Men"), size = 3) + geom_point(aes(x = Women, colour = "Women"), size = 3) +
+    scale_colour_manual(values = c(Women = COL_WOMEN, Men = COL_MEN), breaks = c("Women", "Men")) +
+    scale_x_continuous(labels = function(x) paste0(x, "%")) +
+    labs(title = "The SDG measure tells the same story in share-of-the-day terms",
+         subtitle = "Proportion of the day spent on unpaid domestic and care work, latest round (SDG 5.4.1, indicator 3201)",
+         x = "Share of a 24-hour day", y = NULL,
+         caption = paste("Source: ECLAC, CEPALSTAT indicator 3201, from national time-use surveys.",
+                         "Age floors and survey designs differ by country: compare within a country, not across.", sep = "\n")) +
+    theme_eclac()
 }

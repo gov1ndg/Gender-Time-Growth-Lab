@@ -1,0 +1,245 @@
+indicator_id,indicator_name,unit,country,iso3,year,type_of_work,occupational_category,Women,Men,gap,ratio
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Employers,77.876968383789,63.2067985534667,14.670169830322308,1.2320979730987767
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Employers,44.7407760620117,51.8811607360839,-7.140384674072202,0.8623703754356061
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Employers,33.13618850708,11.3256359100341,21.8105525970459,2.92576847519198
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Employees,75.4490051269531,59.994457244873,15.4545478820801,1.25759959489259
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Employees,47.1495895385742,51.5616302490234,-4.4120407104492045,0.9144317065007314
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Employees,28.2994155883789,8.4328269958496,19.866588592529297,3.355863413574958
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Self Employed,83.2008743286132,61.2708549499511,21.930019378662095,1.3579192651477698
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Self Employed,39.5608596801757,48.2731781005859,-8.712318420410199,0.819520512980179
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Self Employed,43.6400146484375,12.9976778030395,30.642336845398,3.3575239600286375
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Unpaid work,81.2614669799804,48.2408866882324,33.020580291748,1.684493643434685
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Unpaid work,40.0451507568359,38.7981147766113,1.2470359802246023,1.032141664289739
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Unpaid work,41.2163124084472,9.4427728652954,31.773539543151802,4.3648526758414015
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Serviced,76.6632843017578,60.3110237121582,16.352260589599595,1.2711322007671892
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Serviced,44.2565841674804,46.1743240356445,-1.9177398681641051,0.9584673970173619
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Serviced,32.4067039489746,14.1366987228393,18.270005226135304,2.292381310823171
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Total,55.7990913391113,49.637451171875,6.1616401672363,1.124132888006295
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Total,18.5864086151123,39.6234664916992,-21.037057876586896,0.46907578414437834
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Total,37.2126808166503,10.0139827728271,27.1986980438232,3.716071982630802
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Employers,63.6258544921875,53.9745788574218,9.651275634765703,1.1788115042131282
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Employers,43.5371932983398,48.0794525146484,-4.542259216308601,0.9055259787967697
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Employers,20.0886611938476,5.8951272964478,14.1935338973998,3.407672164425072
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Employees,60.0202026367187,52.0034828186035,8.016719818115199,1.1541573637688616
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Employees,41.8461227416992,46.4026565551757,-4.556533813476506,0.9018044622497313
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Employees,18.1740779876708,5.6008248329163,12.5732531547545,3.244893123752224
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Self Employed,58.9026107788085,47.8735466003417,11.029064178466804,1.2303790916210935
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Self Employed,29.5866413116455,42.0655632019042,-12.478921890258697,0.7033458976797009
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Self Employed,29.315969467163,5.8079867362976,23.5079827308654,5.047526931139474
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Unpaid work,51.3200149536132,37.4608078002929,13.859207153320305,1.3699655177540497
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Unpaid work,25.610065460205,32.453140258789,-6.843074798583999,0.7891398260995482
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Unpaid work,25.7099494934082,5.007664680481,20.7022848129272,5.1341196213918
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Serviced,62.085823059082,59.4012222290039,2.6846008300781037,1.0451943702391917
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Serviced,43.9397888183593,53.9375877380371,-9.997798919677805,0.8146413412436074
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Serviced,18.1460361480712,5.4636311531067,12.6824049949645,3.32124106469982
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Total,43.3753280639648,45.3539276123046,-1.9785995483398011,0.9563742402807248
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Total,14.3092470169067,38.62788772583,-24.3186407089233,0.3704382470630999
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Total,29.0660820007324,6.7260384559631,22.3400435447693,4.321426675008571
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,Employers,NA,70.3386077880859,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Panama,PAN,2011,Paid work time,Employers,NA,55.6785697937011,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,Employers,NA,14.660038948059,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,Employees,73.9362716674804,66.8549423217773,7.081329345703097,1.1059208055497256
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Panama,PAN,2011,Paid work time,Employees,47.951358795166,54.0694122314453,-6.118053436279297,0.8868481608401653
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,Employees,25.984914779663,12.7855319976806,13.1993827819824,2.032368679252211
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,Self Employed,65.9254684448242,61.6800880432128,4.245380401611406,1.0688290262918743
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Panama,PAN,2011,Paid work time,Self Employed,31.667007446289,46.9636154174804,-15.2966079711914,0.6742881093115795
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,Self Employed,34.2584609985351,14.716474533081,19.5419864654541,2.3278986364244973
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,Serviced,69.3722076416015,NA,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Panama,PAN,2011,Paid work time,Serviced,39.670913696289,NA,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,Serviced,29.7012977600097,NA,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,Total,54.7973251342773,55.64888381958,-0.8515586853026988,0.9846976502158866
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Panama,PAN,2011,Paid work time,Total,23.2875289916992,41.7364120483398,-18.4488830566406,0.5579667213541787
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,Total,31.5097961425781,13.9124746322631,17.597321510315,2.2648591983418047
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Employers,67.5322647094726,59.7085990905761,7.823665618896499,1.1310308018955233
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Employers,49.3209228515625,49.4300498962402,-0.10912704467769885,0.9977922934549577
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Employers,18.2113418579101,10.2785511016845,7.9327907562256,1.7717810300058279
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Employees,63.9280281066894,60.4187431335449,3.509284973144503,1.0580827205456402
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Employees,44.7662353515625,52.6379089355468,-7.871673583984297,0.8504561875050379
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Employees,19.1617946624755,7.7808346748352,11.380959987640301,2.4626914030764127
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Self Employed,61.4238891601562,49.0270233154296,12.396865844726598,1.2528578120064062
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Self Employed,24.4843635559082,31.0243587493896,-6.539995193481399,0.7891980541383447
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Self Employed,36.939525604248,18.0026664733886,18.936859130859396,2.051891904949287
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Unpaid work,57.6367874145507,35.5927124023437,22.044075012207003,1.6193423744450408
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Unpaid work,22.052261352539,11.233808517456,10.818452835082999,1.9630262807375087
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Unpaid work,35.5845260620117,24.3589038848876,11.225622177124098,1.4608426647673804
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Serviced,61.8160591125488,NA,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Serviced,40.2480850219726,NA,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Serviced,21.5679740905761,NA,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Total,46.5969467163085,47.2440567016601,-0.647109985351598,0.9863028276881892
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Total,18.1254940032958,35.422866821289,-17.2973728179932,0.5116890762890611
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Total,28.4714527130126,11.8211908340454,16.6502618789672,2.4085096935423733
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,Employers,87.3730392456054,77.6490173339843,9.724021911621094,1.1252304568104976
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,Employees,82.4688415527343,71.7876052856445,10.681236267089801,1.1487894215803538
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,Self Employed,81.3103256225585,68.6110382080078,12.699287414550696,1.185091025383559
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,Unpaid work,79.1790924072265,59.5364837646484,19.642608642578104,1.3299255750512007
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,Total,64.8261489868164,61.5067138671875,3.3194351196289062,1.0539686631088212
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,Employers,48.8147048950195,59.3473434448242,-10.532638549804695,0.8225255261914631
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,Employees,47.084732055664,56.0662155151367,-8.981483459472699,0.8398057836265427
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,Self Employed,33.5765190124511,49.8032493591308,-16.2267303466797,0.6741833001764826
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,Unpaid work,34.9074172973632,41.077091217041,-6.169673919677798,0.8498025605786254
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,Total,22.0661296844482,44.6161880493164,-22.5500583648682,0.494576759001855
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,Employers,38.5583381652832,18.3016777038574,20.256660461425803,2.1068198658725343
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,Employees,35.3841094970703,15.7213926315307,19.6627168655396,2.250698161822141
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,Self Employed,47.7338027954101,18.8077926635742,28.9260101318359,2.5379800622673843
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,Unpaid work,44.271671295166,18.4593925476074,25.8122787475586,2.3983276362419756
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,Total,42.7600173950195,16.890525817871,25.8694915771485,2.5315977641014182
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Employers,59.4102439880371,54.6678390502929,4.742404937744205,1.0867494494044538
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Employers,43.2812805175781,45.8694953918457,-2.5882148742676065,0.9435743765620819
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Employers,16.1289634704589,8.7983436584473,7.3306198120116,1.833181800641927
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Employees,53.4836387634277,49.7102241516113,3.773414611816399,1.0759082196110774
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Employees,37.1368560791015,40.4328231811523,-3.2959671020508026,0.9184828848758894
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Employees,16.3467826843261,9.2774028778076,7.069379806518501,1.7619998721225212
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Self Employed,53.0077171325683,49.6918640136718,3.3158531188965057,1.0667282901278208
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Self Employed,30.8421154022216,38.6621627807617,-7.820047378540096,0.7977338354585959
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Self Employed,22.165599822998,11.0297012329101,11.135898590087901,2.009628307688057
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Unpaid work,53.1703414916992,37.3630104064941,15.8073310852051,1.423074343133165
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Unpaid work,28.382755279541,28.1569557189941,0.22579956054689987,1.0080193172443916
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Unpaid work,24.7875843048095,9.2060556411743,15.581528663635199,2.692530359467571
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Serviced,52.1646690368652,52.2627067565917,-0.09803771972649855,0.9981241361993917
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Serviced,31.1654319763183,38.8904762268066,-7.725044250488299,0.8013641127602458
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Serviced,20.9992389678955,13.3722314834594,7.627007484436101,1.5703616104664524
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Total,38.9257278442382,39.3960609436035,-0.4703330993652983,0.988061418118969
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Total,16.7931270599365,28.2691230773925,-11.475996017456001,0.5940448528934513
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Total,22.1325988769531,11.1269388198852,11.0056600570679,1.989100437705242
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Employers,72.86492157,64.633461,8.23146057000001,1.1273560233761892
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Employees,71.17058563,65.14701843,6.023567200000002,1.0924611339883847
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Self Employed,68.37594604,61.87046814,6.5054779000000025,1.1051467379441748
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Unpaid work,68.66672516,50.71807098,17.94865418,1.3538907106123539
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Serviced,69.27146149,NA,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Total,50.9902153,51.87468719,-0.8844718900000004,0.982949836656162
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Employers,44.95214844,52.90405273,-7.9519042899999945,0.84969196347616
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Employees,47.90875626,55.07080078,-7.162044520000002,0.8699484224205972
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Self Employed,38.47756958,51.38962555,-12.912055969999997,0.7487419721041342
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Unpaid work,35.56857681,39.59170532,-4.023128509999999,0.898384561173027
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Serviced,43.10463715,NA,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Total,16.90604782,39.49923706,-22.593189239999997,0.42800947760888225
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Employers,27.91277313,11.72941017,16.183362960000004,2.3797252142645466
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Employees,23.261829379999998,10.07622051,13.185608869999998,2.3085867718867537
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Self Employed,29.89837646,10.48084164,19.41753482,2.852669421689688
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Unpaid work,33.09814835,11.12636566,21.971782690000005,2.974749290236791
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Serviced,26.16682434,NA,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Total,34.08416748,12.37544918,21.708718299999997,2.7541761906374695
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,Employers,54.96641922,54.41136169,0.5550575299999991,1.0102011328656384
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,Employees,55.36954498,51.01938248,4.350162500000003,1.0852648991136908
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,Self Employed,54.05661774,50.09315872,3.963459020000002,1.079121762757148
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,Unpaid work,47.84329605,42.24132919,5.601966859999997,1.1326181483258386
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,Serviced,39.72301483,38.43214417,1.290870659999996,1.0335883070767529
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,Total,48.08729553,48.44462967,-0.35733413999999897,0.9926238647620155
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,Employers,28.62007713,42.70890045,-14.088823320000003,0.6701197368334496
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,Employees,29.40686607,39.97229004,-10.565423969999998,0.7356812942308972
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,Self Employed,26.08242989,39.28973389,-13.207304,0.6638484740829076
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,Unpaid work,25.04527092,32.23369217,-7.1884212499999975,0.7769904480042691
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,Serviced,17.09358215,26.80210304,-9.708520889999999,0.6377701826042976
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,Total,22.61315918,37.52057266,-14.907413479999999,0.602686941505759
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,Employers,26.34634399,11.70246315,14.643880840000001,2.2513503056832955
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,Employees,25.962677,11.04709244,14.91558456,2.3501819271460715
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,Self Employed,27.97418976,10.80342484,17.170764920000003,2.589381624281287
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,Unpaid work,22.79802704,10.00763607,12.79039097,2.278063159025326
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,Serviced,22.62943268,11.63004017,10.999392510000002,1.9457742492045067
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,Total,25.47413635,10.92405701,14.550079339999998,2.3319300079339293
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Argentina,ARG,2021,Total working time,Employees,63.55171204,64.8599472,-1.3082351599999953,0.9798298454365687
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Argentina,ARG,2021,Total working time,Self Employed,62.99416733,59.64749146,3.3466758700000057,1.056107571133051
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Argentina,ARG,2021,Total working time,Unpaid work,50.87802505,NA,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Argentina,ARG,2021,Total working time,Serviced,63.47636414,NA,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Argentina,ARG,2021,Total working time,Total,52.47502518,54.13375854,-1.6587333599999994,0.9693586145736705
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Argentina,ARG,2021,Paid work time,Employees,36.93524551,49.44507599,-12.509830479999998,0.7469954241241323
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Argentina,ARG,2021,Paid work time,Self Employed,34.47623825,44.79270554,-10.316467289999999,0.769684211622641
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Argentina,ARG,2021,Paid work time,Serviced,33.41661453,NA,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Argentina,ARG,2021,Paid work time,Total,19.27321815,36.55285263,-17.279634479999995,0.5272698780883084
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Argentina,ARG,2021,Unpaid work time,Employees,26.61646843,15.41487026,11.20159817,1.7266748263893594
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Argentina,ARG,2021,Unpaid work time,Self Employed,28.51792908,14.85478687,13.663142209999998,1.9197804269809762
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Argentina,ARG,2021,Unpaid work time,Serviced,30.05975342,NA,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Argentina,ARG,2021,Unpaid work time,Total,33.20180511,17.58090401,15.620901100000001,1.8885152373913678
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Employers,69.32196045,68.58513641,0.7368240400000019,1.0107432029528276
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Employees,74.62098694,69.38250732,5.238479619999993,1.07550144585925
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Total,53.79970551,54.9449501,-1.1452445899999972,0.9791565086888668
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Employers,35.12024689,49.02296066,-13.902713770000005,0.7164040363367151
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Employees,46.69894028,53.61444855,-6.915508269999997,0.8710140930844286
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Total,18.62624359,36.99349594,-18.36725235,0.5035004969578984
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Employers,34.20171356,19.56217766,14.639535900000002,1.7483592141142021
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Employees,27.92204857,15.76806164,12.15398693,1.7707977814576834
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Total,35.17346191,17.95145607,17.22200584,1.9593654003800263
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Employers,81.76290894,51.4011879,30.361721040000006,1.590681310693989
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Employees,67.41637421,50.95354843,16.462825780000003,1.3230947850985617
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Self Employed,70.91754913,47.44144821,23.47610092,1.4948436821760336
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Unpaid work,72.09234619,43.14731216,28.945034030000002,1.6708421123120083
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Serviced,63.89994431,NA,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Total,56.28871155,46.69820404,9.590507510000002,1.205372084583491
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Employers,42.16099548,41.95595932,0.2050361599999988,1.004886937715717
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Employees,38.13158798,44.61767197,-6.4860839900000045,0.8546297082832759
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Self Employed,30.3112812,39.08947372,-8.778192520000001,0.7754333408815205
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Unpaid work,28.76259995,35.00085068,-6.238250730000001,0.8217685967968593
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Serviced,31.47235298,NA,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Total,14.4067049,38.38967514,-23.98297024,0.3752755095598342
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Employers,39.60191727,9.445226669,30.156690601,4.192796918254667
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Employees,29.28478622,6.335875988,22.948910232000003,4.6220579877928
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Self Employed,40.60626984,8.351973534,32.254296306,4.861877216767531
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Unpaid work,43.32974625,8.14646244,35.18328381,5.318841959823729
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Serviced,32.42758942,NA,NA,NA
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Total,41.8820076,8.308527946,33.573479654,5.040845727691556
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Uruguay,URY,2022,Total working time,Employers,71.38568115,61.64971924,9.735961909999993,1.15792386453697
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Uruguay,URY,2022,Total working time,Employees,68.21997833,62.21796036,6.002017970000004,1.0964676105624753
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Uruguay,URY,2022,Total working time,Self Employed,68.60231781,55.17490768,13.427410130000005,1.2433608082840022
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Uruguay,URY,2022,Total working time,Total,54.51777267,50.1492157,4.36855697,1.0871111723089222
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Uruguay,URY,2022,Paid work time,Employers,38.07508087,45.67081833,-7.595737460000002,0.8336851027035231
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Uruguay,URY,2022,Paid work time,Employees,38.54042435,45.61331177,-7.072887420000001,0.8449380861520374
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Uruguay,URY,2022,Paid work time,Self Employed,28.86431503,36.78033447,-7.9160194399999995,0.7847757625353645
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Uruguay,URY,2022,Paid work time,Total,20.93788719,32.07301712,-11.135129930000002,0.6528193812157327
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Uruguay,URY,2022,Unpaid work time,Employers,33.31060028,15.97890091,17.331699370000003,2.0846615463491225
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Uruguay,URY,2022,Unpaid work time,Employees,29.67955017,16.6046524,13.07489777,1.7874237566093223
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Uruguay,URY,2022,Unpaid work time,Self Employed,39.73800659,18.39457321,21.343433379999997,2.16031142100089
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Uruguay,URY,2022,Unpaid work time,Total,33.57988739,18.07619667,15.503690720000002,1.857685441414264
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Employers,76.6,64.8,11.799999999999997,1.1820987654320987
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Employees,71.3,63.5,7.799999999999997,1.1228346456692913
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Self Employed,65,58.9,6.100000000000001,1.1035653650254669
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Unpaid work,71.4,73.6,-2.1999999999999886,0.9701086956521741
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Serviced,67.4,58.9,8.500000000000007,1.1443123938879458
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Total,53.9,50.1,3.799999999999997,1.0758483033932136
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Employers,34.9,41.7,-6.800000000000004,0.8369304556354915
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Employees,38.4,44.2,-5.800000000000004,0.8687782805429863
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Self Employed,22.2,35.2,-13.000000000000004,0.6306818181818181
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Unpaid work,22.4,50.6,-28.200000000000003,0.44268774703557306
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Serviced,33,36.2,-3.200000000000003,0.9116022099447513
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Total,18.4,30,-11.600000000000001,0.6133333333333333
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Employers,41.7,23.1,18.6,1.8051948051948052
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Employees,32.9,19.3,13.599999999999998,1.704663212435233
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Self Employed,42.8,23.8,18.999999999999996,1.7983193277310923
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Unpaid work,49,23,26,2.130434782608696
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Serviced,34.4,22.7,11.7,1.5154185022026432
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Total,35.6,20.1,15.5,1.771144278606965
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Employers,73,70.4,2.5999999999999943,1.0369318181818181
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Employees,75.1,73.2,1.8999999999999915,1.0259562841530054
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Self Employed,78.7,69,9.700000000000003,1.1405797101449275
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Unpaid work,74.9,68.3,6.6000000000000085,1.0966325036603222
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Serviced,73.6,57,16.599999999999994,1.2912280701754384
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Total,64.6,63.5,1.0999999999999943,1.0173228346456693
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Employers,43.8,46.9,-3.1000000000000014,0.9339019189765458
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Employees,46.8,53.5,-6.700000000000003,0.8747663551401869
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Self Employed,38.4,51,-12.600000000000001,0.7529411764705882
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Unpaid work,32,43.2,-11.200000000000003,0.7407407407407407
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Serviced,35,31.3,3.6999999999999993,1.1182108626198082
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Total,20.9,41,-20.1,0.5097560975609756
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Employers,29.2,23.5,5.699999999999999,1.2425531914893617
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Employees,28.3,19.6,8.7,1.443877551020408
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Self Employed,40.3,18.1,22.199999999999996,2.2265193370165743
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Unpaid work,42.9,25.1,17.799999999999997,1.7091633466135456
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Serviced,38.6,25.7,12.900000000000002,1.5019455252918288
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Total,43.6,22.5,21.1,1.9377777777777778
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Employers,69.8,65.4,4.3999999999999915,1.0672782874617737
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Employees,72.2,66,6.200000000000003,1.093939393939394
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Self Employed,71.6,69.3,2.299999999999997,1.0331890331890332
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Unpaid work,71.8,65.3,6.5,1.0995405819295558
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Serviced,61.5,41.6,19.9,1.4783653846153846
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Total,60.9,56,4.899999999999999,1.0875
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Employers,44.2,49.4,-5.199999999999996,0.8947368421052633
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Employees,45.9,53.2,-7.300000000000004,0.862781954887218
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Self Employed,41.6,52.1,-10.5,0.7984644913627639
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Unpaid work,33.2,47.9,-14.699999999999996,0.6931106471816285
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Serviced,22.1,22.5,-0.3999999999999986,0.9822222222222223
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Total,22.5,39.6,-17.1,0.5681818181818181
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Employers,25.6,16.1,9.5,1.5900621118012421
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Employees,26.2,12.9,13.299999999999999,2.0310077519379846
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Self Employed,30,17.1,12.899999999999999,1.7543859649122806
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Unpaid work,38.5,17.4,21.1,2.21264367816092
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Serviced,39.4,19.1,20.299999999999997,2.06282722513089
+2510,"Total working time by status in employment, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Total,38.4,16.4,22,2.3414634146341466

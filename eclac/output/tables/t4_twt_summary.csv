@@ -1,0 +1,10 @@
+statistic,value
+countries,16
+country_rounds,35
+median_unpaid_gap_latest,17.400000000000002
+min_unpaid_gap_latest,11.000000000000002
+max_unpaid_gap_latest,33.599999999999994
+median_unpaid_ratio_latest,2.3028182958220578
+median_total_gap_latest,0.3999999999999986
+median_women_share_of_unpaid_latest,0.6971910248341967
+corr_women_paid_unpaid_all_rounds,0.054762264411249054
