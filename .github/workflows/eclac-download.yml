@@ -1,0 +1,38 @@
+name: ECLAC time-use download
+
+# Runs eclac/R/01_download.R on GitHub's runner and commits the dated raw pull
+# (eclac/data/raw/<date>/) back to main. Started by hand from the Actions tab
+# ("Run workflow"); it never runs on a push, so it cannot loop.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: eclac-download
+  cancel-in-progress: false
+
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+      - name: Install jsonlite
+        run: Rscript -e 'install.packages("jsonlite")'
+      - name: Download from the CEPALSTAT API
+        run: Rscript eclac/R/01_download.R
+      - name: Commit the raw pull
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add eclac/data/raw
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "ECLAC: raw CEPALSTAT pull $(date -u +%Y-%m-%d) (GitHub Actions)"
+          git pull --rebase origin main
+          git push origin HEAD:main
