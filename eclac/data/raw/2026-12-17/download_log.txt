@@ -1,0 +1,67 @@
+18:01:48  Run started; writing to eclac/data/raw/2026-12-17 
+18:01:54  Thematic tree: 2796 nodes; 59 time-use matches 
+18:01:54  Indicator 2503 
+18:01:57  Indicator 2286 
+18:01:58    try 1 failed: cannot open URL 'https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/2286/data?lang=en&format=json&in=1&path=0' 
+18:02:01    try 2 failed: cannot open URL 'https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/2286/data?lang=en&format=json&in=1&path=0' 
+18:02:06    try 3 failed: cannot open URL 'https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/2286/data?lang=en&format=json&in=1&path=0' 
+18:02:15    try 4 failed: cannot open URL 'https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/2286/data?lang=en&format=json&in=1&path=0' 
+18:02:32    try 1 failed: cannot open URL 'https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/2286/metadata?lang=en&format=json' 
+18:02:35    try 2 failed: cannot open URL 'https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/2286/metadata?lang=en&format=json' 
+18:02:40    try 3 failed: cannot open URL 'https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/2286/metadata?lang=en&format=json' 
+18:02:49    try 4 failed: cannot open URL 'https://api-cepalstat.cepal.org/cepalstat/api/v1/indicator/2286/metadata?lang=en&format=json' 
+18:03:05  Indicator 2287 
+18:03:09  Indicator 2317 
+18:03:14  Indicator 2674 
+18:03:18  Indicator 2676 
+18:03:22  Indicator 2677 
+18:03:25  Indicator 5531 
+18:03:28  Indicator 3830 
+18:03:31  Indicator 3831 
+18:03:34  Indicator 3832 
+18:03:37  Indicator 2319 
+18:03:51  Indicator 2320 
+18:03:56  Indicator 2321 
+18:04:00  Indicator 2322 
+18:04:04  Indicator 120 
+18:04:09  Indicator 119 
+18:04:12  Indicator 252 
+18:04:16  Indicator 2323 
+18:04:19  Indicator 2679 
+18:04:24  Indicator 2748 
+18:04:30  Indicator 2758 
+18:04:34  Indicator 136 
+18:04:39  Indicator 122 
+18:04:47  Indicator 149 
+18:04:50  Indicator 2296 
+18:04:53  Indicator 2318 
+18:04:56  Indicator 2747 
+18:05:18  Indicator 3136 
+18:05:22  Indicator 3137 
+18:05:27  Indicator 3138 
+18:05:30  Indicator 3139 
+18:05:34  Indicator 2744 
+18:05:37  Indicator 2506 
+18:05:40  Indicator 2507 
+18:05:43  Indicator 2509 
+18:05:46  Indicator 2510 
+18:05:49  Indicator 2591 
+18:05:52  Indicator 2592 
+18:05:55  Indicator 2593 
+18:05:58  Indicator 3201 
+18:06:00  Indicator 3356 
+18:06:03  Indicator 3357 
+18:06:05  Indicator 3358 
+18:06:08  Indicator 2640 
+18:06:10  Indicator 2685 
+18:06:13  Indicator 2642 
+18:06:15  Indicator 2643 
+18:06:18  Indicator 2644 
+18:06:21  Indicator 2645 
+18:06:23  Indicator 2646 
+18:06:26  Indicator 2647 
+18:06:29  Indicator 2648 
+18:06:31  Indicator 2656 
+18:06:34  Indicator 2652 
+18:06:36  Indicator 2653 
+18:06:39  Done: 55 of 56 indicators downloaded 

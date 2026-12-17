@@ -1,0 +1,59 @@
+"indicator_id","indicator_name","n_records","dimensions","data_ok","metadata_ok"
+2503,"Total working time by type of work and sex",210,"Country__ESTANDAR; Years__ESTANDAR; Type of work; Sex__population",TRUE,TRUE
+2286,NA,NA,NA,FALSE,FALSE
+2287,"Average income of the employed population, by sex and labor market insertion",11448,"Sex__ESTANDAR; National labour insertion expanded; Years__ESTANDAR; Country__ESTANDAR",TRUE,TRUE
+2317,"Women with exclusive dedication to unpaid domestic and caregiving work, by kinship relationship, number of children aged 0 to 5 in the household, and area",16349,"Geographical area; Country__ESTANDAR; Household with children; Kinship relationships; Years__ESTANDAR",TRUE,TRUE
+2674,"Women exclusively dedicated to unpaid domestic and caregiving work, by quintiles and area",6540,"Country__ESTANDAR; Quintile; Years__ESTANDAR; Geographical area",TRUE,TRUE
+2676,"Women exclusively dedicated to unpaid domestic and caregiving work, by age groups and area",4867,"Country__ESTANDAR; Aged group__Gender; Years__ESTANDAR; Geographical area",TRUE,TRUE
+2677,"Women exclusively dedicated to unpaid domestic and caregiving work, by number of children aged 0 to 5 years in the household and area",4357,"Country__ESTANDAR; Household children; Years__ESTANDAR; Geographical area",TRUE,TRUE
+5531,"Population aged 15 to 64 years outside the labor market with exclusive dedication to domestic and unpaid care work, by sex and area.",3254,"Sex__ESTANDAR; Years__ESTANDAR; Geographical area; Country__ESTANDAR",TRUE,TRUE
+3830,"Proportion of time spent on unpaid domestic chores and care work, by sex, age and location (%) SL_DOM_TSPD",1000,"Sex; Location; Country__ESTANDAR; Reporting Type; Age; Years__ESTANDAR",TRUE,TRUE
+3831,"Proportion of time spent on unpaid care work, by sex, age and location (%) SL_DOM_TSPDCW",632,"Sex; Location; Country__ESTANDAR; Reporting Type; Age; Years__ESTANDAR",TRUE,TRUE
+3832,"Proportion of time spent on unpaid domestic chores, by sex, age and location (%) SL_DOM_TSPDDC",632,"Sex; Location; Country__ESTANDAR; Reporting Type; Age; Years__ESTANDAR",TRUE,TRUE
+2319,"Distribution of the population by sex, activity status and area",65000,"Activity; Geographical area; Aged group; Sex__ESTANDAR; Country__ESTANDAR; Years__ESTANDAR",TRUE,TRUE
+2320,"Labor force participation rate, by sex, level of education and area",16980,"Geographical area; Sex__ESTANDAR; Country__ESTANDAR; Escolaridad (HS); Years__ESTANDAR",TRUE,TRUE
+2321,"Labor force participation rate, by sex, poverty status and area",6792,"Geographical area; Sex__ESTANDAR; Country__ESTANDAR; Poverty situation; Years__ESTANDAR",TRUE,TRUE
+2322,"Labor force participation rate, by sex, quintiles and area
+",13584,"Geographical area; Sex__ESTANDAR; Country__ESTANDAR; Quintile; Years__ESTANDAR",TRUE,TRUE
+120,"Labor force participation rate, by sex, age group and area",20376,"Geographical area; Sex__ESTANDAR; Country__ESTANDAR; Years__ESTANDAR; Age group by participation in EPA__(15_60_more) (HS)",TRUE,TRUE
+119,"Urban areas open unemployment rate, by sex and  years of education",6119,"Sex__ESTANDAR; Escolaridad (HS); Years__ESTANDAR; Country__ESTANDAR",TRUE,TRUE
+252,"Urban population employed in low productivity jobs, by sex",11999,"Sex__ESTANDAR; employed in low-productivity; Years__ESTANDAR; Country__ESTANDAR",TRUE,TRUE
+2323,"Hours worked in the main occupation of women aged 15 years and over, by number of children aged 0 to 5 years in the household and area",3153,"Country__ESTANDAR; Household with children; Years__ESTANDAR; Geographical area",TRUE,TRUE
+2679,"Distribution of the employed population, by sex, sectorial productivity level and area",11370,"Geographical area; Sex__ESTANDAR; Country__ESTANDAR; Years__ESTANDAR; Sector of economic activity by productivity",TRUE,TRUE
+2748,"Distribution of the employed population by sex sectorial productivity level and occupational category",16390,"Sex__ESTANDAR; Country__ESTANDAR; Category of employment; Years__ESTANDAR; Sector of economic activity by productivity",TRUE,TRUE
+2758,"Distribution of the population employed as wage earners and employers, by sex and sectorial productivity level",7260,"Sex__ESTANDAR; Country__ESTANDAR; Category of employment; Years__ESTANDAR; Sector of economic activity by productivity",TRUE,TRUE
+136,"Distribution of the employed population by sex, occupational category and area",16935,"Geographical area; Sex__ESTANDAR; Country__ESTANDAR; Category of employment; Years__ESTANDAR",TRUE,TRUE
+122,"Distribution of the employed population by sex, economic activity sector and area",30349,"Sector of economic activity; Geographical area; Sex__ESTANDAR; Country__ESTANDAR; Years__ESTANDAR",TRUE,TRUE
+149,"Ratio of urban salaries between women and men, by years of education",1905,"Country__ESTANDAR; Escolaridad (HS); Years__ESTANDAR",TRUE,TRUE
+2296,"Ratio of average income between women and men, by years of education and area.",5282,"Country__ESTANDAR; Escolaridad (HS); Years__ESTANDAR; Geographical area",TRUE,TRUE
+2318,"Households where a woman is the main income earner, by type of household, quintiles and area",784,"Country__ESTANDAR; Type of household; Years__ESTANDAR; Geographical area",TRUE,TRUE
+2747,"Distribution of the population according to contribution to total household income, by sex and quintiles",101857,"Geographical area; Sex__ESTANDAR; Country__ESTANDAR; Contribution to total household income; Quintile; Years__ESTANDAR",TRUE,TRUE
+3136,"Employed population contributing to a pension system, by sex, quintiles and area",10335,"Geographical area; Sex__ESTANDAR; Country__ESTANDAR; Quintile; Years__ESTANDAR",TRUE,TRUE
+3137,"Wage-earning population contributing to a pension system, by gender, quintiles and area",11084,"Geographical area; Sex__ESTANDAR; Country__ESTANDAR; Quintile; Years__ESTANDAR",TRUE,TRUE
+3138,"Employed population affiliated to a social security system, by sex, quintiles and area",9431,"Geographical area; Sex__ESTANDAR; Country__ESTANDAR; Quintile; Years__ESTANDAR",TRUE,TRUE
+3139,"Wage-earning population enrolled in a pension system, by sex, quintiles and area",10297,"Geographical area; Sex__ESTANDAR; Country__ESTANDAR; Quintile; Years__ESTANDAR",TRUE,TRUE
+2744,"Total working time by labour market status and sex",1036,"Activity situation; Country__ESTANDAR; Type of work; Sex; Years__ESTANDAR",TRUE,TRUE
+2506,"Total working time by geographic area, type of work and sex",420,"Geographic Area; Country__ESTANDAR; Type of work; Years__ESTANDAR; Sex__population",TRUE,TRUE
+2507,"Total working time by age group, type of work and sex",990,"Sex__population; Country__ESTANDAR; age groups__time; Type of work; Years__ESTANDAR",TRUE,TRUE
+2509,"Total working time by years of study, type of work and sex",984,"Country__ESTANDAR; Years of schooling; Type of work; Years__ESTANDAR; Sex__population",TRUE,TRUE
+2510,"Total working time by status in employment, type of work and sex",1201,"Occupational Category; Country__ESTANDAR; Type of work; Years__ESTANDAR; Sex__population",TRUE,TRUE
+2591,"Total working time by quintiles, type of work and sex",906,"Quintil de ingreso percápita del hogar; Country__ESTANDAR; Type of work; Sex; Years__ESTANDAR",TRUE,TRUE
+2592,"Total working time by type of household, type of work and sex",1356,"Household type; Country__ESTANDAR; Type of work; Sex; Years__ESTANDAR",TRUE,TRUE
+2593,"Total working time by presence of children in the household, type of work and sex",576,"Presence of children in the household; Country__ESTANDAR; Type of work; Sex; Years__ESTANDAR",TRUE,TRUE
+3201,"Proportion of time spent on unpaid domestic and care work, by sex",74,"Country__ESTANDAR; Years__ESTANDAR; Sex",TRUE,TRUE
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",140,"Country__ESTANDAR; Years__ESTANDAR; Geographic Area; Sex",TRUE,TRUE
+3357,"Proportion of time spent on unpaid domestic and care work, by age groups and sex",404,"Country__ESTANDAR; age groups_indicator 5.4.1; Years__ESTANDAR; Sex",TRUE,TRUE
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",188,"Country__ESTANDAR; Years__ESTANDAR; Type of Unpaid Work; Sex",TRUE,TRUE
+2640,"Unpaid working time by sex",72,"Country__ESTANDAR; Years__ESTANDAR; Sex__population",TRUE,TRUE
+2685,"Unpaid working time by labour market status and sex",479,"Country__ESTANDAR; Activity situation; Years__ESTANDAR; Sex",TRUE,TRUE
+2642,"Unpaid working time by geographic area and sex",140,"Country__ESTANDAR; Years__ESTANDAR; Geographic Area; Sex__population",TRUE,TRUE
+2643,"Unpaid working time by age group and sex",340,"Country__ESTANDAR; age groups__time; Years__ESTANDAR; Sex",TRUE,TRUE
+2644,"Unpaid working time by years of study and sex",328,"Country__ESTANDAR; Years of schooling; Years__ESTANDAR; Sex__population",TRUE,TRUE
+2645,"Unpaid working time by status in employment and sex",393,"Country__ESTANDAR; Occupational Category; Years__ESTANDAR; Sex__population",TRUE,TRUE
+2646,"Unpaid working time by quintiles and sex",360,"Country__ESTANDAR; Quintil de ingreso percápita del hogar; Years__ESTANDAR; Sex",TRUE,TRUE
+2647,"Unpaid working time by type of household and sex",450,"Country__ESTANDAR; Years__ESTANDAR; Household type; Sex",TRUE,TRUE
+2648,"Unpaid working time by presence of children in the household and sex",192,"Country__ESTANDAR; Presence of children in the household; Years__ESTANDAR; Sex",TRUE,TRUE
+2656,"Unpaid Work Time of the Population between 20 and 59 Years Old by Poverty Status, Presence of Children in the Household and Sex",224,"Presence of children in the household; Poverty status; Country__ESTANDAR; Sex; Years__ESTANDAR",TRUE,TRUE
+2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
+",92,"Country__ESTANDAR; Own income; Years__ESTANDAR; Sex",TRUE,TRUE
+2653,"Unpaid Working Time of the Population between 20 and 59 Years Old by Poverty Status and Sex",80,"Country__ESTANDAR; Poverty status; Years__ESTANDAR; Sex",TRUE,TRUE
