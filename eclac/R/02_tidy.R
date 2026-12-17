@@ -1,0 +1,99 @@
+# 02_tidy.R: turn the raw CEPALSTAT JSON responses into tidy tables.
+#
+# Reads  eclac/data/raw/<latest date>/indicator_<id>_data.json  (never edits them)
+# Writes eclac/data/clean/
+#   timeuse_long.csv   one row per published value: indicator, country, year, sex,
+#                      every other breakdown, value, unit, source and note ids
+#   indicators.csv     one row per indicator: name, unit, definition, method,
+#                      dimensions, countries, years, last update
+#   sources.csv        survey behind each source id
+#   footnotes.csv      text of every note id
+#   raw_folder.txt     which raw pull these tables came from
+#
+# Every value is ECLAC's own published figure; nothing is recomputed here.
+
+source(file.path("eclac", "R", "00_config.R"))
+suppressPackageStartupMessages({ library(dplyr); library(tidyr); library(purrr); library(readr) })
+
+raw_dir <- latest_raw_dir()
+dir_ok(CLEAN_DIR)
+files <- list.files(raw_dir, pattern = "^indicator_\\d+_data\\.json$", full.names = TRUE)
+if (!length(files)) stop("No indicator data files in ", raw_dir)
+
+strip_html <- function(x) {
+  x <- gsub("<br\\s*/?>", " ", x %||% "", ignore.case = TRUE)
+  x <- gsub("<[^>]+>", "", x)
+  trimws(gsub("\\s+", " ", x))
+}
+# "Country__ESTANDAR" -> "country", "Sex__population" -> "sex", "Type of work" -> "type_of_work"
+clean_dim_name <- function(x) {
+  x <- sub("__.*$", "", x)
+  x <- tolower(gsub("[^A-Za-z0-9]+", "_", x))
+  x <- sub("^years?$", "year", x)
+  gsub("^_|_$", "", x)
+}
+
+read_indicator <- function(f) {
+  j <- fromJSON(f, simplifyVector = TRUE)
+  b <- j$body
+  if (is.null(b$data) || !NROW(b$data)) return(NULL)
+  md   <- b$metadata
+  dims <- b$dimensions
+  d    <- as_tibble(b$data)
+
+  # Lookup table: dimension id -> clean name; member id -> member label
+  dim_names <- setNames(clean_dim_name(dims$name), dims$id)
+  members <- map2_dfr(dims$id, dims$members, function(id, m)
+    tibble(dim_id = as.character(id), member_id = as.character(m$id), label = m$name))
+
+  dim_cols <- grep("^dim_\\d+$", names(d), value = TRUE)
+  long <- d %>%
+    mutate(row = row_number()) %>%
+    select(row, all_of(dim_cols)) %>%
+    pivot_longer(-row, names_to = "dim_id", values_to = "member_id") %>%
+    mutate(dim_id = sub("^dim_", "", dim_id), member_id = as.character(member_id)) %>%
+    left_join(members, by = c("dim_id", "member_id")) %>%
+    mutate(dim = dim_names[dim_id]) %>%
+    select(row, dim, label) %>%
+    pivot_wider(names_from = dim, values_from = label)
+
+  out <- d %>%
+    mutate(row = row_number()) %>%
+    select(row, value, any_of(c("iso3", "source_id", "notes_ids"))) %>%
+    left_join(long, by = "row") %>%
+    mutate(indicator_id   = md$indicator_id,
+           indicator_name = md$indicator_name,
+           unit           = md$unit,
+           value          = suppressWarnings(as.numeric(value)),
+           year           = suppressWarnings(as.integer(year)),
+           notes_ids      = as.character(notes_ids %||% ""),
+           n_notes        = ifelse(is.na(notes_ids) | notes_ids == "", 0L,
+                                   lengths(strsplit(notes_ids, ",")))) %>%
+    select(-row)
+
+  meta <- tibble(
+    indicator_id = md$indicator_id, indicator_name = md$indicator_name,
+    unit = md$unit, theme = md$theme %||% NA, area = md$area %||% NA,
+    definition = strip_html(md$definition), calculation_methodology = strip_html(md$calculation_methodology),
+    last_update = md$last_update %||% NA,
+    dimensions = paste(setdiff(unname(dim_names), c("country", "year")), collapse = "; "),
+    n_values = nrow(out), n_countries = n_distinct(out$country), years = paste(range(out$year, na.rm = TRUE), collapse = "-"),
+    raw_file = basename(f))
+  srcs  <- if (NROW(b$sources))   as_tibble(b$sources)   %>% transmute(source_id = id, source = description, indicator_id = md$indicator_id) else NULL
+  notes <- if (NROW(b$footnotes)) as_tibble(b$footnotes) %>% transmute(note_id = id, note = strip_html(description), indicator_id = md$indicator_id) else NULL
+  list(data = out, meta = meta, sources = srcs, notes = notes)
+}
+
+parts <- map(files, read_indicator) %>% compact()
+long  <- bind_rows(map(parts, "data")) %>%
+  left_join(bind_rows(map(parts, "sources")) %>% distinct(source_id, source),
+            by = "source_id", relationship = "many-to-one") %>%
+  relocate(indicator_id, indicator_name, unit, country, iso3, year, any_of("sex"), value)
+
+write_csv(long,                                      file.path(CLEAN_DIR, "timeuse_long.csv"), na = "")
+write_csv(bind_rows(map(parts, "meta")),             file.path(CLEAN_DIR, "indicators.csv"),   na = "")
+write_csv(distinct(bind_rows(map(parts, "sources"))),file.path(CLEAN_DIR, "sources.csv"),      na = "")
+write_csv(distinct(bind_rows(map(parts, "notes"))),  file.path(CLEAN_DIR, "footnotes.csv"),    na = "")
+writeLines(raw_dir, file.path(CLEAN_DIR, "raw_folder.txt"))
+message("Tidy tables written from ", raw_dir, ": ", nrow(long), " values across ",
+        length(parts), " indicators")

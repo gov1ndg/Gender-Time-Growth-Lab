@@ -24,6 +24,9 @@ jobs:
         run: python scripts/build.py
       - name: Compare with the source sheets
         run: python scripts/check_sources.py
+      # The ECLAC time-use report (eclac/), rendered with Quarto and committed as one HTML file.
+      - name: Add the ECLAC report
+        run: if [ -f eclac/site/index.html ]; then mkdir -p dist/eclac && cp eclac/site/index.html dist/eclac/; fi
       # The built site, downloadable from the run page even while the repo is private.
       - uses: actions/upload-artifact@v4
         with:

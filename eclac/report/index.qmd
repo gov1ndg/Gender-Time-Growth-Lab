@@ -1,0 +1,146 @@
+---
+title: "Who works the longer week? Gender and time use in Latin America"
+subtitle: "Descriptive statistics from ECLAC's time-use indicators (CEPALSTAT and the Gender Equality Observatory)"
+author: "Gender-Time-Growth-Lab"
+date: today
+format:
+  html:
+    embed-resources: true
+    toc: true
+    toc-depth: 2
+    theme: cosmo
+    fig-width: 8
+    code-fold: true
+    code-summary: "R code"
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r setup}
+knitr::opts_knit$set(root.dir = normalizePath(file.path("..", "..")))
+```
+
+```{r load}
+source(file.path("eclac", "R", "00_config.R"))
+source(file.path("eclac", "R", "plots.R"))
+long  <- read_clean(CLEAN_DIR)
+inds  <- read_csv(file.path(CLEAN_DIR, "indicators.csv"), show_col_types = FALSE)
+srcs  <- read_csv(file.path(CLEAN_DIR, "sources.csv"), show_col_types = FALSE)
+raw_folder <- readLines(file.path(CLEAN_DIR, "raw_folder.txt"))
+w     <- twt_wide(long)
+lat   <- latest_round(w)
+multi <- w %>% group_by(country) %>% filter(n() >= 2) %>% ungroup()
+f1 <- function(x) formatC(x, format = "f", digits = 1)
+```
+
+A woman in Mexico City finishes her shift, then starts the second one: cooking, cleaning, a child's homework, an ageing parent. National statistics count only the first. ECLAC's time-use indicators count both, and the arithmetic is unflattering. In the latest round for each of the `r n_distinct(lat$country)` countries ECLAC reports, women spend a median of **`r f1(median(lat$unpaid_gap))` more hours a week** than men on unpaid domestic and care work.
+
+This page sets out what the data are, the questions they can answer, and what they show. Every number comes from ECLAC's published series, pulled through the CEPALSTAT API on `r basename(raw_folder)`; nothing is modelled.
+
+# The analytic lens
+
+The data are country-level averages from national time-use surveys. They cannot identify causes. They can describe where the burden falls and how it splits. Five questions follow.
+
+1. **The unpaid gap.** How many more hours of unpaid domestic and care work do women do than men, and what share of all unpaid work falls to them?
+2. **The total burden.** Once paid and unpaid work are added together, do women work a longer week?
+3. **The trade-off.** Across countries and rounds, do women who do more paid work do less unpaid work? This is the descriptive face of the female labour supply question.
+4. **Change over time.** Where a country has two or more rounds, has the gap moved?
+5. **Who within countries.** Where ECLAC breaks indicators down further (income quintile, area, age), which women carry the most?
+
+Four caveats from ECLAC's own metadata govern every chart below.
+
+- **No cross-country comparison.** Surveys differ in instrument (stand-alone survey or a module in a household survey), activity list, reference week and age floor. ECLAC says the series is not comparable across countries and should not be averaged into a regional figure. The charts rank countries for legibility only; read each country on its own.
+- **Averages among participants.** Total working time divides hours by the number of people who did any paid or unpaid work, aged 15 and over. It is not a population average.
+- **Rounds within a country can differ too.** A change in survey design can masquerade as a change in behaviour. Footnotes are kept in the data (`notes_ids`) for this reason.
+- **One source quirk.** ECLAC attributes the Guatemala 2022 values to the source id that otherwise belongs to Mexico's ENUT. The values are kept as published and flagged here.
+
+# What the data cover
+
+```{r coverage}
+cov <- long %>%
+  group_by(`Indicator` = paste0(indicator_name, " (", indicator_id, ")"), `Unit` = unit) %>%
+  summarise(`Countries` = n_distinct(country), `Country-rounds` = n_distinct(paste(country, year)),
+            `Years` = paste(min(year, na.rm = TRUE), max(year, na.rm = TRUE), sep = "-"), .groups = "drop")
+knitr::kable(cov)
+```
+
+The core series is CEPALSTAT indicator 2503, total working time by type of work and sex: `r n_distinct(w$country)` countries, `r nrow(w)` country-rounds, `r min(w$year)` to `r max(w$year)`. `r sum(lengths(split(w$year, w$country)) >= 2)` countries have two or more rounds.
+
+```{r rounds}
+w %>% group_by(Country = country) %>%
+  summarise(Rounds = n(), Years = paste(year, collapse = ", "), Source = last(source), .groups = "drop") %>%
+  knitr::kable()
+```
+
+# 1. The unpaid gap
+
+```{r fig1, fig.height = 1.6 + 0.3 * n_distinct(lat$country)}
+fig_unpaid_dumbbell(w)
+```
+
+The gap in the latest round runs from `r f1(min(lat$unpaid_gap))` hours a week in `r lat$country[which.min(lat$unpaid_gap)]` to `r f1(max(lat$unpaid_gap))` in `r lat$country[which.max(lat$unpaid_gap)]`. Women's unpaid hours are a median `r f1(median(lat$unpaid_ratio))` times men's, and women do a median `r scales::percent(median(lat$women_share_of_unpaid), 1)` of the couple's combined unpaid hours. A ratio, not a gap, is the steadier quantity across countries, since it partly nets out how generously each survey counts unpaid work.
+
+# 2. The total burden
+
+```{r fig2, fig.height = 1.6 + 0.45 * n_distinct(lat$country)}
+fig_total_stack(w)
+```
+
+Men do more paid work in every country. Women do so much more unpaid work that their total week is longer in `r sum(lat$total_gap > 0)` of `r nrow(lat)` countries, by a median of `r f1(median(lat$total_gap))` hours. Paid plus unpaid equals the published total in every row to within rounding, a check the scripts run.
+
+# 3. The paid and unpaid trade-off
+
+```{r fig3, fig.height = 5.5}
+fig_tradeoff(w)
+```
+
+Across all `r nrow(w)` country-rounds the correlation between women's paid and unpaid hours is `r f1(cor(w$Paid_Women, w$Unpaid_Women))`. This is a cross-section of different surveys, so it describes and does not explain. For the labour supply question it is a starting fact: women's unpaid hours fall far less than one-for-one where their paid hours are higher, which is the double burden in a single chart.
+
+# 4. Change over time
+
+```{r fig4, fig.height = 6, eval = nrow(multi) > 0}
+fig_gap_trend(w)
+```
+
+```{r change}
+w %>% group_by(Country = country) %>% filter(n() >= 2) %>%
+  summarise(`First round` = first(year), `Gap then` = first(unpaid_gap),
+            `Latest round` = last(year), `Gap now` = last(unpaid_gap),
+            `Change, hours` = last(unpaid_gap) - first(unpaid_gap), .groups = "drop") %>%
+  knitr::kable(digits = 1)
+```
+
+# 5. Other ECLAC time-use indicators
+
+```{r others, results = "asis"}
+others <- setdiff(unique(long$indicator_id), 2503)
+if (!length(others)) cat("Only indicator 2503 was returned by the API in this pull.\n")
+for (id in others) {
+  t <- sex_gap_table(long, id)
+  cat("\n\n## ", unique(long$indicator_name[long$indicator_id == id])[1], " (", id, ")\n\n", sep = "")
+  if (is.null(t)) { cat("Not broken down by sex.\n"); next }
+  cat("Unit: ", unique(t$unit)[1], ". Latest round per country and breakdown.\n\n", sep = "")
+  print(knitr::kable(select(t, -indicator_id, -indicator_name, -unit, -iso3), digits = 1))
+}
+```
+
+# Sources and how to reproduce
+
+Every survey ECLAC cites behind these values:
+
+```{r sources}
+srcs %>% distinct(source_id, source) %>% arrange(source_id) %>% knitr::kable(col.names = c("Source id", "Survey"))
+```
+
+The pipeline lives in [`eclac/`](https://github.com/gov1ndg/Gender-Time-Growth-Lab/tree/main/eclac) in the repository. From the repository root:
+
+```
+Rscript eclac/R/01_download.R      # pull raw JSON from the CEPALSTAT API into eclac/data/raw/<date>/
+Rscript eclac/R/02_tidy.R          # tidy tables into eclac/data/clean/
+Rscript eclac/R/03_descriptives.R  # tables and figures into eclac/output/
+quarto render eclac/report/index.qmd --output-dir ../site   # this page
+```
+
+Raw API responses are saved untouched in dated folders with a manifest of URLs, times and SHA-256 hashes, so any number here can be traced to the file it came from.

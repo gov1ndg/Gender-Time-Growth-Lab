@@ -30,7 +30,7 @@ TIME_USE_PATTERN <- paste(
     "tiempo total de trabajo"),
   collapse = "|")
 
-dir_ok <- function(...) { p <- file.path(...); dir.create(p, recursive = TRUE, showWarnings = FALSE); p }
+dir_ok <- function(...) { p <- file.path(...); dir.create(p, recursive = TRUE, showWarnings = FALSE); invisible(p) }
 
 # Newest dated folder under data/raw (YYYY-MM-DD), so later steps use the latest pull
 latest_raw_dir <- function() {
