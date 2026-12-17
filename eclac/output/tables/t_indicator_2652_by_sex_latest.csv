@@ -1,53 +1,27 @@
 indicator_id,indicator_name,unit,country,iso3,year,own_income,Men,Women,gap,ratio
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Argentina,ARG,2013,With own income,24.46053314209,46.970500946045,22.509967803955,1.9202566302703108
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Argentina,ARG,2013,Without own income,25.440540313721,56.734153747559,31.293613433837997,2.230068742563625
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Ecuador,ECU,2012,With own income,11.031306266785,41.573574066162,30.542267799377,3.7686900409373134
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Ecuador,ECU,2012,Without own income,10.948782920837001,44.21561050415,33.266827583313,4.038404160886391
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Honduras,HND,2009,With own income,14.43805980682,30.2542514801,15.816191673279999,2.095451319976457
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Honduras,HND,2009,Without own income,15.7318983078,37.02647399902,21.294575691219997,2.353592254067774
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Peru,PER,2010,With own income,15.96755027771,36.322422027588,20.354871749877997,2.274764844692082
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Peru,PER,2010,Without own income,17.984407424927,52.142890930176,34.158483505249,2.8993388382596463
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Uruguay,URY,2013,With own income,19.865972518921,39.723796844482,19.857824325561,1.999589841707863
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Uruguay,URY,2013,Without own income,19.29517364502,48.679019927979,29.383846282959,2.5228599039088118
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Chile,CHL,2015,With own income,21.06824302673,42.47704315186,21.408800125130004,2.0161644755078973
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Chile,CHL,2015,Without own income,21.06081008911,56.12441253662,35.06360244751,2.6648743471477614
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Costa Rica,CRI,2017,With own income,16.507287979126,37.155490875244,20.648202896117997,2.250853739404578
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Costa Rica,CRI,2017,Without own income,20.499570846558,51.396732330322,30.897161483764002,2.5072101613752475
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Paraguay,PRY,2016,With own income,12.174136161804,29.055002212524,16.880866050719998,2.3866171551196564
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Paraguay,PRY,2016,Without own income,17.220539093018,36.716533660889,19.495994567870998,2.1321361347958945
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Mexico,MEX,2019,With own income,17.14318847656,40.56732177734,23.42413330078,2.366381366733964
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Mexico,MEX,2019,Without own income,21.03616523743,56.47025680542,35.434091567989995,2.6844368338075957
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Brazil,BRA,2019,With own income,11.717080116272,21.457593917847,9.740513801575,1.8313089698898568
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Brazil,BRA,2019,Without own income,14.756303787231,27.766750335693,13.010446548462001,1.8816873612835396
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,El Salvador,SLV,2010,With own income,18.156963348389,37.717002868652,19.560039520263004,2.077274825363267
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,El Salvador,SLV,2010,Without own income,25.30952835083,53.905460357666,28.595932006836,2.129848474868882
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Colombia,COL,2021,With own income,16.89137459,33.44792175,16.556547159999997,1.980177609097709
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Colombia,COL,2021,Without own income,19.48835754,44.271595,24.78323746,2.271694518593074
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Guatemala,GTM,2022,With own income,15.64311028,44.8102417,29.167131419999997,2.864535306465921
-2652,"Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex
-",Average hours per week,Guatemala,GTM,2022,Without own income,23.40026665,52.0802536,28.67998695,2.225626501568092
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Argentina,ARG,2013,With own income,24.46053314209,46.970500946045,22.509967803955,1.9202566302703108
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Argentina,ARG,2013,Without own income,25.440540313721,56.734153747559,31.293613433837997,2.230068742563625
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Ecuador,ECU,2012,With own income,11.031306266785,41.573574066162,30.542267799377,3.7686900409373134
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Ecuador,ECU,2012,Without own income,10.948782920837001,44.21561050415,33.266827583313,4.038404160886391
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Honduras,HND,2009,With own income,14.43805980682,30.2542514801,15.816191673279999,2.095451319976457
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Honduras,HND,2009,Without own income,15.7318983078,37.02647399902,21.294575691219997,2.353592254067774
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Peru,PER,2010,With own income,15.96755027771,36.322422027588,20.354871749877997,2.274764844692082
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Peru,PER,2010,Without own income,17.984407424927,52.142890930176,34.158483505249,2.8993388382596463
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Uruguay,URY,2013,With own income,19.865972518921,39.723796844482,19.857824325561,1.999589841707863
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Uruguay,URY,2013,Without own income,19.29517364502,48.679019927979,29.383846282959,2.5228599039088118
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Chile,CHL,2015,With own income,21.06824302673,42.47704315186,21.408800125130004,2.0161644755078973
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Chile,CHL,2015,Without own income,21.06081008911,56.12441253662,35.06360244751,2.6648743471477614
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Costa Rica,CRI,2017,With own income,16.507287979126,37.155490875244,20.648202896117997,2.250853739404578
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Costa Rica,CRI,2017,Without own income,20.499570846558,51.396732330322,30.897161483764002,2.5072101613752475
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Paraguay,PRY,2016,With own income,12.174136161804,29.055002212524,16.880866050719998,2.3866171551196564
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Paraguay,PRY,2016,Without own income,17.220539093018,36.716533660889,19.495994567870998,2.1321361347958945
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Mexico,MEX,2019,With own income,17.14318847656,40.56732177734,23.42413330078,2.366381366733964
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Mexico,MEX,2019,Without own income,21.03616523743,56.47025680542,35.434091567989995,2.6844368338075957
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Brazil,BRA,2019,With own income,11.717080116272,21.457593917847,9.740513801575,1.8313089698898568
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Brazil,BRA,2019,Without own income,14.756303787231,27.766750335693,13.010446548462001,1.8816873612835396
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,El Salvador,SLV,2010,With own income,18.156963348389,37.717002868652,19.560039520263004,2.077274825363267
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,El Salvador,SLV,2010,Without own income,25.30952835083,53.905460357666,28.595932006836,2.129848474868882
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Colombia,COL,2021,With own income,16.89137459,33.44792175,16.556547159999997,1.980177609097709
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Colombia,COL,2021,Without own income,19.48835754,44.271595,24.78323746,2.271694518593074
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Guatemala,GTM,2022,With own income,15.64311028,44.8102417,29.167131419999997,2.864535306465921
+2652,Unpaid Working Time of the Population between 20 and 59 Years Old by Own Income and Sex,Average hours per week,Guatemala,GTM,2022,Without own income,23.40026665,52.0802536,28.67998695,2.225626501568092

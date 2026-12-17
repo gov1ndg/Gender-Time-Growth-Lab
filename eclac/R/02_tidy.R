@@ -70,7 +70,7 @@ read_indicator <- function(f) {
     select(row, value, any_of(c("iso3", "source_id", "notes_ids"))) %>%
     left_join(long, by = "row") %>%
     mutate(indicator_id   = md$indicator_id,
-           indicator_name = md$indicator_name,
+           indicator_name = trimws(gsub("\\s+", " ", md$indicator_name)),
            unit           = md$unit,
            value          = suppressWarnings(as.numeric(value)),
            year           = suppressWarnings(as.integer(year)),
@@ -88,7 +88,7 @@ read_indicator <- function(f) {
   n_dupes <- n_before - nrow(out)
 
   meta <- tibble(
-    indicator_id = md$indicator_id, indicator_name = md$indicator_name,
+    indicator_id = md$indicator_id, indicator_name = trimws(gsub("\\s+", " ", md$indicator_name)),
     unit = md$unit, theme = md$theme %||% NA, area = md$area %||% NA,
     definition = strip_html(md$definition), calculation_methodology = strip_html(md$calculation_methodology),
     last_update = md$last_update %||% NA,
