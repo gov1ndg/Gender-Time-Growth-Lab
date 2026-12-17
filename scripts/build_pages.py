@@ -34,7 +34,8 @@ BRIDGMAN_CAT_META = [
 
 
 def nav(current):
-    items = [("index", "Atlas map", "index.html")] + [(s, n, f"{s}.html") for s, n, _ in PAGES]
+    items = ([("index", "Atlas map", "index.html")] + [(s, n, f"{s}.html") for s, n, _ in PAGES]
+             + [("eclac", "ECLAC time use", "eclac/")])  # Quarto report, copied in by build.yml
     return "".join(f'<a href="{href}"{" aria-current=page" if stem == current else ""}>{label}</a>'
                    for stem, label, href in items)
 
