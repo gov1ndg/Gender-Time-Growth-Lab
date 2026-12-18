@@ -1,214 +1,214 @@
-indicator_id,indicator_name,unit,country,iso3,year,type_of_work,income_quintile,Men,Women,gap,ratio
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Total working time,Quintile 1,53.2366065979003,68.9689178466796,15.732311248779304,1.2955167929392366
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Paid work time,Quintile 1,35.9327735900878,10.8097629547119,-25.1230106353759,0.300832968755126
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Unpaid work time,Quintile 1,17.3038311004638,58.1591529846191,40.8553218841553,3.361056441602706
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Total working time,Quintile 2,56.4939002990722,67.3462448120117,10.852344512939503,1.1920976327619166
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Paid work time,Quintile 2,40.6175231933593,14.8149013519287,-25.802621841430597,0.36474162349591127
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Unpaid work time,Quintile 2,15.8763799667358,52.5313415527343,36.65496158599849,3.308773263350839
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Total working time,Quintile 3,54.7688865661621,62.615623474121,7.846736907958899,1.143269973153094
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Paid work time,Quintile 3,39.1436538696289,17.3700675964355,-21.7735862731934,0.4437518187312792
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Unpaid work time,Quintile 3,15.6252307891845,45.2455558776855,29.620325088500998,2.8956728056140872
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Total working time,Quintile 4,52.5528450012207,58.2735977172851,5.720752716064396,1.108857145905831
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Paid work time,Quintile 4,36.8255271911621,20.6928443908691,-16.132682800293,0.5619157679251162
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Unpaid work time,Quintile 4,15.7273178100585,37.580753326416,21.8534355163575,2.3895208185073367
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Total working time,Quintile 5,45.8848152160644,44.9758071899414,-0.9090080261230042,0.9801893497480021
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Paid work time,Quintile 5,30.4626960754394,15.2521209716796,-15.2105751037598,0.5006819138367943
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Unpaid work time,Quintile 5,15.4221200942993,29.723684310913,14.3015642166137,1.927340996514493
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Quintile 1,44.2561912536621,53.9885482788085,9.732357025146399,1.219909503042494
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Quintile 1,32.4893341064453,12.5437431335449,-19.945590972900398,0.3860880340744333
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Quintile 1,11.7668571472167,41.4448051452636,29.677947998046903,3.5221643831264533
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Quintile 2,47.3581886291503,53.4034194946289,6.045230865478601,1.1276491149781347
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Quintile 2,37.9265632629394,12.240083694458,-25.686479568481403,0.3227311583598878
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Quintile 2,9.4316234588623,41.1633338928222,31.731710433959904,4.364395384565912
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Quintile 3,49.9842987060546,54.6896247863769,4.705326080322301,1.0941360827725757
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Quintile 3,41.0427017211914,16.3169994354248,-24.725702285766598,0.3975615335040168
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Quintile 3,8.9415969848633,38.3726272583007,29.4310302734374,4.291473583886575
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Quintile 4,51.981689453125,56.3468971252441,4.365207672119098,1.0839758714663452
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Quintile 4,42.6223983764648,21.5180435180664,-21.104354858398402,0.5048529490998379
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Quintile 4,9.3592939376831,34.8288536071777,25.4695596694946,3.7213120817743657
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Quintile 5,52.2249641418457,59.6837425231933,7.458778381347599,1.142820172381338
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Quintile 5,41.5909690856933,27.8905124664306,-13.700456619262702,0.6705905892446381
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Quintile 5,10.6339950561523,31.7932300567626,21.159235000610302,2.989772882992702
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Quintile 1,43.7977676391601,38.3779067993164,-5.4198608398437,0.8762525778825828
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Quintile 1,38.7355308532714,6.1289758682251,-32.6065549850463,0.15822620042155636
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Quintile 1,5.062237739563,32.2489318847656,27.186694145202598,6.370489404859422
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Quintile 2,43.6936607360839,40.5253524780273,-3.168308258056598,0.9274881480589681
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Quintile 2,37.9114341735839,9.6800718307495,-28.2313623428344,0.25533383375652996
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Quintile 2,5.7822284698486,30.8452796936035,25.0630512237549,5.334496873384725
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Quintile 3,44.873306274414,43.2260513305664,-1.6472549438475994,0.9632909834239953
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Quintile 3,38.2903518676757,12.6520481109619,-25.638303756713803,0.33042391865932735
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Quintile 3,6.5829548835754,30.5740032196044,23.991048336029,4.644419377062287
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Quintile 4,46.6418380737304,45.298900604248,-1.3429374694824006,0.9712074496858483
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Quintile 4,38.992748260498,16.8436412811279,-22.149106979370096,0.43196855909208953
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Quintile 4,7.6490898132324,28.4552574157714,20.806167602539,3.7200841028883933
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Quintile 5,47.0352058410644,47.2890586853027,0.25385284423829546,1.0053970816051296
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Quintile 5,39.0626106262207,22.4244689941406,-16.638141632080103,0.5740647804806015
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Quintile 5,7.9725923538208,24.8645877838134,16.891995429992598,3.1187582006368664
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Total working time,Quintile 1,50.8217315673828,58.635498046875,7.813766479492202,1.153748529192324
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Paid work time,Quintile 1,32.5275039672851,12.3032865524291,-20.224217414856,0.3782425655778343
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Unpaid work time,Quintile 1,18.2942237854003,46.3322105407714,28.0379867553711,2.532614178347748
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Total working time,Quintile 2,52.1739807128906,61.1259231567382,8.951942443847607,1.1715786743033747
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Paid work time,Quintile 2,37.3972816467285,21.230333328247,-16.166948318481502,0.5676972334192162
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Unpaid work time,Quintile 2,14.7767009735107,39.8955917358398,25.1188907623291,2.699898428435293
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Total working time,Quintile 3,53.3317108154296,57.7658042907714,4.434093475341797,1.0831417820194689
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Paid work time,Quintile 3,36.7865562438964,22.1549530029296,-14.6316032409668,0.6022567825061237
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Unpaid work time,Quintile 3,16.5451545715332,35.6108512878417,19.065696716308498,2.152343221326685
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Total working time,Quintile 4,54.8716888427734,59.2883758544921,4.4166870117187,1.0804911805133983
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Paid work time,Quintile 4,38.1979179382324,24.9382610321044,-13.259656906128,0.652869642592316
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Unpaid work time,Quintile 4,16.673770904541,34.3501167297363,17.6763458251953,2.0601288650536307
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Total working time,Quintile 5,52.6868934631347,55.4218978881835,2.7350044250487997,1.0519105273679212
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Paid work time,Quintile 5,37.9918518066406,26.4987182617187,-11.493133544921896,0.6974842499540123
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Unpaid work time,Quintile 5,14.6950416564941,28.9231796264648,14.228137969970701,1.9682271273918395
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Quintile 1,36.450344085693,39.893653869629,3.4433097839360016,1.0944657689881048
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Quintile 1,16.952816009521,8.037535667419,-8.915280342102001,0.47411212761968147
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Quintile 1,19.497528076172,31.856119155884,12.358591079712,1.6338542522636743
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Quintile 2,44.775909423828,44.45450592041,-0.32140350341799717,0.9928219547619739
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Quintile 2,32.411945343018,12.456130981445,-19.955814361572997,0.3843067995339635
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Quintile 2,12.363965034485,31.998374938965,19.634409904480002,2.588035055883498
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Quintile 3,50.018657684326,47.415897369385,-2.6027603149410012,0.9479642110476585
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Quintile 3,39.525619506836,17.433542251587,-22.092077255249002,0.44106942456833215
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Quintile 3,10.49303817749,29.982355117798,19.489316940308,2.8573569075653515
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Quintile 4,51.740303039551,49.518493652344,-2.221809387207003,0.9570584388439197
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Quintile 4,43.014312744141,23.624620437622,-19.389692306519002,0.5492269649441259
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Quintile 4,8.725989341736,25.893873214722,17.167883872986,2.9674426819286626
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Quintile 5,50.844833374023,50.301956176758,-0.5428771972649997,0.9893228640701504
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Quintile 5,41.274787902832,26.390293121338,-14.884494781494002,0.639380465950917
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Quintile 5,9.570045471191,23.91166305542,14.341617584229,2.4985945079782548
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,Quintile 1,52.085090637207,60.102764129639,8.017673492431996,1.1539341372808243
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,Quintile 1,34.033126831055,10.817024230957,-23.216102600098,0.31783809594264306
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,Quintile 1,18.051965713501,49.285739898682,31.233774185181,2.7302145750155824
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,Quintile 2,60.283374786377,63.672779083252,3.389404296875,1.0562245280541418
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,Quintile 2,44.496673583984,17.802875518799,-26.693798065185,0.4000945258345539
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,Quintile 2,15.78669834137,45.869903564453,30.083205223083,2.9056046155166046
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,Quintile 3,62.523872375488,66.394721984863,3.870849609375,1.0619099467500759
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,Quintile 3,46.617961883545,24.846467971802,-21.771493911743,0.5329805716060744
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,Quintile 3,15.905910491943,41.54825592041,25.642345428467,2.612126853188059
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,Quintile 4,66.10090637207,67.880851745605,1.779945373535,1.0269276999549146
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,Quintile 4,48.232521057129,29.851337432861,-18.381183624267997,0.6189047716892839
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,Quintile 4,17.868385314941,38.029514312744,20.161128997802997,2.128312863331018
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,Quintile 5,64.409492492676,66.805252075195,2.3957595825190054,1.0371957531382727
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,Quintile 5,47.366691589355,28.981620788574,-18.385070800781,0.6118565560759411
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,Quintile 5,17.042797088623,37.823627471924,20.780830383300998,2.219332148076406
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Quintile 1,31.181177139282,32.929203033447,1.7480258941650035,1.0560602919625777
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Quintile 1,18.6173820495605,7.311108589172,-11.3062734603885,0.3927033655811233
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Quintile 1,12.563794136047,25.618093490601,13.054299354554002,2.0390411696654347
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Quintile 2,37.608997344971,37.399684906006,-0.20931243896500007,0.9944345115865475
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Quintile 2,26.7156200408935,13.266068458557,-13.449551582336502,0.4965659954083295
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Quintile 2,10.893375396729,24.133617401123,13.240242004394,2.2154397991617643
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Quintile 3,38.298755645752,38.178791046143,-0.11996459960900552,0.9968676632546857
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Quintile 3,26.8556613922119,15.825944900513,-11.029716491698899,0.5892964120072836
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Quintile 3,11.443092346191,22.352844238281,10.909751892090002,1.953391929561896
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Quintile 4,43.154178619385,43.09831237793,-0.055866241454999965,0.99870542683832
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Quintile 4,32.5239143371582,22.173210144043,-10.350704193115202,0.681750969892033
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Quintile 4,10.630266189575,20.925104141235,10.29483795166,1.9684459229963638
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Quintile 5,43.711826324463,41.794567108154,-1.9172592163089988,0.9561386613755825
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Quintile 5,33.1856460571289,23.182735443115,-10.0029106140139,0.6985771921753777
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Quintile 5,10.52617931366,18.611831665039,8.085652351378998,1.7681469325613817
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Quintile 1,43.02416611,45.12758255,2.1034164399999966,1.0488891855480054
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Quintile 1,29.41321945,9.209283829,-20.203935621,0.31310016384486605
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Quintile 1,13.61094666,35.91829681,22.30735015,2.638927159677812
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Quintile 2,48.7370491,48.47488785,-0.26216124999999835,0.994620904325535
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Quintile 2,36.39484406,10.33939362,-26.055450439999998,0.28408951561805373
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Quintile 2,12.34220409,38.13549423,25.79329014,3.0898447272394765
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Quintile 3,53.09765244,51.18100739,-1.9166450499999996,0.9639033938051066
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Quintile 3,41.22000504,14.34941673,-26.870588309999995,0.34811778203508925
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Quintile 3,11.87764931,36.83158875,24.95393944,3.100915660053277
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Quintile 4,54.0940094,53.92441177,-0.1695976299999984,0.996864761331594
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Quintile 4,42.67942429,20.90626907,-21.77315522,0.48984421457855615
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Quintile 4,11.41458607,33.0181427,21.60355663,2.8926272488127114
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Quintile 5,55.87078476,54.93894958,-0.9318351800000002,0.9833216020859056
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Quintile 5,42.96567917,26.95906448,-16.006614690000003,0.6274557972965471
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Quintile 5,12.90510464,27.9798851,15.074780460000001,2.1681253953784294
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Total quintiles,51.87468719,50.9902153,-0.8844718900000004,0.982949836656162
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Total quintiles,39.49923706,16.90604782,-22.593189239999997,0.42800947760888225
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Total quintiles,12.37544918,34.08416748,21.708718299999997,2.7541761906374695
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Quintile 1,47.6,48.8,1.1999999999999957,1.0252100840336134
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Quintile 1,29.3,7.2,-22.1,0.24573378839590443
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Quintile 1,18.3,41.6,23.3,2.273224043715847
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Quintile 2,52,49.8,-2.200000000000003,0.9576923076923076
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Quintile 2,34.6,12.5,-22.1,0.361271676300578
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Quintile 2,17.3,37.3,19.999999999999996,2.1560693641618496
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Quintile 3,54.3,53.9,-0.3999999999999986,0.992633517495396
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Quintile 3,37.7,19.4,-18.300000000000004,0.5145888594164455
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Quintile 3,16.6,34.5,17.9,2.078313253012048
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Quintile 4,58.7,57.3,-1.4000000000000057,0.9761499148211242
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Quintile 4,41.3,25.9,-15.399999999999999,0.6271186440677966
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Quintile 4,17.4,31.4,14,1.8045977011494254
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Quintile 5,60.1,60.1,0,1
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Quintile 5,40.1,29.7,-10.400000000000002,0.740648379052369
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Quintile 5,19.9,30.4,10.5,1.5276381909547738
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Total quintiles,54.9,53.8,-1.1000000000000014,0.9799635701275046
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Total quintiles,37,18.6,-18.4,0.5027027027027028
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Total quintiles,18,35.2,17.200000000000003,1.9555555555555557
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Quintile 1,45.9,42.1,-3.799999999999997,0.917211328976035
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Quintile 1,41.4,9.5,-31.9,0.22946859903381644
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Quintile 1,4.5,32.6,28.1,7.2444444444444445
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Quintile 2,49.1,46.6,-2.5,0.9490835030549898
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Quintile 2,45,13.7,-31.3,0.3044444444444444
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Quintile 2,4.1,32.9,28.799999999999997,8.02439024390244
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Quintile 3,49.8,47.3,-2.5,0.9497991967871486
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Quintile 3,45.8,17.5,-28.299999999999997,0.38209606986899564
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Quintile 3,4,29.8,25.8,7.45
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Quintile 4,50.8,48.6,-2.1999999999999957,0.9566929133858268
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Quintile 4,45.8,19.2,-26.599999999999998,0.41921397379912667
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Quintile 4,5,29.5,24.5,5.9
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Quintile 5,49.1,50.6,1.5,1.030549898167006
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Quintile 5,43,24.2,-18.8,0.5627906976744186
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Quintile 5,6.1,26.4,20.299999999999997,4.327868852459017
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Total quintiles,49.1,47.4,-1.7000000000000028,0.965376782077393
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Total quintiles,44.3,17.5,-26.799999999999997,0.39503386004514673
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Total quintiles,4.8,29.9,25.099999999999998,6.229166666666667
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Quintile 1,38.6,49.7,11.100000000000001,1.2875647668393784
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Quintile 1,19.7,10.7,-9,0.5431472081218274
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Quintile 1,18.9,39,20.1,2.0634920634920637
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Quintile 2,45.5,51.6,6.100000000000001,1.134065934065934
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Quintile 2,26.4,14.5,-11.899999999999999,0.5492424242424243
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Quintile 2,19.1,37.1,18,1.9424083769633507
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Quintile 3,49.9,54.6,4.700000000000003,1.094188376753507
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Quintile 3,30,19,-11,0.6333333333333333
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Quintile 3,20,35.6,15.600000000000001,1.78
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Quintile 4,55.1,57.7,2.6000000000000014,1.0471869328493648
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Quintile 4,34.4,24.1,-10.299999999999997,0.7005813953488372
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Quintile 4,20.8,33.6,12.8,1.6153846153846154
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Quintile 5,58.1,60.2,2.1000000000000014,1.036144578313253
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Quintile 5,37.5,28.5,-9,0.76
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Quintile 5,20.6,31.7,11.099999999999998,1.5388349514563104
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Total quintiles,50.1,53.9,3.799999999999997,1.0758483033932136
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Total quintiles,30,18.4,-11.600000000000001,0.6133333333333333
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Total quintiles,20.1,35.6,15.5,1.771144278606965
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Quintile 1,59.7,64.9,5.200000000000003,1.087102177554439
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Quintile 1,33.1,10.7,-22.400000000000002,0.32326283987915405
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Quintile 1,26.6,54.2,27.6,2.037593984962406
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Quintile 2,64.4,65.1,0.6999999999999886,1.0108695652173911
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Quintile 2,40.9,17,-23.9,0.4156479217603912
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Quintile 2,23.5,48.2,24.700000000000003,2.051063829787234
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Quintile 3,62.8,62,-0.7999999999999972,0.9872611464968153
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Quintile 3,40,18.3,-21.7,0.4575
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Quintile 3,22.9,43.7,20.800000000000004,1.9082969432314414
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Quintile 4,64.9,64.9,0,1
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Quintile 4,42.3,26,-16.299999999999997,0.6146572104018913
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Quintile 4,22.5,38.9,16.4,1.728888888888889
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Quintile 5,64.7,65.8,1.0999999999999943,1.017001545595054
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Quintile 5,45.9,31,-14.899999999999999,0.6753812636165577
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Quintile 5,18.7,34.8,16.099999999999998,1.8609625668449197
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Total quintiles,63.5,64.6,1.0999999999999943,1.0173228346456693
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Total quintiles,41,20.9,-20.1,0.5097560975609756
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Total quintiles,22.5,43.6,21.1,1.9377777777777778
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Quintile 1,53.2,63.1,9.899999999999999,1.1860902255639096
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Quintile 1,31,17.1,-13.899999999999999,0.5516129032258065
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Quintile 1,22.3,45.9,23.599999999999998,2.0582959641255605
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Quintile 2,54.8,61.6,6.800000000000004,1.124087591240876
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Quintile 2,38.2,19.2,-19.000000000000004,0.5026178010471204
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Quintile 2,16.6,42.4,25.799999999999997,2.5542168674698793
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Quintile 3,58.6,64.1,5.499999999999993,1.0938566552901023
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Quintile 3,44.2,25.3,-18.900000000000002,0.5723981900452488
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Quintile 3,14.4,38.7,24.300000000000004,2.6875
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Quintile 4,59.5,62.2,2.700000000000003,1.0453781512605043
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Quintile 4,46,29,-17,0.6304347826086957
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Quintile 4,13.6,33.2,19.6,2.4411764705882355
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Quintile 5,59.6,62.5,2.8999999999999986,1.0486577181208054
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Quintile 5,46.7,34,-12.700000000000003,0.728051391862955
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Quintile 5,12.9,28.5,15.6,2.2093023255813953
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Total quintiles,56,60.9,4.899999999999999,1.0875
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Total quintiles,39.6,22.5,-17.1,0.5681818181818181
-2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Total quintiles,16.4,38.4,22,2.3414634146341466
+indicator_id,indicator_name,unit,country,iso3,year,type_of_work,income_quintile,Men,Women,few_obs,gap,ratio
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Total working time,Quintile 1,53.2366065979003,68.9689178466796,FALSE,15.732311248779304,1.2955167929392366
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Paid work time,Quintile 1,35.9327735900878,10.8097629547119,FALSE,-25.1230106353759,0.300832968755126
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Unpaid work time,Quintile 1,17.3038311004638,58.1591529846191,FALSE,40.8553218841553,3.361056441602706
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Total working time,Quintile 2,56.4939002990722,67.3462448120117,FALSE,10.852344512939503,1.1920976327619166
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Paid work time,Quintile 2,40.6175231933593,14.8149013519287,FALSE,-25.802621841430597,0.36474162349591127
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Unpaid work time,Quintile 2,15.8763799667358,52.5313415527343,FALSE,36.65496158599849,3.308773263350839
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Total working time,Quintile 3,54.7688865661621,62.615623474121,FALSE,7.846736907958899,1.143269973153094
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Paid work time,Quintile 3,39.1436538696289,17.3700675964355,FALSE,-21.7735862731934,0.4437518187312792
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Unpaid work time,Quintile 3,15.6252307891845,45.2455558776855,FALSE,29.620325088500998,2.8956728056140872
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Total working time,Quintile 4,52.5528450012207,58.2735977172851,FALSE,5.720752716064396,1.108857145905831
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Paid work time,Quintile 4,36.8255271911621,20.6928443908691,FALSE,-16.132682800293,0.5619157679251162
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Unpaid work time,Quintile 4,15.7273178100585,37.580753326416,FALSE,21.8534355163575,2.3895208185073367
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Total working time,Quintile 5,45.8848152160644,44.9758071899414,FALSE,-0.9090080261230042,0.9801893497480021
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Paid work time,Quintile 5,30.4626960754394,15.2521209716796,FALSE,-15.2105751037598,0.5006819138367943
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Argentina,ARG,2013,Unpaid work time,Quintile 5,15.4221200942993,29.723684310913,FALSE,14.3015642166137,1.927340996514493
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Quintile 1,44.2561912536621,53.9885482788085,FALSE,9.732357025146399,1.219909503042494
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Quintile 1,32.4893341064453,12.5437431335449,FALSE,-19.945590972900398,0.3860880340744333
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Quintile 1,11.7668571472167,41.4448051452636,FALSE,29.677947998046903,3.5221643831264533
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Quintile 2,47.3581886291503,53.4034194946289,FALSE,6.045230865478601,1.1276491149781347
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Quintile 2,37.9265632629394,12.240083694458,FALSE,-25.686479568481403,0.3227311583598878
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Quintile 2,9.4316234588623,41.1633338928222,FALSE,31.731710433959904,4.364395384565912
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Quintile 3,49.9842987060546,54.6896247863769,FALSE,4.705326080322301,1.0941360827725757
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Quintile 3,41.0427017211914,16.3169994354248,FALSE,-24.725702285766598,0.3975615335040168
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Quintile 3,8.9415969848633,38.3726272583007,FALSE,29.4310302734374,4.291473583886575
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Quintile 4,51.981689453125,56.3468971252441,FALSE,4.365207672119098,1.0839758714663452
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Quintile 4,42.6223983764648,21.5180435180664,FALSE,-21.104354858398402,0.5048529490998379
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Quintile 4,9.3592939376831,34.8288536071777,FALSE,25.4695596694946,3.7213120817743657
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Quintile 5,52.2249641418457,59.6837425231933,FALSE,7.458778381347599,1.142820172381338
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Quintile 5,41.5909690856933,27.8905124664306,FALSE,-13.700456619262702,0.6705905892446381
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Quintile 5,10.6339950561523,31.7932300567626,FALSE,21.159235000610302,2.989772882992702
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Quintile 1,43.7977676391601,38.3779067993164,FALSE,-5.4198608398437,0.8762525778825828
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Quintile 1,38.7355308532714,6.1289758682251,FALSE,-32.6065549850463,0.15822620042155636
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Quintile 1,5.062237739563,32.2489318847656,FALSE,27.186694145202598,6.370489404859422
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Quintile 2,43.6936607360839,40.5253524780273,FALSE,-3.168308258056598,0.9274881480589681
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Quintile 2,37.9114341735839,9.6800718307495,FALSE,-28.2313623428344,0.25533383375652996
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Quintile 2,5.7822284698486,30.8452796936035,FALSE,25.0630512237549,5.334496873384725
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Quintile 3,44.873306274414,43.2260513305664,FALSE,-1.6472549438475994,0.9632909834239953
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Quintile 3,38.2903518676757,12.6520481109619,FALSE,-25.638303756713803,0.33042391865932735
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Quintile 3,6.5829548835754,30.5740032196044,FALSE,23.991048336029,4.644419377062287
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Quintile 4,46.6418380737304,45.298900604248,FALSE,-1.3429374694824006,0.9712074496858483
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Quintile 4,38.992748260498,16.8436412811279,FALSE,-22.149106979370096,0.43196855909208953
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Quintile 4,7.6490898132324,28.4552574157714,FALSE,20.806167602539,3.7200841028883933
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Quintile 5,47.0352058410644,47.2890586853027,FALSE,0.25385284423829546,1.0053970816051296
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Quintile 5,39.0626106262207,22.4244689941406,FALSE,-16.638141632080103,0.5740647804806015
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Quintile 5,7.9725923538208,24.8645877838134,FALSE,16.891995429992598,3.1187582006368664
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Total working time,Quintile 1,50.8217315673828,58.635498046875,FALSE,7.813766479492202,1.153748529192324
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Paid work time,Quintile 1,32.5275039672851,12.3032865524291,FALSE,-20.224217414856,0.3782425655778343
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Unpaid work time,Quintile 1,18.2942237854003,46.3322105407714,FALSE,28.0379867553711,2.532614178347748
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Total working time,Quintile 2,52.1739807128906,61.1259231567382,FALSE,8.951942443847607,1.1715786743033747
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Paid work time,Quintile 2,37.3972816467285,21.230333328247,FALSE,-16.166948318481502,0.5676972334192162
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Unpaid work time,Quintile 2,14.7767009735107,39.8955917358398,FALSE,25.1188907623291,2.699898428435293
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Total working time,Quintile 3,53.3317108154296,57.7658042907714,FALSE,4.434093475341797,1.0831417820194689
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Paid work time,Quintile 3,36.7865562438964,22.1549530029296,FALSE,-14.6316032409668,0.6022567825061237
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Unpaid work time,Quintile 3,16.5451545715332,35.6108512878417,FALSE,19.065696716308498,2.152343221326685
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Total working time,Quintile 4,54.8716888427734,59.2883758544921,FALSE,4.4166870117187,1.0804911805133983
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Paid work time,Quintile 4,38.1979179382324,24.9382610321044,FALSE,-13.259656906128,0.652869642592316
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Unpaid work time,Quintile 4,16.673770904541,34.3501167297363,FALSE,17.6763458251953,2.0601288650536307
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Total working time,Quintile 5,52.6868934631347,55.4218978881835,FALSE,2.7350044250487997,1.0519105273679212
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Paid work time,Quintile 5,37.9918518066406,26.4987182617187,FALSE,-11.493133544921896,0.6974842499540123
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Uruguay,URY,2013,Unpaid work time,Quintile 5,14.6950416564941,28.9231796264648,FALSE,14.228137969970701,1.9682271273918395
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Quintile 1,36.450344085693,39.893653869629,FALSE,3.4433097839360016,1.0944657689881048
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Quintile 1,16.952816009521,8.037535667419,FALSE,-8.915280342102001,0.47411212761968147
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Quintile 1,19.497528076172,31.856119155884,FALSE,12.358591079712,1.6338542522636743
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Quintile 2,44.775909423828,44.45450592041,FALSE,-0.32140350341799717,0.9928219547619739
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Quintile 2,32.411945343018,12.456130981445,FALSE,-19.955814361572997,0.3843067995339635
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Quintile 2,12.363965034485,31.998374938965,FALSE,19.634409904480002,2.588035055883498
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Quintile 3,50.018657684326,47.415897369385,FALSE,-2.6027603149410012,0.9479642110476585
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Quintile 3,39.525619506836,17.433542251587,FALSE,-22.092077255249002,0.44106942456833215
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Quintile 3,10.49303817749,29.982355117798,FALSE,19.489316940308,2.8573569075653515
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Quintile 4,51.740303039551,49.518493652344,FALSE,-2.221809387207003,0.9570584388439197
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Quintile 4,43.014312744141,23.624620437622,FALSE,-19.389692306519002,0.5492269649441259
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Quintile 4,8.725989341736,25.893873214722,FALSE,17.167883872986,2.9674426819286626
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Quintile 5,50.844833374023,50.301956176758,FALSE,-0.5428771972649997,0.9893228640701504
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Quintile 5,41.274787902832,26.390293121338,FALSE,-14.884494781494002,0.639380465950917
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Quintile 5,9.570045471191,23.91166305542,FALSE,14.341617584229,2.4985945079782548
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,Quintile 1,52.085090637207,60.102764129639,FALSE,8.017673492431996,1.1539341372808243
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,Quintile 1,34.033126831055,10.817024230957,FALSE,-23.216102600098,0.31783809594264306
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,Quintile 1,18.051965713501,49.285739898682,FALSE,31.233774185181,2.7302145750155824
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,Quintile 2,60.283374786377,63.672779083252,FALSE,3.389404296875,1.0562245280541418
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,Quintile 2,44.496673583984,17.802875518799,FALSE,-26.693798065185,0.4000945258345539
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,Quintile 2,15.78669834137,45.869903564453,FALSE,30.083205223083,2.9056046155166046
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,Quintile 3,62.523872375488,66.394721984863,FALSE,3.870849609375,1.0619099467500759
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,Quintile 3,46.617961883545,24.846467971802,FALSE,-21.771493911743,0.5329805716060744
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,Quintile 3,15.905910491943,41.54825592041,FALSE,25.642345428467,2.612126853188059
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,Quintile 4,66.10090637207,67.880851745605,FALSE,1.779945373535,1.0269276999549146
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,Quintile 4,48.232521057129,29.851337432861,FALSE,-18.381183624267997,0.6189047716892839
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,Quintile 4,17.868385314941,38.029514312744,FALSE,20.161128997802997,2.128312863331018
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,Quintile 5,64.409492492676,66.805252075195,FALSE,2.3957595825190054,1.0371957531382727
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,Quintile 5,47.366691589355,28.981620788574,FALSE,-18.385070800781,0.6118565560759411
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,Quintile 5,17.042797088623,37.823627471924,FALSE,20.780830383300998,2.219332148076406
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Quintile 1,31.181177139282,32.929203033447,FALSE,1.7480258941650035,1.0560602919625777
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Quintile 1,18.6173820495605,7.311108589172,FALSE,-11.3062734603885,0.3927033655811233
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Quintile 1,12.563794136047,25.618093490601,FALSE,13.054299354554002,2.0390411696654347
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Quintile 2,37.608997344971,37.399684906006,FALSE,-0.20931243896500007,0.9944345115865475
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Quintile 2,26.7156200408935,13.266068458557,FALSE,-13.449551582336502,0.4965659954083295
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Quintile 2,10.893375396729,24.133617401123,FALSE,13.240242004394,2.2154397991617643
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Quintile 3,38.298755645752,38.178791046143,FALSE,-0.11996459960900552,0.9968676632546857
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Quintile 3,26.8556613922119,15.825944900513,FALSE,-11.029716491698899,0.5892964120072836
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Quintile 3,11.443092346191,22.352844238281,FALSE,10.909751892090002,1.953391929561896
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Quintile 4,43.154178619385,43.09831237793,FALSE,-0.055866241454999965,0.99870542683832
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Quintile 4,32.5239143371582,22.173210144043,FALSE,-10.350704193115202,0.681750969892033
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Quintile 4,10.630266189575,20.925104141235,FALSE,10.29483795166,1.9684459229963638
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Quintile 5,43.711826324463,41.794567108154,FALSE,-1.9172592163089988,0.9561386613755825
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Quintile 5,33.1856460571289,23.182735443115,FALSE,-10.0029106140139,0.6985771921753777
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Quintile 5,10.52617931366,18.611831665039,FALSE,8.085652351378998,1.7681469325613817
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Quintile 1,43.02416611,45.12758255,FALSE,2.1034164399999966,1.0488891855480054
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Quintile 1,29.41321945,9.209283829,FALSE,-20.203935621,0.31310016384486605
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Quintile 1,13.61094666,35.91829681,FALSE,22.30735015,2.638927159677812
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Quintile 2,48.7370491,48.47488785,FALSE,-0.26216124999999835,0.994620904325535
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Quintile 2,36.39484406,10.33939362,FALSE,-26.055450439999998,0.28408951561805373
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Quintile 2,12.34220409,38.13549423,FALSE,25.79329014,3.0898447272394765
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Quintile 3,53.09765244,51.18100739,FALSE,-1.9166450499999996,0.9639033938051066
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Quintile 3,41.22000504,14.34941673,FALSE,-26.870588309999995,0.34811778203508925
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Quintile 3,11.87764931,36.83158875,FALSE,24.95393944,3.100915660053277
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Quintile 4,54.0940094,53.92441177,FALSE,-0.1695976299999984,0.996864761331594
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Quintile 4,42.67942429,20.90626907,FALSE,-21.77315522,0.48984421457855615
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Quintile 4,11.41458607,33.0181427,FALSE,21.60355663,2.8926272488127114
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Quintile 5,55.87078476,54.93894958,FALSE,-0.9318351800000002,0.9833216020859056
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Quintile 5,42.96567917,26.95906448,FALSE,-16.006614690000003,0.6274557972965471
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Quintile 5,12.90510464,27.9798851,FALSE,15.074780460000001,2.1681253953784294
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Total quintiles,51.87468719,50.9902153,FALSE,-0.8844718900000004,0.982949836656162
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Total quintiles,39.49923706,16.90604782,FALSE,-22.593189239999997,0.42800947760888225
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Total quintiles,12.37544918,34.08416748,FALSE,21.708718299999997,2.7541761906374695
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Quintile 1,47.6,48.8,FALSE,1.1999999999999957,1.0252100840336134
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Quintile 1,29.3,7.2,FALSE,-22.1,0.24573378839590443
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Quintile 1,18.3,41.6,FALSE,23.3,2.273224043715847
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Quintile 2,52,49.8,FALSE,-2.200000000000003,0.9576923076923076
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Quintile 2,34.6,12.5,FALSE,-22.1,0.361271676300578
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Quintile 2,17.3,37.3,FALSE,19.999999999999996,2.1560693641618496
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Quintile 3,54.3,53.9,FALSE,-0.3999999999999986,0.992633517495396
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Quintile 3,37.7,19.4,FALSE,-18.300000000000004,0.5145888594164455
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Quintile 3,16.6,34.5,FALSE,17.9,2.078313253012048
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Quintile 4,58.7,57.3,FALSE,-1.4000000000000057,0.9761499148211242
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Quintile 4,41.3,25.9,FALSE,-15.399999999999999,0.6271186440677966
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Quintile 4,17.4,31.4,FALSE,14,1.8045977011494254
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Quintile 5,60.1,60.1,FALSE,0,1
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Quintile 5,40.1,29.7,FALSE,-10.400000000000002,0.740648379052369
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Quintile 5,19.9,30.4,FALSE,10.5,1.5276381909547738
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Total quintiles,54.9,53.8,FALSE,-1.1000000000000014,0.9799635701275046
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Total quintiles,37,18.6,FALSE,-18.4,0.5027027027027028
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Total quintiles,18,35.2,FALSE,17.200000000000003,1.9555555555555557
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Quintile 1,45.9,42.1,FALSE,-3.799999999999997,0.917211328976035
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Quintile 1,41.4,9.5,FALSE,-31.9,0.22946859903381644
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Quintile 1,4.5,32.6,FALSE,28.1,7.2444444444444445
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Quintile 2,49.1,46.6,FALSE,-2.5,0.9490835030549898
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Quintile 2,45,13.7,FALSE,-31.3,0.3044444444444444
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Quintile 2,4.1,32.9,FALSE,28.799999999999997,8.02439024390244
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Quintile 3,49.8,47.3,FALSE,-2.5,0.9497991967871486
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Quintile 3,45.8,17.5,FALSE,-28.299999999999997,0.38209606986899564
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Quintile 3,4,29.8,FALSE,25.8,7.45
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Quintile 4,50.8,48.6,FALSE,-2.1999999999999957,0.9566929133858268
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Quintile 4,45.8,19.2,FALSE,-26.599999999999998,0.41921397379912667
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Quintile 4,5,29.5,FALSE,24.5,5.9
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Quintile 5,49.1,50.6,FALSE,1.5,1.030549898167006
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Quintile 5,43,24.2,FALSE,-18.8,0.5627906976744186
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Quintile 5,6.1,26.4,FALSE,20.299999999999997,4.327868852459017
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Total quintiles,49.1,47.4,FALSE,-1.7000000000000028,0.965376782077393
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Total quintiles,44.3,17.5,FALSE,-26.799999999999997,0.39503386004514673
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Total quintiles,4.8,29.9,FALSE,25.099999999999998,6.229166666666667
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Quintile 1,38.6,49.7,FALSE,11.100000000000001,1.2875647668393784
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Quintile 1,19.7,10.7,FALSE,-9,0.5431472081218274
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Quintile 1,18.9,39,FALSE,20.1,2.0634920634920637
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Quintile 2,45.5,51.6,FALSE,6.100000000000001,1.134065934065934
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Quintile 2,26.4,14.5,FALSE,-11.899999999999999,0.5492424242424243
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Quintile 2,19.1,37.1,FALSE,18,1.9424083769633507
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Quintile 3,49.9,54.6,FALSE,4.700000000000003,1.094188376753507
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Quintile 3,30,19,FALSE,-11,0.6333333333333333
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Quintile 3,20,35.6,FALSE,15.600000000000001,1.78
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Quintile 4,55.1,57.7,FALSE,2.6000000000000014,1.0471869328493648
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Quintile 4,34.4,24.1,FALSE,-10.299999999999997,0.7005813953488372
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Quintile 4,20.8,33.6,FALSE,12.8,1.6153846153846154
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Quintile 5,58.1,60.2,FALSE,2.1000000000000014,1.036144578313253
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Quintile 5,37.5,28.5,FALSE,-9,0.76
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Quintile 5,20.6,31.7,FALSE,11.099999999999998,1.5388349514563104
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Total quintiles,50.1,53.9,FALSE,3.799999999999997,1.0758483033932136
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Total quintiles,30,18.4,FALSE,-11.600000000000001,0.6133333333333333
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Total quintiles,20.1,35.6,FALSE,15.5,1.771144278606965
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Quintile 1,59.7,64.9,FALSE,5.200000000000003,1.087102177554439
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Quintile 1,33.1,10.7,FALSE,-22.400000000000002,0.32326283987915405
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Quintile 1,26.6,54.2,FALSE,27.6,2.037593984962406
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Quintile 2,64.4,65.1,FALSE,0.6999999999999886,1.0108695652173911
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Quintile 2,40.9,17,FALSE,-23.9,0.4156479217603912
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Quintile 2,23.5,48.2,FALSE,24.700000000000003,2.051063829787234
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Quintile 3,62.8,62,FALSE,-0.7999999999999972,0.9872611464968153
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Quintile 3,40,18.3,FALSE,-21.7,0.4575
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Quintile 3,22.9,43.7,FALSE,20.800000000000004,1.9082969432314414
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Quintile 4,64.9,64.9,FALSE,0,1
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Quintile 4,42.3,26,FALSE,-16.299999999999997,0.6146572104018913
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Quintile 4,22.5,38.9,FALSE,16.4,1.728888888888889
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Quintile 5,64.7,65.8,FALSE,1.0999999999999943,1.017001545595054
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Quintile 5,45.9,31,FALSE,-14.899999999999999,0.6753812636165577
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Quintile 5,18.7,34.8,FALSE,16.099999999999998,1.8609625668449197
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Total quintiles,63.5,64.6,FALSE,1.0999999999999943,1.0173228346456693
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Total quintiles,41,20.9,FALSE,-20.1,0.5097560975609756
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Total quintiles,22.5,43.6,FALSE,21.1,1.9377777777777778
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Quintile 1,53.2,63.1,FALSE,9.899999999999999,1.1860902255639096
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Quintile 1,31,17.1,FALSE,-13.899999999999999,0.5516129032258065
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Quintile 1,22.3,45.9,FALSE,23.599999999999998,2.0582959641255605
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Quintile 2,54.8,61.6,FALSE,6.800000000000004,1.124087591240876
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Quintile 2,38.2,19.2,FALSE,-19.000000000000004,0.5026178010471204
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Quintile 2,16.6,42.4,FALSE,25.799999999999997,2.5542168674698793
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Quintile 3,58.6,64.1,FALSE,5.499999999999993,1.0938566552901023
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Quintile 3,44.2,25.3,FALSE,-18.900000000000002,0.5723981900452488
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Quintile 3,14.4,38.7,FALSE,24.300000000000004,2.6875
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Quintile 4,59.5,62.2,FALSE,2.700000000000003,1.0453781512605043
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Quintile 4,46,29,FALSE,-17,0.6304347826086957
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Quintile 4,13.6,33.2,FALSE,19.6,2.4411764705882355
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Quintile 5,59.6,62.5,FALSE,2.8999999999999986,1.0486577181208054
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Quintile 5,46.7,34,FALSE,-12.700000000000003,0.728051391862955
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Quintile 5,12.9,28.5,FALSE,15.6,2.2093023255813953
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Total quintiles,56,60.9,FALSE,4.899999999999999,1.0875
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Total quintiles,39.6,22.5,FALSE,-17.1,0.5681818181818181
+2591,"Total working time by quintiles, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Total quintiles,16.4,38.4,FALSE,22,2.3414634146341466

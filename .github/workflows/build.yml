@@ -27,6 +27,12 @@ jobs:
       # The ECLAC time-use report (eclac/), rendered with Quarto and committed as one HTML file.
       - name: Add the ECLAC report
         run: if [ -f eclac/site/index.html ]; then mkdir -p dist/eclac && cp eclac/site/index.html dist/eclac/; fi
+      # Warn (without failing) if the report's scripts or data changed after it was last rendered.
+      - name: Check the ECLAC report is current
+        run: |
+          if [ -f eclac/site/inputs.md5 ] && ! md5sum -c --quiet eclac/site/inputs.md5; then
+            echo "::warning::eclac/site/index.html is older than its inputs. Run Rscript eclac/run_all.R and commit."
+          fi
       # The built site, downloadable from the run page even while the repo is private.
       - uses: actions/upload-artifact@v4
         with:

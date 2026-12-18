@@ -1,94 +1,94 @@
-indicator_id,indicator_name,unit,country,iso3,year,type_of_work,geographic_area,Women,Men,gap,ratio
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Urban,47.38650894,48.61016846,-1.2236595199999982,0.9748270874435065
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Urban,21.73787117,39.46326828,-17.725397110000003,0.5508380860846429
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Urban,25.64863968,9.146900177,16.501739503,2.8040799815979014
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Rural,45.21949387,45.12810516,0.09138871000000393,1.0020250952189547
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Rural,11.82343769,29.16473579,-17.341298100000003,0.4054018447187174
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Rural,33.39605331,15.96336937,17.432683939999997,2.0920428849288726
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Total,46.59694672,47.2440567,-0.6471099800000033,0.9863028278009834
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Total,18.125494,35.42286682,-17.297372820000003,0.5116890762146393
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Total,28.47145271,11.82119083,16.650261880000002,2.4085096941117565
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Urban,54.42498398,49.14848709,5.276496889999997,1.1073582769768224
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Urban,19.64544868,40.0538559,-20.40840722,0.49047584155312246
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Urban,34.7795372,9.094632149,25.684905051,3.8241829499199897
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Rural,58.57095337,50.55344391,8.01750946,1.1585947235221705
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Rural,16.45010567,38.81720734,-22.367101670000004,0.4237838525042126
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Rural,42.12084579,11.73623562,30.384610169999995,3.5889570688424874
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Total,55.79909134,49.63745117,6.161640169999998,1.1241328880666617
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Total,18.58640862,39.62346649,-21.037057869999998,0.4690757842878477
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Total,37.21268082,10.01398277,27.198698050000004,3.7160719840144085
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Urban,45.41033936,45.21116638,0.19917298000000017,1.0044053935332247
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Urban,18.26506996,37.35848618,-19.093416219999998,0.4889135462287086
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Urban,27.14526939,7.852680206,19.292589184,3.4568158485887537
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Rural,41.31163788,45.4685936,-4.156955719999999,0.9085752298263301
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Rural,10.29767704,39.64746857,-29.34979153,0.2597310096057918
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Rural,31.01396179,5.821125031,25.192836759,5.327829521756925
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Total,43.37532806,45.35392761,-1.9785995499999984,0.9563742402419027
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Total,14.30924702,38.62788773,-24.318640709999997,0.3704382471031895
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Total,29.066082,6.726038456,22.340043544,4.321426674875973
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Uruguay,URY,2007,Total working time,Total,62.91555405,54.10639191,8.809162139999998,1.1628118569549613
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Uruguay,URY,2007,Paid work time,Total,19.12775803,36.66639709,-17.538639059999998,0.521669963455905
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Uruguay,URY,2007,Unpaid work time,Total,43.78779602,17.43999481,26.34780121,2.5107688675969277
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Uruguay,URY,2007,Total working time,Urban,62.67661285,53.35182953,9.324783319999995,1.1747790732229084
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Uruguay,URY,2007,Paid work time,Urban,19.37755203,35.95866776,-16.581115729999997,0.5388840365091435
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Uruguay,URY,2007,Unpaid work time,Urban,43.29906082,17.39316368,25.90589714,2.489429848221839
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Uruguay,URY,2007,Total working time,Rural,66.78184509,62.45257187,4.329273220000005,1.069320975747992
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Uruguay,URY,2007,Paid work time,Rural,15.08590412,44.4945755,-29.40867138,0.33905041121248586
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Uruguay,URY,2007,Unpaid work time,Rural,51.69594193,17.95799828,33.73794364999999,2.878714048412304
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Urban,39.23784637,39.45547867,-0.21763229999999822,0.9944841044302049
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Urban,17.71169472,28.81231689,-11.100622170000001,0.6147265000457934
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Urban,21.52615166,10.64315987,10.88299179,2.0225339018608577
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Rural,36.7721138,39.05753326,-2.28541946,0.9414858218314425
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Rural,10.45505905,25.17413139,-14.71907234,0.41530962431351637
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Rural,26.31705475,13.88340092,12.43365383,1.8955769484470093
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Total,38.92572784,39.39606094,-0.47033309999999773,0.9880614181017663
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Total,16.79312706,28.26912308,-11.47599602,0.5940448528409039
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Total,22.13259888,11.12693882,11.00566006,1.9891004379585508
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Urban,50.81015778,50.65040207,0.15975570999999888,1.0031540857223447
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Urban,18.50756073,38.60403824,-20.09647751,0.47942032942095647
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Urban,32.30259705,12.04636383,20.256233220000002,2.6815226159411125
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Rural,51.68143082,55.73519516,-4.053764340000001,0.9272674236025766
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Rural,10.75806713,42.32204819,-31.563981059999996,0.25419533293149915
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Rural,40.92336273,13.41314507,27.510217660000002,3.050989347869627
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,Urban,48.50031662,48.42156219,0.07875442999999649,1.0016264330690319
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,Urban,23.3631897,37.48661804,-14.123428340000004,0.6232407968910496
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,Urban,25.13712883,10.93494511,14.202183720000003,2.2987887526762356
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,Rural,45.74022675,48.5468483,-2.8066215500000027,0.9421873582265071
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,Rural,18.35097313,37.6710434,-19.320070270000002,0.4871373732642616
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,Rural,27.38925171,10.8758049,16.513446809999998,2.518365487597152
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Urban,53.98393631,54.36945724,-0.38552093000000554,0.9929092371053435
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Urban,20.00730515,36.92775726,-16.92045211,0.541795836912951
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Urban,33.97663116,17.44169807,16.534933089999996,1.9480116571012283
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Rural,53.24888611,56.52799988,-3.279113770000002,0.9419913356750452
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Rural,14.49711895,37.17432785,-22.677208899999997,0.38997662603333394
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Rural,38.7517662,19.35367012,19.39809608,2.0022954798611603
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Total,53.79970551,54.9449501,-1.1452445899999972,0.9791565086888668
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Total,18.62624359,36.99349594,-18.36725235,0.5035004969578984
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Total,35.17346191,17.95145607,17.22200584,1.9593654003800263
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Urban,54.06270599,46.73276138,7.329944609999998,1.1568480952879656
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Urban,17.76720619,38.42040634,-20.65320015,0.4624419125807715
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Urban,36.29549789,8.312355995,27.983141895,4.366451330023913
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Rural,58.01579285,46.67134857,11.344444279999998,1.2430708481239843
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Rural,11.79940987,38.36579514,-26.566385270000005,0.3075502495632624
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Rural,46.21638489,8.305553436,37.910831454000004,5.564515988745244
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Total,56.28871155,46.69820404,9.590507510000002,1.205372084583491
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Total,14.4067049,38.38967514,-23.98297024,0.3752755095598342
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Total,41.8820076,8.308527946,33.573479654,5.040845727691556
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Urban,64.7,62.7,2,1.0318979266347688
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Urban,24.7,42.3,-17.599999999999998,0.5839243498817968
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Urban,40,20.4,19.6,1.9607843137254903
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Rural,64.3,64.8,-0.5,0.9922839506172839
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Rural,14.4,38.7,-24.300000000000004,0.37209302325581395
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Rural,49.9,26.1,23.799999999999997,1.9118773946360152
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Total,64.6,63.5,1.0999999999999943,1.0173228346456693
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Total,20.9,41,-20.1,0.5097560975609756
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Total,43.6,22.5,21.1,1.9377777777777778
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Urban,59.8,55.8,4,1.07168458781362
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Urban,24.3,41.3,-16.999999999999996,0.5883777239709443
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Urban,35.5,14.6,20.9,2.4315068493150687
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Rural,64.7,56.5,8.200000000000003,1.145132743362832
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Rural,16.3,34.1,-17.8,0.4780058651026393
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Rural,48.4,22.4,26,2.1607142857142856
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Total,60.9,56,4.899999999999999,1.0875
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Total,22.5,39.6,-17.1,0.5681818181818181
-2506,"Total working time by geographic area, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Total,38.4,16.4,22,2.3414634146341466
+indicator_id,indicator_name,unit,country,iso3,year,type_of_work,geographic_area,Women,Men,few_obs,gap,ratio
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Urban,47.38650894,48.61016846,FALSE,-1.2236595199999982,0.9748270874435065
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Urban,21.73787117,39.46326828,FALSE,-17.725397110000003,0.5508380860846429
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Urban,25.64863968,9.146900177,FALSE,16.501739503,2.8040799815979014
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Rural,45.21949387,45.12810516,FALSE,0.09138871000000393,1.0020250952189547
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Rural,11.82343769,29.16473579,FALSE,-17.341298100000003,0.4054018447187174
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Rural,33.39605331,15.96336937,FALSE,17.432683939999997,2.0920428849288726
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Total,46.59694672,47.2440567,FALSE,-0.6471099800000033,0.9863028278009834
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Total,18.125494,35.42286682,FALSE,-17.297372820000003,0.5116890762146393
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Total,28.47145271,11.82119083,FALSE,16.650261880000002,2.4085096941117565
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Urban,54.42498398,49.14848709,FALSE,5.276496889999997,1.1073582769768224
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Urban,19.64544868,40.0538559,FALSE,-20.40840722,0.49047584155312246
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Urban,34.7795372,9.094632149,FALSE,25.684905051,3.8241829499199897
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Rural,58.57095337,50.55344391,FALSE,8.01750946,1.1585947235221705
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Rural,16.45010567,38.81720734,FALSE,-22.367101670000004,0.4237838525042126
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Rural,42.12084579,11.73623562,FALSE,30.384610169999995,3.5889570688424874
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Total,55.79909134,49.63745117,FALSE,6.161640169999998,1.1241328880666617
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Total,18.58640862,39.62346649,FALSE,-21.037057869999998,0.4690757842878477
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Total,37.21268082,10.01398277,FALSE,27.198698050000004,3.7160719840144085
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Urban,45.41033936,45.21116638,FALSE,0.19917298000000017,1.0044053935332247
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Urban,18.26506996,37.35848618,FALSE,-19.093416219999998,0.4889135462287086
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Urban,27.14526939,7.852680206,FALSE,19.292589184,3.4568158485887537
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Rural,41.31163788,45.4685936,FALSE,-4.156955719999999,0.9085752298263301
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Rural,10.29767704,39.64746857,FALSE,-29.34979153,0.2597310096057918
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Rural,31.01396179,5.821125031,FALSE,25.192836759,5.327829521756925
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Total,43.37532806,45.35392761,FALSE,-1.9785995499999984,0.9563742402419027
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Total,14.30924702,38.62788773,FALSE,-24.318640709999997,0.3704382471031895
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Total,29.066082,6.726038456,FALSE,22.340043544,4.321426674875973
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Uruguay,URY,2007,Total working time,Total,62.91555405,54.10639191,FALSE,8.809162139999998,1.1628118569549613
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Uruguay,URY,2007,Paid work time,Total,19.12775803,36.66639709,FALSE,-17.538639059999998,0.521669963455905
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Uruguay,URY,2007,Unpaid work time,Total,43.78779602,17.43999481,FALSE,26.34780121,2.5107688675969277
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Uruguay,URY,2007,Total working time,Urban,62.67661285,53.35182953,FALSE,9.324783319999995,1.1747790732229084
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Uruguay,URY,2007,Paid work time,Urban,19.37755203,35.95866776,FALSE,-16.581115729999997,0.5388840365091435
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Uruguay,URY,2007,Unpaid work time,Urban,43.29906082,17.39316368,FALSE,25.90589714,2.489429848221839
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Uruguay,URY,2007,Total working time,Rural,66.78184509,62.45257187,FALSE,4.329273220000005,1.069320975747992
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Uruguay,URY,2007,Paid work time,Rural,15.08590412,44.4945755,FALSE,-29.40867138,0.33905041121248586
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Uruguay,URY,2007,Unpaid work time,Rural,51.69594193,17.95799828,FALSE,33.73794364999999,2.878714048412304
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Urban,39.23784637,39.45547867,FALSE,-0.21763229999999822,0.9944841044302049
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Urban,17.71169472,28.81231689,FALSE,-11.100622170000001,0.6147265000457934
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Urban,21.52615166,10.64315987,FALSE,10.88299179,2.0225339018608577
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Rural,36.7721138,39.05753326,FALSE,-2.28541946,0.9414858218314425
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Rural,10.45505905,25.17413139,FALSE,-14.71907234,0.41530962431351637
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Rural,26.31705475,13.88340092,FALSE,12.43365383,1.8955769484470093
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Total,38.92572784,39.39606094,FALSE,-0.47033309999999773,0.9880614181017663
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Total,16.79312706,28.26912308,FALSE,-11.47599602,0.5940448528409039
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Total,22.13259888,11.12693882,FALSE,11.00566006,1.9891004379585508
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Urban,50.81015778,50.65040207,FALSE,0.15975570999999888,1.0031540857223447
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Urban,18.50756073,38.60403824,FALSE,-20.09647751,0.47942032942095647
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Urban,32.30259705,12.04636383,FALSE,20.256233220000002,2.6815226159411125
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Rural,51.68143082,55.73519516,FALSE,-4.053764340000001,0.9272674236025766
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Rural,10.75806713,42.32204819,FALSE,-31.563981059999996,0.25419533293149915
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Rural,40.92336273,13.41314507,FALSE,27.510217660000002,3.050989347869627
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,Urban,48.50031662,48.42156219,FALSE,0.07875442999999649,1.0016264330690319
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,Urban,23.3631897,37.48661804,FALSE,-14.123428340000004,0.6232407968910496
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,Urban,25.13712883,10.93494511,FALSE,14.202183720000003,2.2987887526762356
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,Rural,45.74022675,48.5468483,FALSE,-2.8066215500000027,0.9421873582265071
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,Rural,18.35097313,37.6710434,FALSE,-19.320070270000002,0.4871373732642616
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,Rural,27.38925171,10.8758049,FALSE,16.513446809999998,2.518365487597152
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Urban,53.98393631,54.36945724,FALSE,-0.38552093000000554,0.9929092371053435
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Urban,20.00730515,36.92775726,FALSE,-16.92045211,0.541795836912951
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Urban,33.97663116,17.44169807,FALSE,16.534933089999996,1.9480116571012283
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Rural,53.24888611,56.52799988,FALSE,-3.279113770000002,0.9419913356750452
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Rural,14.49711895,37.17432785,FALSE,-22.677208899999997,0.38997662603333394
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Rural,38.7517662,19.35367012,FALSE,19.39809608,2.0022954798611603
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Total,53.79970551,54.9449501,FALSE,-1.1452445899999972,0.9791565086888668
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Total,18.62624359,36.99349594,FALSE,-18.36725235,0.5035004969578984
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Total,35.17346191,17.95145607,FALSE,17.22200584,1.9593654003800263
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Urban,54.06270599,46.73276138,FALSE,7.329944609999998,1.1568480952879656
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Urban,17.76720619,38.42040634,FALSE,-20.65320015,0.4624419125807715
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Urban,36.29549789,8.312355995,FALSE,27.983141895,4.366451330023913
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Rural,58.01579285,46.67134857,FALSE,11.344444279999998,1.2430708481239843
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Rural,11.79940987,38.36579514,FALSE,-26.566385270000005,0.3075502495632624
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Rural,46.21638489,8.305553436,FALSE,37.910831454000004,5.564515988745244
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Total,56.28871155,46.69820404,FALSE,9.590507510000002,1.205372084583491
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Total,14.4067049,38.38967514,FALSE,-23.98297024,0.3752755095598342
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Total,41.8820076,8.308527946,FALSE,33.573479654,5.040845727691556
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Urban,64.7,62.7,FALSE,2,1.0318979266347688
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Urban,24.7,42.3,FALSE,-17.599999999999998,0.5839243498817968
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Urban,40,20.4,FALSE,19.6,1.9607843137254903
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Rural,64.3,64.8,FALSE,-0.5,0.9922839506172839
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Rural,14.4,38.7,FALSE,-24.300000000000004,0.37209302325581395
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Rural,49.9,26.1,FALSE,23.799999999999997,1.9118773946360152
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Total,64.6,63.5,FALSE,1.0999999999999943,1.0173228346456693
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Total,20.9,41,FALSE,-20.1,0.5097560975609756
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Total,43.6,22.5,FALSE,21.1,1.9377777777777778
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Urban,59.8,55.8,FALSE,4,1.07168458781362
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Urban,24.3,41.3,FALSE,-16.999999999999996,0.5883777239709443
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Urban,35.5,14.6,FALSE,20.9,2.4315068493150687
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Rural,64.7,56.5,FALSE,8.200000000000003,1.145132743362832
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Rural,16.3,34.1,FALSE,-17.8,0.4780058651026393
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Rural,48.4,22.4,FALSE,26,2.1607142857142856
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Total,60.9,56,FALSE,4.899999999999999,1.0875
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Total,22.5,39.6,FALSE,-17.1,0.5681818181818181
+2506,"Total working time by geographic area, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Total,38.4,16.4,FALSE,22,2.3414634146341466

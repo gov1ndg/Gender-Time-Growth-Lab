@@ -30,6 +30,41 @@ CORE_INDICATORS <- c(2503L, 3201L)
 # income indicators from the same ECLAC gender pages included) in data/raw.
 TIME_USE_KEEP <- "working time|work time|time spent"
 
+# The time-use indicators the 2026-12-17 pull kept. 02_tidy.R warns if a later pull keeps
+# a different set, so a renamed or new indicator never slips in or out unnoticed.
+EXPECTED_TIME_USE_IDS <- c(2503, 2506, 2507, 2509, 2510, 2591, 2592, 2593, 2640, 2642, 2643,
+  2644, 2645, 2646, 2647, 2648, 2652, 2653, 2656, 2685, 2744, 3201, 3356, 3357, 3358,
+  3830, 3831, 3832)
+
+# ECLAC footnote 8059: "The data for this category are not representative due to too few
+# observations". Values carrying it are kept but flagged (few_obs) in the tidy data.
+FEW_OBS_NOTE <- "8059"
+
+# ECLAC footnotes that change what a round counts: activities left out, a single catch-all
+# question, a narrower area or age range, or a different denominator. Two rounds count as
+# like for like only if they share the survey and the same set of these notes.
+COVERAGE_NOTE_PATTERN <- paste(
+  "exclud|only one question|single question|includes only|not considered|metropolitan",
+  "urban reach|aged 18|15 and 74|between 15|total population", sep = "|")
+
+# Source-tag corrections. ECLAC's API tags Guatemala 2022 in indicators 2503 and 3201 with
+# Mexico's ENUT (source 1329); every other Guatemala 2022 indicator cites Guatemala's ENEI
+# (source 1408). Only the survey tag is corrected, never a value. Used to decide which rounds
+# come from the same survey.
+SOURCE_FIX <- data.frame(country = "Guatemala", year = 2022L, wrong_source_id = 1329L,
+                         source_id = 1408L)
+
+# Country-rounds read on a different basis from the rest. Marked in chart labels and
+# explained under each chart.
+#   Cuba 2016: ages 15 to 74, averaged over the whole population rather than over people who
+#     did paid or unpaid work (ECLAC notes 8662 and 8666).
+#   Guatemala 2022: survey tag corrected (above); the jump from 2019 (women's unpaid hours
+#     29.9 to 41.9) has not been checked against INE Guatemala's own ENEI 2022 report.
+ROUND_FLAGS <- data.frame(
+  country = c("Cuba", "Guatemala"), year = c(2016L, 2022L), mark = c("*", "\u2020"),
+  note = c("Cuba 2016: ages 15 to 74, averaged over the whole population (ECLAC notes 8662, 8666).",
+           "Guatemala 2022: not yet checked against INE Guatemala's ENEI 2022 report; ECLAC tags it with Mexico's survey in this series."))
+
 # Words that mark an indicator as time use when searching the thematic tree.
 TIME_USE_PATTERN <- paste(
   c("time use", "time-use", "working time", "work time", "unpaid", "domestic and care",

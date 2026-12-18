@@ -24,6 +24,6 @@ indicator_id,indicator_name,unit,countries,country_rounds,first_year,last_year,v
 3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,12,24,1998,2024,140
 3357,"Proportion of time spent on unpaid domestic and care work, by age groups and sex",Percentages,16,34,2001,2024,404
 3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,15,32,2009,2024,188
-3830,"Proportion of time spent on unpaid domestic chores and care work, by sex, age and location (%) SL_DOM_TSPD",Percentage,18,52,2001,2026,1000
+3830,"Proportion of time spent on unpaid domestic chores and care work, by sex, age and location (%) SL_DOM_TSPD",Percentage,17,51,2001,2025,998
 3831,"Proportion of time spent on unpaid care work, by sex, age and location (%) SL_DOM_TSPDCW",Percentage,16,43,2002,2025,632
 3832,"Proportion of time spent on unpaid domestic chores, by sex, age and location (%) SL_DOM_TSPDDC",Percentage,16,43,2002,2025,632

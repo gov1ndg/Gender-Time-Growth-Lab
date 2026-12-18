@@ -1,216 +1,216 @@
-indicator_id,indicator_name,unit,country,iso3,year,type_of_work,age_groups,Women,Men,gap,ratio
-2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,15 to 24 years,34.58135223,35.41652298,-0.8351707500000032,0.9764186125647729
-2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,15 to 24 years,14.16680717,26.74832344,-12.58151627,0.5296334628889174
-2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,15 to 24 years,20.41454697,8.668201447,11.746345523,2.355107584291932
-2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,25 to 59 years,55.66139221,55.77165604,-0.11026383000000095,0.9980229414396281
-2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,25 to 59 years,22.69567299,43.120327,-20.424654010000005,0.5263335083242758
-2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,25 to 59 years,32.96572113,12.65132713,20.314394,2.6057124909708977
-2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,60 to 74 years,34.95549011,36.58450699,-1.6290168800000018,0.9554724933031002
-2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,60 to 74 years,8.479030609,21.70371437,-13.224683761,0.3906718667805616
-2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,60 to 74 years,26.4764576,14.88079262,11.59566498,1.7792370524951244
-2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,75 or more years,17.58867455,18.02128601,-0.4326114600000004,0.9759944179477567
-2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,75 or more years,16.56157303,11.92950439,4.632068640000002,1.3882867626825193
-2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Total,46.59694672,47.2440567,-0.6471099800000033,0.9863028278009834
-2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Total,18.125494,35.42286682,-17.297372820000003,0.5116890762146393
-2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Total,28.47145271,11.82119083,16.650261880000002,2.4085096941117565
-2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,15 to 24 years,34.16946793,31.3532238,2.8162441300000047,1.0898231119059598
-2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,15 to 24 years,10.82440376,24.49578476,-13.671381,0.44188842554150526
-2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,15 to 24 years,23.34506416,6.857437611,16.487626548999998,3.404342187897158
-2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,25 to 59 years,67.59368134,60.21763992,7.37604142,1.122489712811714
-2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,25 to 59 years,23.96414757,49.68304443,-25.71889686,0.48234056195497116
-2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,25 to 59 years,43.62953186,10.53459549,33.09493637,4.141547902946581
-2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,60 to 74 years,48.86011505,44.86748123,3.9926338199999947,1.0889872511348013
-2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,60 to 74 years,11.78980923,31.63716125,-19.84735202,0.37265698830674954
-2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,60 to 74 years,37.07030487,13.23032188,23.839982990000003,2.8019201049097986
-2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,75 or more years,32.50858307,30.27687454,2.231708529999999,1.0737100035557368
-2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,75 or more years,5.247769833,16.20755196,-10.959782127,0.3237854702518566
-2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,75 or more years,27.26081276,14.06932259,13.19149017,1.9376066321328125
-2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Total,55.79909134,49.63745117,6.161640169999998,1.1241328880666617
-2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Total,18.58640862,39.62346649,-21.037057869999998,0.4690757842878477
-2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Total,37.21268082,10.01398277,27.198698050000004,3.7160719840144085
-2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,15 to 24 years,36.19355011,38.98526382,-2.7917137100000033,0.9283905394897491
-2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,15 to 24 years,9.493336678,32.04132462,-22.547987942,0.2962841515008502
-2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,15 to 24 years,26.70021439,6.943939209,19.756275181,3.845110618968842
-2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,25 to 59 years,49.61807632,50.96352386,-1.345447540000002,0.9735997937721883
-2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,25 to 59 years,18.29374886,44.36167908,-26.06793022,0.41237728686981884
-2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,25 to 59 years,31.32432747,6.601847172,24.722480298,4.744782278943672
-2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,60 to 74 years,36.40195084,41.61630249,-5.214351650000005,0.8747041102161115
-2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,60 to 74 years,10.01945496,35.1186676,-25.099212640000005,0.2853028216822212
-2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,60 to 74 years,26.38249779,6.497636795,19.884860994999997,4.060322025124829
-2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,75 or more years,24.42487907,30.10231972,-5.677440650000001,0.8113952445256932
-2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,75 or more years,4.35398531,23.05581093,-18.70182562,0.1888454638710901
-2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,75 or more years,20.07089233,7.046508312,13.024384018,2.848345796430815
-2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Total,43.37532806,45.35392761,-1.9785995499999984,0.9563742402419027
-2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Total,14.30924702,38.62788773,-24.318640709999997,0.3704382471031895
-2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Total,29.066082,6.726038456,22.340043544,4.321426674875973
-2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,15 to 24 years,34.37098694,38.01758194,-3.646594999999998,0.9040813535759555
-2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Paid work time,15 to 24 years,12.28994465,28.06868935,-15.778744699999999,0.43785245890008045
-2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,15 to 24 years,22.08104324,9.94889164,12.1321516,2.219447556471728
-2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,25 to 59 years,64.7146225,65.59936523,-0.8847427299999993,0.986512937634412
-2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Paid work time,25 to 59 years,30.52727127,51.32556915,-20.79829788,0.5947770628862087
-2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,25 to 59 years,34.18735123,14.2737999,19.913551329999997,2.395112126379185
-2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,60 to 74 years,43.57694244,45.15615082,-1.5792083799999972,0.9650278344960139
-2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Paid work time,60 to 74 years,8.778100014,26.45071411,-17.672614096,0.3318662769365965
-2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,60 to 74 years,34.79884338,18.70543861,16.09340477,1.860359658254493
-2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,75 or more years,25.60333252,22.79178047,2.8115520499999995,1.1233581577227256
-2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,75 or more years,25.06773376,18.32619286,6.7415409,1.3678636884104034
-2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,Total,54.79732513,55.64888382,-0.8515586900000045,0.9846976501315925
-2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Paid work time,Total,23.28752899,41.73641205,-18.44888306,0.5579667212912711
-2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,Total,31.50979614,13.91247463,17.59732151,2.264859198524914
-2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,15 to 24 years,48.68414307,45.30702209,3.377120980000001,1.074538577558497
-2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,15 to 24 years,17.17225838,30.91740417,-13.745145790000002,0.5554236793483041
-2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,15 to 24 years,31.51188469,14.38961887,17.12226582,2.1899040533795597
-2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,25 to 59 years,75.33563995,72.00909424,3.326545710000005,1.0461961887607267
-2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,25 to 59 years,27.34452438,54.48760223,-27.14307785,0.5018485538155053
-2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,25 to 59 years,47.99111557,17.5214901,30.469625469999997,2.738985970719465
-2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,60 to 74 years,51.84140396,50.69855118,1.1428527799999983,1.0225421191217559
-2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,60 to 74 years,11.05475616,32.12170029,-21.06694413,0.3441522727687464
-2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,60 to 74 years,40.7866478,18.57685089,22.209796909999998,2.195563071562125
-2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,75 or more years,31.90193748,32.20428085,-0.30234337000000266,0.9906117024811625
-2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,75 or more years,3.511440754,15.55120087,-12.039760116,0.22579868804691222
-2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,75 or more years,28.39049721,16.65307999,11.737417220000001,1.7048196025629012
-2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,Total,64.82614899,61.50671387,3.3194351199999943,1.0539686631123868
-2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,Total,22.06612968,44.61618805,-22.55005837,0.494576758894578
-2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,Total,42.7600174,16.89052582,25.869491580000002,2.5315977640771874
-2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,15 to 24 years,27.82906151,28.26980209,-0.44074057999999994,0.9844094918458625
-2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,15 to 24 years,11.88393784,20.02012062,-8.13618278,0.5935997122878474
-2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,15 to 24 years,15.94512463,8.249680519,7.6954441110000005,1.9328172276825113
-2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,25 to 59 years,45.19227219,45.77339172,-0.5811195300000023,0.987304424947254
-2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,25 to 59 years,21.87838364,34.52097321,-12.642589570000002,0.633770766163171
-2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,25 to 59 years,23.31388855,11.25242043,12.06146812,2.071899881010756
-2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,60 to 74 years,31.21829987,30.54154396,0.6767559100000007,1.0221585362837695
-2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,60 to 74 years,6.270594597,16.77592278,-10.505328183,0.37378537557860647
-2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,60 to 74 years,24.94770622,13.76562023,11.182085990000001,1.8123198085641217
-2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,75 or more years,20.1505394,17.94945145,2.201087949999998,1.1226270315909848
-2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,75 or more years,1.005979776,4.362764359,-3.3567845829999996,0.23058311043656346
-2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,75 or more years,19.14455986,13.58668709,5.557872770000001,1.409067547753468
-2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Total,38.92572784,39.39606094,-0.47033309999999773,0.9880614181017663
-2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Total,16.79312706,28.26912308,-11.47599602,0.5940448528409039
-2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Total,22.13259888,11.12693882,11.00566006,1.9891004379585508
-2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,15 to 24 years,38.74774551,35.78792191,2.9598236,1.0827045394656725
-2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,15 to 24 years,10.72635174,25.28877831,-14.562426570000001,0.42415460361556706
-2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,15 to 24 years,28.02139282,10.49914551,17.522247309999997,2.66892127490859
-2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,25 to 59 years,58.80057144,59.56019592,-0.7596244799999994,0.9872461050829935
-2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,25 to 59 years,22.16155243,47.42262268,-25.261070250000003,0.4673202614613384
-2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,25 to 59 years,36.63901901,12.13757229,24.501446719999997,3.018644761455835
-2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,60 to 74 years,40.74757385,44.73952103,-3.991947179999997,0.9107735825485659
-2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,60 to 74 years,7.035078049,29.16950035,-22.134422301,0.24117924423069523
-2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,60 to 74 years,33.71249771,15.57002163,18.14247608,2.1652184249406212
-2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,75 or more years,27.49585533,28.0604763,-0.56462097,0.9798784252995734
-2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,75 or more years,1.302225828,11.03734398,-9.735118151999998,0.11798362272297326
-2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,75 or more years,26.19362831,17.02313232,9.170495990000003,1.5387079074293422
-2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Total,50.9902153,51.87468719,-0.8844718900000004,0.982949836656162
-2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Total,16.90604782,39.49923706,-22.593189239999997,0.42800947760888225
-2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Total,34.08416748,12.37544918,21.708718299999997,2.7541761906374695
-2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,15 to 24 years,40.91519165,37.38222122,3.532970429999999,1.0945093767758727
-2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,15 to 24 years,17.60953522,28.57331467,-10.963779449999997,0.61629304906962
-2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,15 to 24 years,23.30565643,8.808907509,14.496748920999998,2.645692034589848
-2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,25 to 59 years,56.25572968,54.8874855,1.368244180000005,1.0249281629051854
-2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,25 to 59 years,28.00038338,42.92878723,-14.928403849999999,0.6522519080257745
-2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,25 to 59 years,28.25534439,11.95869732,16.29664707,2.362744338611624
-2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,60 to 74 years,33.44771576,39.1735878,-5.725872039999999,0.8538333514603429
-2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,60 to 74 years,12.40557766,28.58782768,-16.182250019999998,0.4339461465509995
-2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,60 to 74 years,21.04213715,10.58576012,10.456377029999999,1.987777628764178
-2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,75 or more years,28.79494858,41.76177979,-12.966831209999999,0.6895048229456698
-2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,75 or more years,11.5476799,33.05130386,-21.50362396,0.3493865158516624
-2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,75 or more years,17.24727058,8.710475922,8.536794657999998,1.9800606458756935
-2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,Total,48.08729553,48.44462967,-0.35733413999999897,0.9926238647620155
-2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,Total,22.61315918,37.52057266,-14.907413479999999,0.602686941505759
-2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,Total,25.47413635,10.92405701,14.550079339999998,2.3319300079339293
-2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Total working time,15 to 24 years,33.1039505,33.99143219,-0.8874816899999942,0.9738910180353894
-2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Paid work time,15 to 24 years,12.96609688,22.03129196,-9.06519508,0.5885309360677184
-2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Unpaid work time,15 to 24 years,20.13785362,11.96013927,8.17771435,1.683747418436207
-2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Total working time,25 to 59 years,62.18004608,62.92142105,-0.7413749700000025,0.9882174471328155
-2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Paid work time,25 to 59 years,26.33175468,45.97499084,-19.643236159999997,0.5727408358087234
-2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Unpaid work time,25 to 59 years,35.84828949,16.94643402,18.901855469999997,2.1153883730165433
-2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Total working time,60 to 74 years,43.54402542,45.96995163,-2.42592621,0.9472280016841079
-2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Paid work time,60 to 74 years,7.009687424,22.42317772,-15.413490296000003,0.3126090116008767
-2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Unpaid work time,60 to 74 years,36.53433609,23.54677582,12.987560269999996,1.5515642722927998
-2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Total working time,75 or more years,31.18851471,30.03074455,1.1577701599999983,1.0385528290206842
-2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Total working time,Total,52.47502518,54.13375854,-1.6587333599999994,0.9693586145736705
-2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Paid work time,Total,19.27321815,36.55285263,-17.279634479999995,0.5272698780883084
-2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Unpaid work time,Total,33.20180511,17.58090401,15.620901100000001,1.8885152373913678
-2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,15 to 24 years,35.53814697,34.91595459,0.6221923800000013,1.0178197155800575
-2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,15 to 24 years,11.39358234,21.59020042,-10.196618079999999,0.5277200821834706
-2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,15 to 24 years,24.14456558,13.32575321,10.818812369999998,1.8118724847674106
-2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,25 to 59 years,63.20431137,66.49661255,-3.2923011799999955,0.9504891895429342
-2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,25 to 59 years,25.06748009,48.27383804,-23.20635795,0.5192767160802282
-2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,25 to 59 years,38.13683319,18.22277832,19.914054869999998,2.0928111246430396
-2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,60 to 74 years,44.00634384,42.06953812,1.9368057200000024,1.046038197863628
-2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,60 to 74 years,6.017550945,18.83533287,-12.817781924999998,0.3194820599419542
-2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,60 to 74 years,37.98879242,23.23420334,14.754589080000002,1.6350374430354797
-2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Total,53.79970551,54.9449501,-1.1452445899999972,0.9791565086888668
-2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Total,18.62624359,36.99349594,-18.36725235,0.5035004969578984
-2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Total,35.17346191,17.95145607,17.22200584,1.9593654003800263
-2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,15 to 24 years,46.89186859,41.96421432,4.927654269999998,1.1174251525936825
-2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,15 to 24 years,11.67410374,34.0928421,-22.41873836,0.3424209605569962
-2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,15 to 24 years,35.21776581,7.871372223,27.346393587,4.474158356670564
-2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,25 to 59 years,63.0621109,50.69833755,12.363773350000002,1.2438694037611495
-2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,25 to 59 years,16.79534721,42.19161987,-25.396272659999998,0.39807305957319244
-2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,25 to 59 years,46.26676559,8.506717682,37.760047908,5.4388504849407795
-2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,60 to 74 years,46.09230423,38.85913467,7.23316956,1.1861382046055737
-2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,60 to 74 years,9.486876488,31.15743256,-21.670556072,0.30448197134764177
-2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,60 to 74 years,36.6054306,7.701701641,28.903728959,4.752901671123046
-2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,75 or more years,26.70945549,32.38289642,-5.673440930000002,0.8248013131247881
-2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,75 or more years,3.932087421,21.22083282,-17.288745399,0.1852937372605907
-2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,75 or more years,22.77736664,11.16206264,11.615304,2.0406055201998043
-2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Total,56.28871155,46.69820404,9.590507510000002,1.205372084583491
-2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Total,14.4067049,38.38967514,-23.98297024,0.3752755095598342
-2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Total,41.8820076,8.308527946,33.573479654,5.040845727691556
-2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Total working time,15 to 24 years,32.5832901,30.0570488,2.526241299999999,1.0840482150063915
-2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Paid work time,15 to 24 years,13.06473923,19.08452606,-6.019786830000001,0.6845723697264295
-2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Unpaid work time,15 to 24 years,19.51855087,10.97252274,8.546028129999998,1.7788571810241696
-2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Total working time,25 to 59 years,66.70588684,59.37845993,7.327426910000007,1.1234021043765392
-2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Paid work time,25 to 59 years,30.03121376,40.91939926,-10.888185499999999,0.7339114039574002
-2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Unpaid work time,25 to 59 years,36.67467117,18.45906067,18.215610500000004,1.9868113456934644
-2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Total working time,60 to 74 years,42.01114655,39.90845871,2.1026878400000015,1.0526877736692228
-2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Paid work time,60 to 74 years,6.86583662,17.33228493,-10.46644831,0.3961299186881068
-2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Unpaid work time,60 to 74 years,35.14530945,22.57617378,12.569135669999998,1.5567433964888624
-2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Total working time,Total,54.51777267,50.1492157,4.36855697,1.0871111723089222
-2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Paid work time,Total,20.93788719,32.07301712,-11.135129930000002,0.6528193812157327
-2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Unpaid work time,Total,33.57988739,18.07619667,15.503690720000002,1.857685441414264
-2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,15 to 24 years,29.5,25.5,4,1.1568627450980393
-2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,15 to 24 years,9.1,12.2,-3.0999999999999996,0.7459016393442623
-2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,15 to 24 years,20.4,13.4,6.999999999999998,1.5223880597014925
-2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,25 to 59 years,65.7,60.8,4.900000000000006,1.080592105263158
-2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,25 to 59 years,25.5,38.6,-13.100000000000001,0.6606217616580311
-2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,25 to 59 years,40.2,22.2,18.000000000000004,1.810810810810811
-2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,60 to 74 years,45.5,42.4,3.1000000000000014,1.0731132075471699
-2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,60 to 74 years,9.2,23.3,-14.100000000000001,0.3948497854077253
-2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,60 to 74 years,36.3,19.1,17.199999999999996,1.9005235602094237
-2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,75 or more years,29.3,24.7,4.600000000000001,1.1862348178137652
-2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,75 or more years,1,5.5,-4.5,0.18181818181818182
-2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,75 or more years,28.3,19.1,9.2,1.481675392670157
-2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Total,53.9,50.1,3.799999999999997,1.0758483033932136
-2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Total,18.4,30,-11.600000000000001,0.6133333333333333
-2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Total,35.6,20.1,15.5,1.771144278606965
-2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,15 to 24 years,53.5,51.3,2.200000000000003,1.0428849902534114
-2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,15 to 24 years,15.8,30.9,-15.099999999999998,0.511326860841424
-2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,15 to 24 years,37.7,20.4,17.300000000000004,1.8480392156862748
-2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,25 to 59 years,72.3,71.6,0.7000000000000028,1.0097765363128492
-2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,25 to 59 years,26.2,49.2,-23.000000000000004,0.532520325203252
-2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,25 to 59 years,46.1,22.4,23.700000000000003,2.0580357142857144
-2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,60 to 74 years,55.6,56.5,-0.8999999999999986,0.984070796460177
-2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,60 to 74 years,10.6,30.4,-19.799999999999997,0.3486842105263158
-2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,60 to 74 years,45,26.1,18.9,1.7241379310344827
-2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,75 or more years,39.4,39.9,-0.5,0.9874686716791979
-2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,75 or more years,4.4,12.9,-8.5,0.34108527131782945
-2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,75 or more years,35,27,8,1.2962962962962963
-2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Total,64.6,63.5,1.0999999999999943,1.0173228346456693
-2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Total,20.9,41,-20.1,0.5097560975609756
-2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Total,43.6,22.5,21.1,1.9377777777777778
-2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,15 to 24 years,37.2,30.6,6.600000000000001,1.215686274509804
-2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,15 to 24 years,13.3,18.8,-5.5,0.7074468085106383
-2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,15 to 24 years,23.8,11.9,11.9,2
-2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,25 to 59 years,70.8,66.5,4.299999999999997,1.0646616541353382
-2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,25 to 59 years,28,50.2,-22.200000000000003,0.5577689243027888
-2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,25 to 59 years,42.8,16.2,26.599999999999998,2.641975308641975
-2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,60 to 74 years,55.3,54.8,0.5,1.0091240875912408
-2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,60 to 74 years,16.1,33.6,-17.5,0.4791666666666667
-2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,60 to 74 years,39.2,21.2,18.000000000000004,1.8490566037735852
-2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,75 or more years,35.2,35.2,0,1
-2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,75 or more years,5.8,13.5,-7.7,0.42962962962962964
-2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,75 or more years,29.5,21.7,7.800000000000001,1.359447004608295
-2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Total,60.9,56,4.899999999999999,1.0875
-2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Total,22.5,39.6,-17.1,0.5681818181818181
-2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Total,38.4,16.4,22,2.3414634146341466
+indicator_id,indicator_name,unit,country,iso3,year,type_of_work,age_groups,Women,Men,few_obs,gap,ratio
+2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,15 to 24 years,34.58135223,35.41652298,FALSE,-0.8351707500000032,0.9764186125647729
+2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,15 to 24 years,14.16680717,26.74832344,FALSE,-12.58151627,0.5296334628889174
+2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,15 to 24 years,20.41454697,8.668201447,FALSE,11.746345523,2.355107584291932
+2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,25 to 59 years,55.66139221,55.77165604,FALSE,-0.11026383000000095,0.9980229414396281
+2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,25 to 59 years,22.69567299,43.120327,FALSE,-20.424654010000005,0.5263335083242758
+2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,25 to 59 years,32.96572113,12.65132713,FALSE,20.314394,2.6057124909708977
+2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,60 to 74 years,34.95549011,36.58450699,FALSE,-1.6290168800000018,0.9554724933031002
+2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,60 to 74 years,8.479030609,21.70371437,FALSE,-13.224683761,0.3906718667805616
+2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,60 to 74 years,26.4764576,14.88079262,FALSE,11.59566498,1.7792370524951244
+2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,75 or more years,17.58867455,18.02128601,FALSE,-0.4326114600000004,0.9759944179477567
+2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,75 or more years,16.56157303,11.92950439,FALSE,4.632068640000002,1.3882867626825193
+2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Total working time,Total,46.59694672,47.2440567,FALSE,-0.6471099800000033,0.9863028278009834
+2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Paid work time,Total,18.125494,35.42286682,FALSE,-17.297372820000003,0.5116890762146393
+2507,"Total working time by age group, type of work and sex",Average hours per week,Paraguay,PRY,2016,Unpaid work time,Total,28.47145271,11.82119083,FALSE,16.650261880000002,2.4085096941117565
+2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,15 to 24 years,34.16946793,31.3532238,FALSE,2.8162441300000047,1.0898231119059598
+2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,15 to 24 years,10.82440376,24.49578476,FALSE,-13.671381,0.44188842554150526
+2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,15 to 24 years,23.34506416,6.857437611,FALSE,16.487626548999998,3.404342187897158
+2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,25 to 59 years,67.59368134,60.21763992,FALSE,7.37604142,1.122489712811714
+2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,25 to 59 years,23.96414757,49.68304443,FALSE,-25.71889686,0.48234056195497116
+2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,25 to 59 years,43.62953186,10.53459549,FALSE,33.09493637,4.141547902946581
+2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,60 to 74 years,48.86011505,44.86748123,FALSE,3.9926338199999947,1.0889872511348013
+2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,60 to 74 years,11.78980923,31.63716125,FALSE,-19.84735202,0.37265698830674954
+2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,60 to 74 years,37.07030487,13.23032188,FALSE,23.839982990000003,2.8019201049097986
+2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,75 or more years,32.50858307,30.27687454,FALSE,2.231708529999999,1.0737100035557368
+2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,75 or more years,5.247769833,16.20755196,FALSE,-10.959782127,0.3237854702518566
+2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,75 or more years,27.26081276,14.06932259,FALSE,13.19149017,1.9376066321328125
+2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Total working time,Total,55.79909134,49.63745117,FALSE,6.161640169999998,1.1241328880666617
+2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Paid work time,Total,18.58640862,39.62346649,FALSE,-21.037057869999998,0.4690757842878477
+2507,"Total working time by age group, type of work and sex",Average hours per week,Ecuador,ECU,2012,Unpaid work time,Total,37.21268082,10.01398277,FALSE,27.198698050000004,3.7160719840144085
+2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,15 to 24 years,36.19355011,38.98526382,FALSE,-2.7917137100000033,0.9283905394897491
+2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,15 to 24 years,9.493336678,32.04132462,FALSE,-22.547987942,0.2962841515008502
+2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,15 to 24 years,26.70021439,6.943939209,FALSE,19.756275181,3.845110618968842
+2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,25 to 59 years,49.61807632,50.96352386,FALSE,-1.345447540000002,0.9735997937721883
+2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,25 to 59 years,18.29374886,44.36167908,FALSE,-26.06793022,0.41237728686981884
+2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,25 to 59 years,31.32432747,6.601847172,FALSE,24.722480298,4.744782278943672
+2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,60 to 74 years,36.40195084,41.61630249,FALSE,-5.214351650000005,0.8747041102161115
+2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,60 to 74 years,10.01945496,35.1186676,FALSE,-25.099212640000005,0.2853028216822212
+2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,60 to 74 years,26.38249779,6.497636795,FALSE,19.884860994999997,4.060322025124829
+2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,75 or more years,24.42487907,30.10231972,FALSE,-5.677440650000001,0.8113952445256932
+2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,75 or more years,4.35398531,23.05581093,FALSE,-18.70182562,0.1888454638710901
+2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,75 or more years,20.07089233,7.046508312,FALSE,13.024384018,2.848345796430815
+2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Total working time,Total,43.37532806,45.35392761,FALSE,-1.9785995499999984,0.9563742402419027
+2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Paid work time,Total,14.30924702,38.62788773,FALSE,-24.318640709999997,0.3704382471031895
+2507,"Total working time by age group, type of work and sex",Average hours per week,Honduras,HND,2009,Unpaid work time,Total,29.066082,6.726038456,FALSE,22.340043544,4.321426674875973
+2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,15 to 24 years,34.37098694,38.01758194,FALSE,-3.646594999999998,0.9040813535759555
+2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Paid work time,15 to 24 years,12.28994465,28.06868935,FALSE,-15.778744699999999,0.43785245890008045
+2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,15 to 24 years,22.08104324,9.94889164,FALSE,12.1321516,2.219447556471728
+2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,25 to 59 years,64.7146225,65.59936523,FALSE,-0.8847427299999993,0.986512937634412
+2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Paid work time,25 to 59 years,30.52727127,51.32556915,FALSE,-20.79829788,0.5947770628862087
+2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,25 to 59 years,34.18735123,14.2737999,FALSE,19.913551329999997,2.395112126379185
+2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,60 to 74 years,43.57694244,45.15615082,FALSE,-1.5792083799999972,0.9650278344960139
+2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Paid work time,60 to 74 years,8.778100014,26.45071411,FALSE,-17.672614096,0.3318662769365965
+2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,60 to 74 years,34.79884338,18.70543861,FALSE,16.09340477,1.860359658254493
+2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,75 or more years,25.60333252,22.79178047,FALSE,2.8115520499999995,1.1233581577227256
+2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,75 or more years,25.06773376,18.32619286,FALSE,6.7415409,1.3678636884104034
+2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Total working time,Total,54.79732513,55.64888382,FALSE,-0.8515586900000045,0.9846976501315925
+2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Paid work time,Total,23.28752899,41.73641205,FALSE,-18.44888306,0.5579667212912711
+2507,"Total working time by age group, type of work and sex",Average hours per week,Panama,PAN,2011,Unpaid work time,Total,31.50979614,13.91247463,FALSE,17.59732151,2.264859198524914
+2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,15 to 24 years,48.68414307,45.30702209,FALSE,3.377120980000001,1.074538577558497
+2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,15 to 24 years,17.17225838,30.91740417,FALSE,-13.745145790000002,0.5554236793483041
+2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,15 to 24 years,31.51188469,14.38961887,FALSE,17.12226582,2.1899040533795597
+2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,25 to 59 years,75.33563995,72.00909424,FALSE,3.326545710000005,1.0461961887607267
+2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,25 to 59 years,27.34452438,54.48760223,FALSE,-27.14307785,0.5018485538155053
+2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,25 to 59 years,47.99111557,17.5214901,FALSE,30.469625469999997,2.738985970719465
+2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,60 to 74 years,51.84140396,50.69855118,FALSE,1.1428527799999983,1.0225421191217559
+2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,60 to 74 years,11.05475616,32.12170029,FALSE,-21.06694413,0.3441522727687464
+2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,60 to 74 years,40.7866478,18.57685089,FALSE,22.209796909999998,2.195563071562125
+2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,75 or more years,31.90193748,32.20428085,FALSE,-0.30234337000000266,0.9906117024811625
+2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,75 or more years,3.511440754,15.55120087,FALSE,-12.039760116,0.22579868804691222
+2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,75 or more years,28.39049721,16.65307999,FALSE,11.737417220000001,1.7048196025629012
+2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Total working time,Total,64.82614899,61.50671387,FALSE,3.3194351199999943,1.0539686631123868
+2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Paid work time,Total,22.06612968,44.61618805,FALSE,-22.55005837,0.494576758894578
+2507,"Total working time by age group, type of work and sex",Average hours per week,Mexico,MEX,2019,Unpaid work time,Total,42.7600174,16.89052582,FALSE,25.869491580000002,2.5315977640771874
+2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,15 to 24 years,27.82906151,28.26980209,FALSE,-0.44074057999999994,0.9844094918458625
+2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,15 to 24 years,11.88393784,20.02012062,FALSE,-8.13618278,0.5935997122878474
+2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,15 to 24 years,15.94512463,8.249680519,FALSE,7.6954441110000005,1.9328172276825113
+2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,25 to 59 years,45.19227219,45.77339172,FALSE,-0.5811195300000023,0.987304424947254
+2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,25 to 59 years,21.87838364,34.52097321,FALSE,-12.642589570000002,0.633770766163171
+2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,25 to 59 years,23.31388855,11.25242043,FALSE,12.06146812,2.071899881010756
+2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,60 to 74 years,31.21829987,30.54154396,FALSE,0.6767559100000007,1.0221585362837695
+2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,60 to 74 years,6.270594597,16.77592278,FALSE,-10.505328183,0.37378537557860647
+2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,60 to 74 years,24.94770622,13.76562023,FALSE,11.182085990000001,1.8123198085641217
+2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,75 or more years,20.1505394,17.94945145,FALSE,2.201087949999998,1.1226270315909848
+2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,75 or more years,1.005979776,4.362764359,FALSE,-3.3567845829999996,0.23058311043656346
+2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,75 or more years,19.14455986,13.58668709,FALSE,5.557872770000001,1.409067547753468
+2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Total working time,Total,38.92572784,39.39606094,FALSE,-0.47033309999999773,0.9880614181017663
+2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Paid work time,Total,16.79312706,28.26912308,FALSE,-11.47599602,0.5940448528409039
+2507,"Total working time by age group, type of work and sex",Average hours per week,Brazil,BRA,2019,Unpaid work time,Total,22.13259888,11.12693882,FALSE,11.00566006,1.9891004379585508
+2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,15 to 24 years,38.74774551,35.78792191,FALSE,2.9598236,1.0827045394656725
+2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,15 to 24 years,10.72635174,25.28877831,FALSE,-14.562426570000001,0.42415460361556706
+2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,15 to 24 years,28.02139282,10.49914551,FALSE,17.522247309999997,2.66892127490859
+2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,25 to 59 years,58.80057144,59.56019592,FALSE,-0.7596244799999994,0.9872461050829935
+2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,25 to 59 years,22.16155243,47.42262268,FALSE,-25.261070250000003,0.4673202614613384
+2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,25 to 59 years,36.63901901,12.13757229,FALSE,24.501446719999997,3.018644761455835
+2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,60 to 74 years,40.74757385,44.73952103,FALSE,-3.991947179999997,0.9107735825485659
+2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,60 to 74 years,7.035078049,29.16950035,FALSE,-22.134422301,0.24117924423069523
+2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,60 to 74 years,33.71249771,15.57002163,FALSE,18.14247608,2.1652184249406212
+2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,75 or more years,27.49585533,28.0604763,FALSE,-0.56462097,0.9798784252995734
+2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,75 or more years,1.302225828,11.03734398,FALSE,-9.735118151999998,0.11798362272297326
+2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,75 or more years,26.19362831,17.02313232,FALSE,9.170495990000003,1.5387079074293422
+2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Total working time,Total,50.9902153,51.87468719,FALSE,-0.8844718900000004,0.982949836656162
+2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Paid work time,Total,16.90604782,39.49923706,FALSE,-22.593189239999997,0.42800947760888225
+2507,"Total working time by age group, type of work and sex",Average hours per week,Colombia,COL,2021,Unpaid work time,Total,34.08416748,12.37544918,FALSE,21.708718299999997,2.7541761906374695
+2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,15 to 24 years,40.91519165,37.38222122,FALSE,3.532970429999999,1.0945093767758727
+2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,15 to 24 years,17.60953522,28.57331467,FALSE,-10.963779449999997,0.61629304906962
+2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,15 to 24 years,23.30565643,8.808907509,FALSE,14.496748920999998,2.645692034589848
+2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,25 to 59 years,56.25572968,54.8874855,FALSE,1.368244180000005,1.0249281629051854
+2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,25 to 59 years,28.00038338,42.92878723,FALSE,-14.928403849999999,0.6522519080257745
+2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,25 to 59 years,28.25534439,11.95869732,FALSE,16.29664707,2.362744338611624
+2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,60 to 74 years,33.44771576,39.1735878,FALSE,-5.725872039999999,0.8538333514603429
+2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,60 to 74 years,12.40557766,28.58782768,FALSE,-16.182250019999998,0.4339461465509995
+2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,60 to 74 years,21.04213715,10.58576012,FALSE,10.456377029999999,1.987777628764178
+2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,75 or more years,28.79494858,41.76177979,FALSE,-12.966831209999999,0.6895048229456698
+2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,75 or more years,11.5476799,33.05130386,FALSE,-21.50362396,0.3493865158516624
+2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,75 or more years,17.24727058,8.710475922,FALSE,8.536794657999998,1.9800606458756935
+2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Total working time,Total,48.08729553,48.44462967,FALSE,-0.35733413999999897,0.9926238647620155
+2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Paid work time,Total,22.61315918,37.52057266,FALSE,-14.907413479999999,0.602686941505759
+2507,"Total working time by age group, type of work and sex",Average hours per week,Dominican Republic,DOM,2021,Unpaid work time,Total,25.47413635,10.92405701,FALSE,14.550079339999998,2.3319300079339293
+2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Total working time,15 to 24 years,33.1039505,33.99143219,FALSE,-0.8874816899999942,0.9738910180353894
+2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Paid work time,15 to 24 years,12.96609688,22.03129196,FALSE,-9.06519508,0.5885309360677184
+2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Unpaid work time,15 to 24 years,20.13785362,11.96013927,FALSE,8.17771435,1.683747418436207
+2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Total working time,25 to 59 years,62.18004608,62.92142105,FALSE,-0.7413749700000025,0.9882174471328155
+2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Paid work time,25 to 59 years,26.33175468,45.97499084,FALSE,-19.643236159999997,0.5727408358087234
+2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Unpaid work time,25 to 59 years,35.84828949,16.94643402,FALSE,18.901855469999997,2.1153883730165433
+2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Total working time,60 to 74 years,43.54402542,45.96995163,FALSE,-2.42592621,0.9472280016841079
+2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Paid work time,60 to 74 years,7.009687424,22.42317772,FALSE,-15.413490296000003,0.3126090116008767
+2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Unpaid work time,60 to 74 years,36.53433609,23.54677582,FALSE,12.987560269999996,1.5515642722927998
+2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Total working time,75 or more years,31.18851471,30.03074455,FALSE,1.1577701599999983,1.0385528290206842
+2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Total working time,Total,52.47502518,54.13375854,FALSE,-1.6587333599999994,0.9693586145736705
+2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Paid work time,Total,19.27321815,36.55285263,FALSE,-17.279634479999995,0.5272698780883084
+2507,"Total working time by age group, type of work and sex",Average hours per week,Argentina,ARG,2022,Unpaid work time,Total,33.20180511,17.58090401,FALSE,15.620901100000001,1.8885152373913678
+2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,15 to 24 years,35.53814697,34.91595459,FALSE,0.6221923800000013,1.0178197155800575
+2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,15 to 24 years,11.39358234,21.59020042,FALSE,-10.196618079999999,0.5277200821834706
+2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,15 to 24 years,24.14456558,13.32575321,FALSE,10.818812369999998,1.8118724847674106
+2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,25 to 59 years,63.20431137,66.49661255,FALSE,-3.2923011799999955,0.9504891895429342
+2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,25 to 59 years,25.06748009,48.27383804,FALSE,-23.20635795,0.5192767160802282
+2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,25 to 59 years,38.13683319,18.22277832,FALSE,19.914054869999998,2.0928111246430396
+2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,60 to 74 years,44.00634384,42.06953812,FALSE,1.9368057200000024,1.046038197863628
+2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,60 to 74 years,6.017550945,18.83533287,FALSE,-12.817781924999998,0.3194820599419542
+2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,60 to 74 years,37.98879242,23.23420334,FALSE,14.754589080000002,1.6350374430354797
+2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Total working time,Total,53.79970551,54.9449501,FALSE,-1.1452445899999972,0.9791565086888668
+2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Paid work time,Total,18.62624359,36.99349594,FALSE,-18.36725235,0.5035004969578984
+2507,"Total working time by age group, type of work and sex",Average hours per week,Costa Rica,CRI,2022,Unpaid work time,Total,35.17346191,17.95145607,FALSE,17.22200584,1.9593654003800263
+2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,15 to 24 years,46.89186859,41.96421432,FALSE,4.927654269999998,1.1174251525936825
+2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,15 to 24 years,11.67410374,34.0928421,FALSE,-22.41873836,0.3424209605569962
+2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,15 to 24 years,35.21776581,7.871372223,FALSE,27.346393587,4.474158356670564
+2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,25 to 59 years,63.0621109,50.69833755,FALSE,12.363773350000002,1.2438694037611495
+2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,25 to 59 years,16.79534721,42.19161987,FALSE,-25.396272659999998,0.39807305957319244
+2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,25 to 59 years,46.26676559,8.506717682,FALSE,37.760047908,5.4388504849407795
+2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,60 to 74 years,46.09230423,38.85913467,FALSE,7.23316956,1.1861382046055737
+2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,60 to 74 years,9.486876488,31.15743256,FALSE,-21.670556072,0.30448197134764177
+2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,60 to 74 years,36.6054306,7.701701641,FALSE,28.903728959,4.752901671123046
+2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,75 or more years,26.70945549,32.38289642,FALSE,-5.673440930000002,0.8248013131247881
+2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,75 or more years,3.932087421,21.22083282,FALSE,-17.288745399,0.1852937372605907
+2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,75 or more years,22.77736664,11.16206264,FALSE,11.615304,2.0406055201998043
+2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Total working time,Total,56.28871155,46.69820404,FALSE,9.590507510000002,1.205372084583491
+2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Paid work time,Total,14.4067049,38.38967514,FALSE,-23.98297024,0.3752755095598342
+2507,"Total working time by age group, type of work and sex",Average hours per week,Guatemala,GTM,2022,Unpaid work time,Total,41.8820076,8.308527946,FALSE,33.573479654,5.040845727691556
+2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Total working time,15 to 24 years,32.5832901,30.0570488,FALSE,2.526241299999999,1.0840482150063915
+2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Paid work time,15 to 24 years,13.06473923,19.08452606,FALSE,-6.019786830000001,0.6845723697264295
+2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Unpaid work time,15 to 24 years,19.51855087,10.97252274,FALSE,8.546028129999998,1.7788571810241696
+2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Total working time,25 to 59 years,66.70588684,59.37845993,FALSE,7.327426910000007,1.1234021043765392
+2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Paid work time,25 to 59 years,30.03121376,40.91939926,FALSE,-10.888185499999999,0.7339114039574002
+2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Unpaid work time,25 to 59 years,36.67467117,18.45906067,FALSE,18.215610500000004,1.9868113456934644
+2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Total working time,60 to 74 years,42.01114655,39.90845871,FALSE,2.1026878400000015,1.0526877736692228
+2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Paid work time,60 to 74 years,6.86583662,17.33228493,FALSE,-10.46644831,0.3961299186881068
+2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Unpaid work time,60 to 74 years,35.14530945,22.57617378,FALSE,12.569135669999998,1.5567433964888624
+2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Total working time,Total,54.51777267,50.1492157,FALSE,4.36855697,1.0871111723089222
+2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Paid work time,Total,20.93788719,32.07301712,FALSE,-11.135129930000002,0.6528193812157327
+2507,"Total working time by age group, type of work and sex",Average hours per week,Uruguay,URY,2022,Unpaid work time,Total,33.57988739,18.07619667,FALSE,15.503690720000002,1.857685441414264
+2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,15 to 24 years,29.5,25.5,FALSE,4,1.1568627450980393
+2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,15 to 24 years,9.1,12.2,FALSE,-3.0999999999999996,0.7459016393442623
+2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,15 to 24 years,20.4,13.4,FALSE,6.999999999999998,1.5223880597014925
+2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,25 to 59 years,65.7,60.8,FALSE,4.900000000000006,1.080592105263158
+2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,25 to 59 years,25.5,38.6,FALSE,-13.100000000000001,0.6606217616580311
+2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,25 to 59 years,40.2,22.2,FALSE,18.000000000000004,1.810810810810811
+2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,60 to 74 years,45.5,42.4,FALSE,3.1000000000000014,1.0731132075471699
+2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,60 to 74 years,9.2,23.3,FALSE,-14.100000000000001,0.3948497854077253
+2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,60 to 74 years,36.3,19.1,FALSE,17.199999999999996,1.9005235602094237
+2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,75 or more years,29.3,24.7,FALSE,4.600000000000001,1.1862348178137652
+2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,75 or more years,1,5.5,FALSE,-4.5,0.18181818181818182
+2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,75 or more years,28.3,19.1,FALSE,9.2,1.481675392670157
+2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Total working time,Total,53.9,50.1,FALSE,3.799999999999997,1.0758483033932136
+2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Paid work time,Total,18.4,30,FALSE,-11.600000000000001,0.6133333333333333
+2507,"Total working time by age group, type of work and sex",Average hours per week,Chile,CHL,2023,Unpaid work time,Total,35.6,20.1,FALSE,15.5,1.771144278606965
+2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,15 to 24 years,53.5,51.3,FALSE,2.200000000000003,1.0428849902534114
+2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,15 to 24 years,15.8,30.9,FALSE,-15.099999999999998,0.511326860841424
+2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,15 to 24 years,37.7,20.4,FALSE,17.300000000000004,1.8480392156862748
+2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,25 to 59 years,72.3,71.6,FALSE,0.7000000000000028,1.0097765363128492
+2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,25 to 59 years,26.2,49.2,FALSE,-23.000000000000004,0.532520325203252
+2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,25 to 59 years,46.1,22.4,FALSE,23.700000000000003,2.0580357142857144
+2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,60 to 74 years,55.6,56.5,FALSE,-0.8999999999999986,0.984070796460177
+2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,60 to 74 years,10.6,30.4,FALSE,-19.799999999999997,0.3486842105263158
+2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,60 to 74 years,45,26.1,FALSE,18.9,1.7241379310344827
+2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,75 or more years,39.4,39.9,FALSE,-0.5,0.9874686716791979
+2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,75 or more years,4.4,12.9,FALSE,-8.5,0.34108527131782945
+2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,75 or more years,35,27,FALSE,8,1.2962962962962963
+2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Total working time,Total,64.6,63.5,FALSE,1.0999999999999943,1.0173228346456693
+2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Paid work time,Total,20.9,41,FALSE,-20.1,0.5097560975609756
+2507,"Total working time by age group, type of work and sex",Average hours per week,El Salvador,SLV,2022,Unpaid work time,Total,43.6,22.5,FALSE,21.1,1.9377777777777778
+2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,15 to 24 years,37.2,30.6,FALSE,6.600000000000001,1.215686274509804
+2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,15 to 24 years,13.3,18.8,FALSE,-5.5,0.7074468085106383
+2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,15 to 24 years,23.8,11.9,FALSE,11.9,2
+2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,25 to 59 years,70.8,66.5,FALSE,4.299999999999997,1.0646616541353382
+2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,25 to 59 years,28,50.2,FALSE,-22.200000000000003,0.5577689243027888
+2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,25 to 59 years,42.8,16.2,FALSE,26.599999999999998,2.641975308641975
+2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,60 to 74 years,55.3,54.8,FALSE,0.5,1.0091240875912408
+2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,60 to 74 years,16.1,33.6,FALSE,-17.5,0.4791666666666667
+2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,60 to 74 years,39.2,21.2,FALSE,18.000000000000004,1.8490566037735852
+2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,75 or more years,35.2,35.2,FALSE,0,1
+2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,75 or more years,5.8,13.5,FALSE,-7.7,0.42962962962962964
+2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,75 or more years,29.5,21.7,FALSE,7.800000000000001,1.359447004608295
+2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Total working time,Total,60.9,56,FALSE,4.899999999999999,1.0875
+2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Paid work time,Total,22.5,39.6,FALSE,-17.1,0.5681818181818181
+2507,"Total working time by age group, type of work and sex",Average hours per week,Peru,PER,2024,Unpaid work time,Total,38.4,16.4,FALSE,22,2.3414634146341466

@@ -1,82 +1,82 @@
-indicator_id,indicator_name,unit,country,iso3,year,occupational_category,Women,Men,gap,ratio
-2645,Unpaid working time by status in employment and sex,Average hours per week,Ecuador,ECU,2012,Employers,33.49549103,12.04372787,21.45176316,2.7811564153184407
-2645,Unpaid working time by status in employment and sex,Average hours per week,Ecuador,ECU,2012,Employees,30.01453781,9.733430862,20.281106948,3.083654493009127
-2645,Unpaid working time by status in employment and sex,Average hours per week,Ecuador,ECU,2012,Self Employed,45.08341599,14.02637386,31.05704213,3.2141889585994536
-2645,Unpaid working time by status in employment and sex,Average hours per week,Ecuador,ECU,2012,Unpaid work,42.67516708,10.97736645,31.697800630000003,3.8875596687400376
-2645,Unpaid working time by status in employment and sex,Average hours per week,Ecuador,ECU,2012,Serviced,33.81810761,14.86582661,18.952281,2.274889146578039
-2645,Unpaid working time by status in employment and sex,Average hours per week,Ecuador,ECU,2012,Total,37.95204926,11.00463295,26.94741631,3.448733768080834
-2645,Unpaid working time by status in employment and sex,Average hours per week,Honduras,HND,2009,Employers,25.22123146,13.98943901,11.231792449999999,1.8028765443683077
-2645,Unpaid working time by status in employment and sex,Average hours per week,Honduras,HND,2009,Employees,23.15665245,14.22877312,8.92787933,1.6274525044925308
-2645,Unpaid working time by status in employment and sex,Average hours per week,Honduras,HND,2009,Self Employed,30.81141853,13.60464954,17.20676899,2.2647712048303155
-2645,Unpaid working time by status in employment and sex,Average hours per week,Honduras,HND,2009,Unpaid work,27.27878189,11.87061787,15.408164020000001,2.2980085947286923
-2645,Unpaid working time by status in employment and sex,Average hours per week,Honduras,HND,2009,Serviced,23.55132675,13.20467377,10.346652980000002,1.7835599091820655
-2645,Unpaid working time by status in employment and sex,Average hours per week,Honduras,HND,2009,Total,30.60923386,14.09420109,16.515032769999998,2.1717608301840965
-2645,Unpaid working time by status in employment and sex,Average hours per week,Panama,PAN,2011,Employers,NA,14.66003895,NA,NA
-2645,Unpaid working time by status in employment and sex,Average hours per week,Panama,PAN,2011,Employees,26.04604149,12.8845253,13.16151619,2.021497950723881
-2645,Unpaid working time by status in employment and sex,Average hours per week,Panama,PAN,2011,Self Employed,34.258461,14.9182806,19.340180399999998,2.2964081396886984
-2645,Unpaid working time by status in employment and sex,Average hours per week,Panama,PAN,2011,Serviced,29.70129776,NA,NA,NA
-2645,Unpaid working time by status in employment and sex,Average hours per week,Panama,PAN,2011,Total,31.53752708,14.01305199,17.524475090000003,2.250582321574617
-2645,Unpaid working time by status in employment and sex,Average hours per week,Paraguay,PRY,2016,Employers,18.39268112,11.27879143,7.113889689999999,1.6307315579112538
-2645,Unpaid working time by status in employment and sex,Average hours per week,Paraguay,PRY,2016,Employees,20.19539452,9.005339623,11.190054897000001,2.2426022077412995
-2645,Unpaid working time by status in employment and sex,Average hours per week,Paraguay,PRY,2016,Self Employed,37.34119797,19.34557915,17.995618820000004,1.9302186654877171
-2645,Unpaid working time by status in employment and sex,Average hours per week,Paraguay,PRY,2016,Unpaid work,35.81030273,25.55080414,10.259498589999996,1.4015332955387758
-2645,Unpaid working time by status in employment and sex,Average hours per week,Paraguay,PRY,2016,Serviced,22.51588821,NA,NA,NA
-2645,Unpaid working time by status in employment and sex,Average hours per week,Paraguay,PRY,2016,Total,28.92603683,12.95497894,15.97105789,2.2328123390990244
-2645,Unpaid working time by status in employment and sex,Average hours per week,Mexico,MEX,2019,Employers,38.95098877,18.37759781,20.57339096,2.1194820548747226
-2645,Unpaid working time by status in employment and sex,Average hours per week,Mexico,MEX,2019,Employees,35.50921249,16.11534119,19.393871300000004,2.2034415574170048
-2645,Unpaid working time by status in employment and sex,Average hours per week,Mexico,MEX,2019,Self Employed,47.84867477,19.15271759,28.69595718,2.4982707829923156
-2645,Unpaid working time by status in employment and sex,Average hours per week,Mexico,MEX,2019,Unpaid work,44.50008774,18.96050072,25.53958702,2.346989058841691
-2645,Unpaid working time by status in employment and sex,Average hours per week,Mexico,MEX,2019,Total,42.836586,17.21439362,25.622192379999998,2.488416783396405
-2645,Unpaid working time by status in employment and sex,Average hours per week,Brazil,BRA,2019,Employers,16.72514915,10.06560326,6.65954589,1.6616141842649976
-2645,Unpaid working time by status in employment and sex,Average hours per week,Brazil,BRA,2019,Employees,17.19191551,10.9073,6.284615510000002,1.5761843453466946
-2645,Unpaid working time by status in employment and sex,Average hours per week,Brazil,BRA,2019,Self Employed,22.62997627,12.48277855,10.14719772,1.8128957570908761
-2645,Unpaid working time by status in employment and sex,Average hours per week,Brazil,BRA,2019,Unpaid work,25.29009247,11.60581112,13.684281350000001,2.179088752049241
-2645,Unpaid working time by status in employment and sex,Average hours per week,Brazil,BRA,2019,Serviced,21.52955818,14.74772549,6.781832689999998,1.4598561788120181
-2645,Unpaid working time by status in employment and sex,Average hours per week,Brazil,BRA,2019,Total,22.5485096,12.33250904,10.21600056,1.8283797341534322
-2645,Unpaid working time by status in employment and sex,Average hours per week,Colombia,COL,2021,Employers,31.20409966,16.22131538,14.98278428,1.9236479242905886
-2645,Unpaid working time by status in employment and sex,Average hours per week,Colombia,COL,2021,Employees,26.48940849,16.1369133,10.352495189999999,1.6415412289536189
-2645,Unpaid working time by status in employment and sex,Average hours per week,Colombia,COL,2021,Self Employed,31.92597008,16.0948391,15.831130979999998,1.9836153615229366
-2645,Unpaid working time by status in employment and sex,Average hours per week,Colombia,COL,2021,Unpaid work,34.66134644,14.83344173,19.827904710000002,2.3367029089344054
-2645,Unpaid working time by status in employment and sex,Average hours per week,Colombia,COL,2021,Serviced,29.22890282,NA,NA,NA
-2645,Unpaid working time by status in employment and sex,Average hours per week,Colombia,COL,2021,Total,35.39907455,16.89877129,18.500303260000003,2.094772095705427
-2645,Unpaid working time by status in employment and sex,Average hours per week,Dominican Republic,DOM,2021,Employers,27.08469391,12.77023888,14.314455029999998,2.1209230433753636
-2645,Unpaid working time by status in employment and sex,Average hours per week,Dominican Republic,DOM,2021,Employees,26.600780489999998,12.0530901,14.547690389999998,2.2069676961926965
-2645,Unpaid working time by status in employment and sex,Average hours per week,Dominican Republic,DOM,2021,Self Employed,28.38485909,11.99864674,16.38621235,2.3656717049076152
-2645,Unpaid working time by status in employment and sex,Average hours per week,Dominican Republic,DOM,2021,Unpaid work,23.57507706,11.00201702,12.573060040000001,2.1427959088905317
-2645,Unpaid working time by status in employment and sex,Average hours per week,Dominican Republic,DOM,2021,Serviced,23.03790283,11.84000015,11.19790268,1.9457687954505642
-2645,Unpaid working time by status in employment and sex,Average hours per week,Dominican Republic,DOM,2021,Total,25.93222427,11.92718124,14.00504303,2.1742123095297243
-2645,Unpaid working time by status in employment and sex,Average hours per week,Argentina,ARG,2021,Employees,28.24842453,19.82630157,8.422122960000003,1.424795463251899
-2645,Unpaid working time by status in employment and sex,Average hours per week,Argentina,ARG,2021,Self Employed,30.36259079,19.8272419,10.535348889999998,1.5313572580158008
-2645,Unpaid working time by status in employment and sex,Average hours per week,Argentina,ARG,2021,Unpaid work,43.30503082,NA,NA,NA
-2645,Unpaid working time by status in employment and sex,Average hours per week,Argentina,ARG,2021,Serviced,31.74474907,NA,NA,NA
-2645,Unpaid working time by status in employment and sex,Average hours per week,Argentina,ARG,2021,Total,34.26882172,21.34082794,12.927993779999998,1.6057868896346108
-2645,Unpaid working time by status in employment and sex,Average hours per week,Guatemala,GTM,2022,Employers,41.85509872,16.84900856,25.00609016,2.4841282839255676
-2645,Unpaid working time by status in employment and sex,Average hours per week,Guatemala,GTM,2022,Employees,34.61645126,13.64924335,20.96720791,2.536144339458934
-2645,Unpaid working time by status in employment and sex,Average hours per week,Guatemala,GTM,2022,Self Employed,42.28376389,17.05831528,25.225448610000004,2.478777252966801
-2645,Unpaid working time by status in employment and sex,Average hours per week,Guatemala,GTM,2022,Unpaid work,38.43274307,17.12675667,21.305986400000002,2.244017580825477
-2645,Unpaid working time by status in employment and sex,Average hours per week,Guatemala,GTM,2022,Serviced,32.11116028,NA,NA,NA
-2645,Unpaid working time by status in employment and sex,Average hours per week,Costa Rica,CRI,2022,Employers,34.20171356,19.77361488,14.428098680000002,1.7296641897579024
-2645,Unpaid working time by status in employment and sex,Average hours per week,Costa Rica,CRI,2022,Employees,27.95765686,16.06387329,11.89378357,1.740405713820219
-2645,Unpaid working time by status in employment and sex,Average hours per week,Costa Rica,CRI,2022,Total,35.18754196,18.15541649,17.032125469999997,1.9381291516711439
-2645,Unpaid working time by status in employment and sex,Average hours per week,Uruguay,URY,2022,Employers,36.7,18.4,18.300000000000004,1.9945652173913047
-2645,Unpaid working time by status in employment and sex,Average hours per week,Uruguay,URY,2022,Employees,32.3,20.8,11.499999999999996,1.5528846153846152
-2645,Unpaid working time by status in employment and sex,Average hours per week,Uruguay,URY,2022,Self Employed,40.9,21.8,19.099999999999998,1.8761467889908257
-2645,Unpaid working time by status in employment and sex,Average hours per week,Uruguay,URY,2022,Total,34.9,21,13.899999999999999,1.6619047619047618
-2645,Unpaid working time by status in employment and sex,Average hours per week,Chile,CHL,2023,Employers,41.7,23.5,18.200000000000003,1.7744680851063832
-2645,Unpaid working time by status in employment and sex,Average hours per week,Chile,CHL,2023,Employees,33.2,20.1,13.100000000000001,1.6517412935323383
-2645,Unpaid working time by status in employment and sex,Average hours per week,Chile,CHL,2023,Self Employed,42.9,24.3,18.599999999999998,1.765432098765432
-2645,Unpaid working time by status in employment and sex,Average hours per week,Chile,CHL,2023,Unpaid work,49,23.2,25.8,2.1120689655172415
-2645,Unpaid working time by status in employment and sex,Average hours per week,Chile,CHL,2023,Serviced,34.8,23.4,11.399999999999999,1.4871794871794872
-2645,Unpaid working time by status in employment and sex,Average hours per week,Chile,CHL,2023,Total,35.7,20.6,15.100000000000001,1.7330097087378642
-2645,Unpaid working time by status in employment and sex,Average hours per week,El Salvador,SLV,2022,Employers,31.1,26.6,4.5,1.169172932330827
-2645,Unpaid working time by status in employment and sex,Average hours per week,El Salvador,SLV,2022,Employees,31.6,25.1,6.5,1.2589641434262948
-2645,Unpaid working time by status in employment and sex,Average hours per week,El Salvador,SLV,2022,Self Employed,43.3,30.1,13.199999999999996,1.4385382059800662
-2645,Unpaid working time by status in employment and sex,Average hours per week,El Salvador,SLV,2022,Unpaid work,43.8,29.3,14.499999999999996,1.4948805460750851
-2645,Unpaid working time by status in employment and sex,Average hours per week,El Salvador,SLV,2022,Serviced,40.1,26.9,13.200000000000003,1.4907063197026023
-2645,Unpaid working time by status in employment and sex,Average hours per week,El Salvador,SLV,2022,Total,45.3,26.8,18.499999999999996,1.6902985074626864
-2645,Unpaid working time by status in employment and sex,Average hours per week,Peru,PER,2024,Employers,25.8,16.7,9.100000000000001,1.5449101796407188
-2645,Unpaid working time by status in employment and sex,Average hours per week,Peru,PER,2024,Employees,26.6,13.6,13.000000000000002,1.9558823529411766
-2645,Unpaid working time by status in employment and sex,Average hours per week,Peru,PER,2024,Self Employed,30.4,17.1,13.299999999999997,1.7777777777777775
-2645,Unpaid working time by status in employment and sex,Average hours per week,Peru,PER,2024,Unpaid work,38.7,18.4,20.300000000000004,2.1032608695652177
-2645,Unpaid working time by status in employment and sex,Average hours per week,Peru,PER,2024,Serviced,39.6,20,19.6,1.98
-2645,Unpaid working time by status in employment and sex,Average hours per week,Peru,PER,2024,Total,38.5,17.1,21.4,2.251461988304093
+indicator_id,indicator_name,unit,country,iso3,year,occupational_category,Women,Men,few_obs,gap,ratio
+2645,Unpaid working time by status in employment and sex,Average hours per week,Ecuador,ECU,2012,Employers,33.49549103,12.04372787,FALSE,21.45176316,2.7811564153184407
+2645,Unpaid working time by status in employment and sex,Average hours per week,Ecuador,ECU,2012,Employees,30.01453781,9.733430862,FALSE,20.281106948,3.083654493009127
+2645,Unpaid working time by status in employment and sex,Average hours per week,Ecuador,ECU,2012,Self Employed,45.08341599,14.02637386,FALSE,31.05704213,3.2141889585994536
+2645,Unpaid working time by status in employment and sex,Average hours per week,Ecuador,ECU,2012,Unpaid work,42.67516708,10.97736645,FALSE,31.697800630000003,3.8875596687400376
+2645,Unpaid working time by status in employment and sex,Average hours per week,Ecuador,ECU,2012,Serviced,33.81810761,14.86582661,FALSE,18.952281,2.274889146578039
+2645,Unpaid working time by status in employment and sex,Average hours per week,Ecuador,ECU,2012,Total,37.95204926,11.00463295,FALSE,26.94741631,3.448733768080834
+2645,Unpaid working time by status in employment and sex,Average hours per week,Honduras,HND,2009,Employers,25.22123146,13.98943901,FALSE,11.231792449999999,1.8028765443683077
+2645,Unpaid working time by status in employment and sex,Average hours per week,Honduras,HND,2009,Employees,23.15665245,14.22877312,FALSE,8.92787933,1.6274525044925308
+2645,Unpaid working time by status in employment and sex,Average hours per week,Honduras,HND,2009,Self Employed,30.81141853,13.60464954,FALSE,17.20676899,2.2647712048303155
+2645,Unpaid working time by status in employment and sex,Average hours per week,Honduras,HND,2009,Unpaid work,27.27878189,11.87061787,FALSE,15.408164020000001,2.2980085947286923
+2645,Unpaid working time by status in employment and sex,Average hours per week,Honduras,HND,2009,Serviced,23.55132675,13.20467377,FALSE,10.346652980000002,1.7835599091820655
+2645,Unpaid working time by status in employment and sex,Average hours per week,Honduras,HND,2009,Total,30.60923386,14.09420109,FALSE,16.515032769999998,2.1717608301840965
+2645,Unpaid working time by status in employment and sex,Average hours per week,Panama,PAN,2011,Employers,NA,14.66003895,FALSE,NA,NA
+2645,Unpaid working time by status in employment and sex,Average hours per week,Panama,PAN,2011,Employees,26.04604149,12.8845253,FALSE,13.16151619,2.021497950723881
+2645,Unpaid working time by status in employment and sex,Average hours per week,Panama,PAN,2011,Self Employed,34.258461,14.9182806,FALSE,19.340180399999998,2.2964081396886984
+2645,Unpaid working time by status in employment and sex,Average hours per week,Panama,PAN,2011,Serviced,29.70129776,NA,FALSE,NA,NA
+2645,Unpaid working time by status in employment and sex,Average hours per week,Panama,PAN,2011,Total,31.53752708,14.01305199,FALSE,17.524475090000003,2.250582321574617
+2645,Unpaid working time by status in employment and sex,Average hours per week,Paraguay,PRY,2016,Employers,18.39268112,11.27879143,FALSE,7.113889689999999,1.6307315579112538
+2645,Unpaid working time by status in employment and sex,Average hours per week,Paraguay,PRY,2016,Employees,20.19539452,9.005339623,FALSE,11.190054897000001,2.2426022077412995
+2645,Unpaid working time by status in employment and sex,Average hours per week,Paraguay,PRY,2016,Self Employed,37.34119797,19.34557915,FALSE,17.995618820000004,1.9302186654877171
+2645,Unpaid working time by status in employment and sex,Average hours per week,Paraguay,PRY,2016,Unpaid work,35.81030273,25.55080414,FALSE,10.259498589999996,1.4015332955387758
+2645,Unpaid working time by status in employment and sex,Average hours per week,Paraguay,PRY,2016,Serviced,22.51588821,NA,FALSE,NA,NA
+2645,Unpaid working time by status in employment and sex,Average hours per week,Paraguay,PRY,2016,Total,28.92603683,12.95497894,FALSE,15.97105789,2.2328123390990244
+2645,Unpaid working time by status in employment and sex,Average hours per week,Mexico,MEX,2019,Employers,38.95098877,18.37759781,FALSE,20.57339096,2.1194820548747226
+2645,Unpaid working time by status in employment and sex,Average hours per week,Mexico,MEX,2019,Employees,35.50921249,16.11534119,FALSE,19.393871300000004,2.2034415574170048
+2645,Unpaid working time by status in employment and sex,Average hours per week,Mexico,MEX,2019,Self Employed,47.84867477,19.15271759,FALSE,28.69595718,2.4982707829923156
+2645,Unpaid working time by status in employment and sex,Average hours per week,Mexico,MEX,2019,Unpaid work,44.50008774,18.96050072,FALSE,25.53958702,2.346989058841691
+2645,Unpaid working time by status in employment and sex,Average hours per week,Mexico,MEX,2019,Total,42.836586,17.21439362,FALSE,25.622192379999998,2.488416783396405
+2645,Unpaid working time by status in employment and sex,Average hours per week,Brazil,BRA,2019,Employers,16.72514915,10.06560326,FALSE,6.65954589,1.6616141842649976
+2645,Unpaid working time by status in employment and sex,Average hours per week,Brazil,BRA,2019,Employees,17.19191551,10.9073,FALSE,6.284615510000002,1.5761843453466946
+2645,Unpaid working time by status in employment and sex,Average hours per week,Brazil,BRA,2019,Self Employed,22.62997627,12.48277855,FALSE,10.14719772,1.8128957570908761
+2645,Unpaid working time by status in employment and sex,Average hours per week,Brazil,BRA,2019,Unpaid work,25.29009247,11.60581112,FALSE,13.684281350000001,2.179088752049241
+2645,Unpaid working time by status in employment and sex,Average hours per week,Brazil,BRA,2019,Serviced,21.52955818,14.74772549,FALSE,6.781832689999998,1.4598561788120181
+2645,Unpaid working time by status in employment and sex,Average hours per week,Brazil,BRA,2019,Total,22.5485096,12.33250904,FALSE,10.21600056,1.8283797341534322
+2645,Unpaid working time by status in employment and sex,Average hours per week,Colombia,COL,2021,Employers,31.20409966,16.22131538,FALSE,14.98278428,1.9236479242905886
+2645,Unpaid working time by status in employment and sex,Average hours per week,Colombia,COL,2021,Employees,26.48940849,16.1369133,FALSE,10.352495189999999,1.6415412289536189
+2645,Unpaid working time by status in employment and sex,Average hours per week,Colombia,COL,2021,Self Employed,31.92597008,16.0948391,FALSE,15.831130979999998,1.9836153615229366
+2645,Unpaid working time by status in employment and sex,Average hours per week,Colombia,COL,2021,Unpaid work,34.66134644,14.83344173,FALSE,19.827904710000002,2.3367029089344054
+2645,Unpaid working time by status in employment and sex,Average hours per week,Colombia,COL,2021,Serviced,29.22890282,NA,FALSE,NA,NA
+2645,Unpaid working time by status in employment and sex,Average hours per week,Colombia,COL,2021,Total,35.39907455,16.89877129,FALSE,18.500303260000003,2.094772095705427
+2645,Unpaid working time by status in employment and sex,Average hours per week,Dominican Republic,DOM,2021,Employers,27.08469391,12.77023888,FALSE,14.314455029999998,2.1209230433753636
+2645,Unpaid working time by status in employment and sex,Average hours per week,Dominican Republic,DOM,2021,Employees,26.600780489999998,12.0530901,FALSE,14.547690389999998,2.2069676961926965
+2645,Unpaid working time by status in employment and sex,Average hours per week,Dominican Republic,DOM,2021,Self Employed,28.38485909,11.99864674,FALSE,16.38621235,2.3656717049076152
+2645,Unpaid working time by status in employment and sex,Average hours per week,Dominican Republic,DOM,2021,Unpaid work,23.57507706,11.00201702,FALSE,12.573060040000001,2.1427959088905317
+2645,Unpaid working time by status in employment and sex,Average hours per week,Dominican Republic,DOM,2021,Serviced,23.03790283,11.84000015,FALSE,11.19790268,1.9457687954505642
+2645,Unpaid working time by status in employment and sex,Average hours per week,Dominican Republic,DOM,2021,Total,25.93222427,11.92718124,FALSE,14.00504303,2.1742123095297243
+2645,Unpaid working time by status in employment and sex,Average hours per week,Argentina,ARG,2021,Employees,28.24842453,19.82630157,FALSE,8.422122960000003,1.424795463251899
+2645,Unpaid working time by status in employment and sex,Average hours per week,Argentina,ARG,2021,Self Employed,30.36259079,19.8272419,FALSE,10.535348889999998,1.5313572580158008
+2645,Unpaid working time by status in employment and sex,Average hours per week,Argentina,ARG,2021,Unpaid work,43.30503082,NA,FALSE,NA,NA
+2645,Unpaid working time by status in employment and sex,Average hours per week,Argentina,ARG,2021,Serviced,31.74474907,NA,FALSE,NA,NA
+2645,Unpaid working time by status in employment and sex,Average hours per week,Argentina,ARG,2021,Total,34.26882172,21.34082794,FALSE,12.927993779999998,1.6057868896346108
+2645,Unpaid working time by status in employment and sex,Average hours per week,Guatemala,GTM,2022,Employers,41.85509872,16.84900856,FALSE,25.00609016,2.4841282839255676
+2645,Unpaid working time by status in employment and sex,Average hours per week,Guatemala,GTM,2022,Employees,34.61645126,13.64924335,FALSE,20.96720791,2.536144339458934
+2645,Unpaid working time by status in employment and sex,Average hours per week,Guatemala,GTM,2022,Self Employed,42.28376389,17.05831528,FALSE,25.225448610000004,2.478777252966801
+2645,Unpaid working time by status in employment and sex,Average hours per week,Guatemala,GTM,2022,Unpaid work,38.43274307,17.12675667,FALSE,21.305986400000002,2.244017580825477
+2645,Unpaid working time by status in employment and sex,Average hours per week,Guatemala,GTM,2022,Serviced,32.11116028,NA,FALSE,NA,NA
+2645,Unpaid working time by status in employment and sex,Average hours per week,Costa Rica,CRI,2022,Employers,34.20171356,19.77361488,FALSE,14.428098680000002,1.7296641897579024
+2645,Unpaid working time by status in employment and sex,Average hours per week,Costa Rica,CRI,2022,Employees,27.95765686,16.06387329,FALSE,11.89378357,1.740405713820219
+2645,Unpaid working time by status in employment and sex,Average hours per week,Costa Rica,CRI,2022,Total,35.18754196,18.15541649,FALSE,17.032125469999997,1.9381291516711439
+2645,Unpaid working time by status in employment and sex,Average hours per week,Uruguay,URY,2022,Employers,36.7,18.4,FALSE,18.300000000000004,1.9945652173913047
+2645,Unpaid working time by status in employment and sex,Average hours per week,Uruguay,URY,2022,Employees,32.3,20.8,FALSE,11.499999999999996,1.5528846153846152
+2645,Unpaid working time by status in employment and sex,Average hours per week,Uruguay,URY,2022,Self Employed,40.9,21.8,FALSE,19.099999999999998,1.8761467889908257
+2645,Unpaid working time by status in employment and sex,Average hours per week,Uruguay,URY,2022,Total,34.9,21,FALSE,13.899999999999999,1.6619047619047618
+2645,Unpaid working time by status in employment and sex,Average hours per week,Chile,CHL,2023,Employers,41.7,23.5,FALSE,18.200000000000003,1.7744680851063832
+2645,Unpaid working time by status in employment and sex,Average hours per week,Chile,CHL,2023,Employees,33.2,20.1,FALSE,13.100000000000001,1.6517412935323383
+2645,Unpaid working time by status in employment and sex,Average hours per week,Chile,CHL,2023,Self Employed,42.9,24.3,FALSE,18.599999999999998,1.765432098765432
+2645,Unpaid working time by status in employment and sex,Average hours per week,Chile,CHL,2023,Unpaid work,49,23.2,FALSE,25.8,2.1120689655172415
+2645,Unpaid working time by status in employment and sex,Average hours per week,Chile,CHL,2023,Serviced,34.8,23.4,FALSE,11.399999999999999,1.4871794871794872
+2645,Unpaid working time by status in employment and sex,Average hours per week,Chile,CHL,2023,Total,35.7,20.6,FALSE,15.100000000000001,1.7330097087378642
+2645,Unpaid working time by status in employment and sex,Average hours per week,El Salvador,SLV,2022,Employers,31.1,26.6,FALSE,4.5,1.169172932330827
+2645,Unpaid working time by status in employment and sex,Average hours per week,El Salvador,SLV,2022,Employees,31.6,25.1,FALSE,6.5,1.2589641434262948
+2645,Unpaid working time by status in employment and sex,Average hours per week,El Salvador,SLV,2022,Self Employed,43.3,30.1,FALSE,13.199999999999996,1.4385382059800662
+2645,Unpaid working time by status in employment and sex,Average hours per week,El Salvador,SLV,2022,Unpaid work,43.8,29.3,FALSE,14.499999999999996,1.4948805460750851
+2645,Unpaid working time by status in employment and sex,Average hours per week,El Salvador,SLV,2022,Serviced,40.1,26.9,TRUE,13.200000000000003,1.4907063197026023
+2645,Unpaid working time by status in employment and sex,Average hours per week,El Salvador,SLV,2022,Total,45.3,26.8,FALSE,18.499999999999996,1.6902985074626864
+2645,Unpaid working time by status in employment and sex,Average hours per week,Peru,PER,2024,Employers,25.8,16.7,FALSE,9.100000000000001,1.5449101796407188
+2645,Unpaid working time by status in employment and sex,Average hours per week,Peru,PER,2024,Employees,26.6,13.6,FALSE,13.000000000000002,1.9558823529411766
+2645,Unpaid working time by status in employment and sex,Average hours per week,Peru,PER,2024,Self Employed,30.4,17.1,FALSE,13.299999999999997,1.7777777777777775
+2645,Unpaid working time by status in employment and sex,Average hours per week,Peru,PER,2024,Unpaid work,38.7,18.4,FALSE,20.300000000000004,2.1032608695652177
+2645,Unpaid working time by status in employment and sex,Average hours per week,Peru,PER,2024,Serviced,39.6,20,TRUE,19.6,1.98
+2645,Unpaid working time by status in employment and sex,Average hours per week,Peru,PER,2024,Total,38.5,17.1,FALSE,21.4,2.251461988304093

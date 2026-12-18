@@ -1,44 +1,44 @@
-indicator_id,indicator_name,unit,country,iso3,year,type_of_unpaid_work,Men,Women,gap,ratio
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Ecuador,ECU,2012,Unpaid domestic work,3.795632,15.938068,12.142436,4.199055124416698
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Ecuador,ECU,2012,Unpaid care work,0.9,3.8,2.9,4.222222222222222
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Ecuador,ECU,2012,Unpaid work total,4.721923,19.745049,15.023126000000001,4.181569458036482
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Honduras,HND,2009,Unpaid domestic work,2.231215,12.001757,9.770541999999999,5.379023088317351
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Honduras,HND,2009,Unpaid care work,1.3992619,1.804339,0.40507709999999997,1.289493410776067
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Honduras,HND,2009,Unpaid work total,2.966865,15.503144,12.536279,5.225429535890578
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Panama,PAN,2011,Unpaid domestic work,6.379901,13.8222,7.442299,2.166522646668028
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Panama,PAN,2011,Unpaid care work,1.2,4.1,2.8999999999999995,3.4166666666666665
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Panama,PAN,2011,Unpaid work total,7.571841,17.951641,10.3798,2.3708423090236574
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Paraguay,PRY,2016,Unpaid domestic work,2.349317,10.115991,7.766673999999999,4.305928489003399
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Paraguay,PRY,2016,Unpaid care work,2,4.9,2.9000000000000004,2.45
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Paraguay,PRY,2016,Unpaid work total,4.386196,15.002509,10.616313,3.4203918383948184
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Cuba,CUB,2016,Unpaid domestic work,10.410714,15.928571,5.517856999999999,1.5300171534824605
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Cuba,CUB,2016,Unpaid care work,2.06,5.07,3.0100000000000002,2.4611650485436893
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Cuba,CUB,2016,Unpaid work total,12.470238,21,8.529762,1.6840095594005504
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Mexico,MEX,2019,Unpaid domestic work,6.837079,19.12698,12.289901,2.797536784348989
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Mexico,MEX,2019,Unpaid care work,1.9287,5.0529,3.1242,2.619847565717841
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Mexico,MEX,2019,Unpaid work total,8.765821,24.179899,15.414077999999998,2.7584294728354593
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Argentina,ARG,2021,Unpaid domestic work,6.602192402,12.52974129,5.9275488880000005,1.897815229711326
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Argentina,ARG,2021,Unpaid care work,2.629665136,6.04369688,3.414031744,2.298276231928566
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Argentina,ARG,2021,Unpaid work total,9.2318573,18.57343864,9.34158134,2.011885370021913
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Guatemala,GTM,2022,Unpaid domestic work,2.4671102,16.014229,13.5471188,6.491087832233842
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Guatemala,GTM,2022,Unpaid care work,1.4092804,6.220006,4.8107256,4.413604276338477
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Guatemala,GTM,2022,Unpaid work total,3.8763905,22.234236,18.3578455,5.73580912449352
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Colombia,COL,2021,Unpaid domestic work,4.585319519,14.93805599,10.352736471,3.257800449478339
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Colombia,COL,2021,Unpaid care work,1.419400215,4.080261707,2.660861492,2.874637937827845
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Colombia,COL,2021,Unpaid work total,6.004720211,19.01831818,13.013597969000001,3.167228032566862
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Costa Rica,CRI,2022,Unpaid work total,9.601222038,20.07978058,10.478558542000002,2.0913775871995934
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Dominican Republic,DOM,2021,Unpaid domestic work,4.525273323,10.12921429,5.603940967,2.2383651918918575
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Dominican Republic,DOM,2021,Unpaid care work,1.399728656,4.307523727,2.9077950710000007,3.0773991148467283
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Dominican Republic,DOM,2021,Unpaid work total,5.925002098,14.43673897,8.511736872,2.4365795541022948
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Uruguay,URY,2022,Unpaid domestic work,5.6,11.1,5.5,1.9821428571428572
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Uruguay,URY,2022,Unpaid care work,1.6,3.5,1.9,2.1875
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Uruguay,URY,2022,Unpaid work total,7.2,14.6,7.3999999999999995,2.0277777777777777
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Chile,CHL,2023,Unpaid domestic work,9,15.3,6.300000000000001,1.7000000000000002
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Chile,CHL,2023,Unpaid care work,2.6,5.4,2.8000000000000003,2.076923076923077
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Chile,CHL,2023,Unpaid work total,11.5,20.7,9.2,1.8
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,El Salvador,SLV,2022,Unpaid domestic work,6,17.1,11.100000000000001,2.85
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,El Salvador,SLV,2022,Unpaid care work,3.3,6.1,2.8,1.8484848484848484
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,El Salvador,SLV,2022,Unpaid work total,9.2,23.2,14,2.5217391304347827
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Peru,PER,2024,Unpaid domestic work,4.5,13.3,8.8,2.9555555555555557
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Peru,PER,2024,Unpaid care work,2,5.5,3.5,2.75
-3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Peru,PER,2024,Unpaid work total,6.5,18.8,12.3,2.8923076923076922
+indicator_id,indicator_name,unit,country,iso3,year,type_of_unpaid_work,Men,Women,few_obs,gap,ratio
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Ecuador,ECU,2012,Unpaid domestic work,3.795632,15.938068,FALSE,12.142436,4.199055124416698
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Ecuador,ECU,2012,Unpaid care work,0.9,3.8,FALSE,2.9,4.222222222222222
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Ecuador,ECU,2012,Unpaid work total,4.721923,19.745049,FALSE,15.023126000000001,4.181569458036482
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Honduras,HND,2009,Unpaid domestic work,2.231215,12.001757,FALSE,9.770541999999999,5.379023088317351
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Honduras,HND,2009,Unpaid care work,1.3992619,1.804339,FALSE,0.40507709999999997,1.289493410776067
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Honduras,HND,2009,Unpaid work total,2.966865,15.503144,FALSE,12.536279,5.225429535890578
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Panama,PAN,2011,Unpaid domestic work,6.379901,13.8222,FALSE,7.442299,2.166522646668028
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Panama,PAN,2011,Unpaid care work,1.2,4.1,FALSE,2.8999999999999995,3.4166666666666665
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Panama,PAN,2011,Unpaid work total,7.571841,17.951641,FALSE,10.3798,2.3708423090236574
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Paraguay,PRY,2016,Unpaid domestic work,2.349317,10.115991,FALSE,7.766673999999999,4.305928489003399
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Paraguay,PRY,2016,Unpaid care work,2,4.9,FALSE,2.9000000000000004,2.45
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Paraguay,PRY,2016,Unpaid work total,4.386196,15.002509,FALSE,10.616313,3.4203918383948184
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Cuba,CUB,2016,Unpaid domestic work,10.410714,15.928571,FALSE,5.517856999999999,1.5300171534824605
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Cuba,CUB,2016,Unpaid care work,2.06,5.07,FALSE,3.0100000000000002,2.4611650485436893
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Cuba,CUB,2016,Unpaid work total,12.470238,21,FALSE,8.529762,1.6840095594005504
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Mexico,MEX,2019,Unpaid domestic work,6.837079,19.12698,FALSE,12.289901,2.797536784348989
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Mexico,MEX,2019,Unpaid care work,1.9287,5.0529,FALSE,3.1242,2.619847565717841
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Mexico,MEX,2019,Unpaid work total,8.765821,24.179899,FALSE,15.414077999999998,2.7584294728354593
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Argentina,ARG,2021,Unpaid domestic work,6.602192402,12.52974129,FALSE,5.9275488880000005,1.897815229711326
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Argentina,ARG,2021,Unpaid care work,2.629665136,6.04369688,FALSE,3.414031744,2.298276231928566
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Argentina,ARG,2021,Unpaid work total,9.2318573,18.57343864,FALSE,9.34158134,2.011885370021913
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Guatemala,GTM,2022,Unpaid domestic work,2.4671102,16.014229,FALSE,13.5471188,6.491087832233842
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Guatemala,GTM,2022,Unpaid care work,1.4092804,6.220006,FALSE,4.8107256,4.413604276338477
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Guatemala,GTM,2022,Unpaid work total,3.8763905,22.234236,FALSE,18.3578455,5.73580912449352
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Colombia,COL,2021,Unpaid domestic work,4.585319519,14.93805599,FALSE,10.352736471,3.257800449478339
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Colombia,COL,2021,Unpaid care work,1.419400215,4.080261707,FALSE,2.660861492,2.874637937827845
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Colombia,COL,2021,Unpaid work total,6.004720211,19.01831818,FALSE,13.013597969000001,3.167228032566862
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Costa Rica,CRI,2022,Unpaid work total,9.601222038,20.07978058,FALSE,10.478558542000002,2.0913775871995934
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Dominican Republic,DOM,2021,Unpaid domestic work,4.525273323,10.12921429,FALSE,5.603940967,2.2383651918918575
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Dominican Republic,DOM,2021,Unpaid care work,1.399728656,4.307523727,FALSE,2.9077950710000007,3.0773991148467283
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Dominican Republic,DOM,2021,Unpaid work total,5.925002098,14.43673897,FALSE,8.511736872,2.4365795541022948
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Uruguay,URY,2022,Unpaid domestic work,5.6,11.1,FALSE,5.5,1.9821428571428572
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Uruguay,URY,2022,Unpaid care work,1.6,3.5,FALSE,1.9,2.1875
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Uruguay,URY,2022,Unpaid work total,7.2,14.6,FALSE,7.3999999999999995,2.0277777777777777
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Chile,CHL,2023,Unpaid domestic work,9,15.3,FALSE,6.300000000000001,1.7000000000000002
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Chile,CHL,2023,Unpaid care work,2.6,5.4,FALSE,2.8000000000000003,2.076923076923077
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Chile,CHL,2023,Unpaid work total,11.5,20.7,FALSE,9.2,1.8
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,El Salvador,SLV,2022,Unpaid domestic work,6,17.1,FALSE,11.100000000000001,2.85
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,El Salvador,SLV,2022,Unpaid care work,3.3,6.1,FALSE,2.8,1.8484848484848484
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,El Salvador,SLV,2022,Unpaid work total,9.2,23.2,FALSE,14,2.5217391304347827
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Peru,PER,2024,Unpaid domestic work,4.5,13.3,FALSE,8.8,2.9555555555555557
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Peru,PER,2024,Unpaid care work,2,5.5,FALSE,3.5,2.75
+3358,"Proportion of time spent on unpaid domestic and care work, by type of unpaid work and sex",Percentages,Peru,PER,2024,Unpaid work total,6.5,18.8,FALSE,12.3,2.8923076923076922

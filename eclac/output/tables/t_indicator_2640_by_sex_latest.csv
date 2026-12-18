@@ -1,17 +1,17 @@
-indicator_id,indicator_name,unit,country,iso3,year,Women,Men,gap,ratio
-2640,Unpaid working time by sex,Average hours per week,Ecuador,ECU,2012,37.95204926,11.00463295,26.94741631,3.448733768080834
-2640,Unpaid working time by sex,Average hours per week,Honduras,HND,2009,30.60923386,14.09420109,16.515032769999998,2.1717608301840965
-2640,Unpaid working time by sex,Average hours per week,Paraguay,PRY,2016,28.92603683,12.95497894,15.97105789,2.2328123390990244
-2640,Unpaid working time by sex,Average hours per week,Cuba,CUB,2016,35.28,20.95,14.330000000000002,1.6840095465393796
-2640,Unpaid working time by sex,Average hours per week,Panama,PAN,2011,31.53752708,14.01305199,17.524475090000003,2.250582321574617
-2640,Unpaid working time by sex,Average hours per week,Mexico,MEX,2019,42.836586,17.21439362,25.622192379999998,2.488416783396405
-2640,Unpaid working time by sex,Average hours per week,Brazil,BRA,2019,22.5485096,12.33250904,10.21600056,1.8283797341534322
-2640,Unpaid working time by sex,Average hours per week,Colombia,COL,2021,35.567,17.118,18.449,2.077754410561982
-2640,Unpaid working time by sex,Average hours per week,Dominican Republic,DOM,2021,25.93222427,11.92718124,14.00504303,2.1742123095297243
-2640,Unpaid working time by sex,Average hours per week,Argentina,ARG,2021,34.26882172,21.34082794,12.927993779999998,1.6057868896346108
-2640,Unpaid working time by sex,Average hours per week,Guatemala,GTM,2022,44.40042877,15.88731098,28.513117789999995,2.794710119660539
-2640,Unpaid working time by sex,Average hours per week,Costa Rica,CRI,2022,35.18754196,18.15541649,17.032125469999997,1.9381291516711439
-2640,Unpaid working time by sex,Average hours per week,Uruguay,URY,2022,34.90673065,20.95878792,13.947942730000001,1.6654937672559837
-2640,Unpaid working time by sex,Average hours per week,Chile,CHL,2023,35.6,20.1,15.5,1.771144278606965
-2640,Unpaid working time by sex,Average hours per week,El Salvador,SLV,2022,45.3,26.8,18.499999999999996,1.6902985074626864
-2640,Unpaid working time by sex,Average hours per week,Peru,PER,2024,38.5,17.1,21.4,2.251461988304093
+indicator_id,indicator_name,unit,country,iso3,year,Women,Men,few_obs,gap,ratio
+2640,Unpaid working time by sex,Average hours per week,Ecuador,ECU,2012,37.95204926,11.00463295,FALSE,26.94741631,3.448733768080834
+2640,Unpaid working time by sex,Average hours per week,Honduras,HND,2009,30.60923386,14.09420109,FALSE,16.515032769999998,2.1717608301840965
+2640,Unpaid working time by sex,Average hours per week,Paraguay,PRY,2016,28.92603683,12.95497894,FALSE,15.97105789,2.2328123390990244
+2640,Unpaid working time by sex,Average hours per week,Cuba,CUB,2016,35.28,20.95,FALSE,14.330000000000002,1.6840095465393796
+2640,Unpaid working time by sex,Average hours per week,Panama,PAN,2011,31.53752708,14.01305199,FALSE,17.524475090000003,2.250582321574617
+2640,Unpaid working time by sex,Average hours per week,Mexico,MEX,2019,42.836586,17.21439362,FALSE,25.622192379999998,2.488416783396405
+2640,Unpaid working time by sex,Average hours per week,Brazil,BRA,2019,22.5485096,12.33250904,FALSE,10.21600056,1.8283797341534322
+2640,Unpaid working time by sex,Average hours per week,Colombia,COL,2021,35.567,17.118,FALSE,18.449,2.077754410561982
+2640,Unpaid working time by sex,Average hours per week,Dominican Republic,DOM,2021,25.93222427,11.92718124,FALSE,14.00504303,2.1742123095297243
+2640,Unpaid working time by sex,Average hours per week,Argentina,ARG,2021,34.26882172,21.34082794,FALSE,12.927993779999998,1.6057868896346108
+2640,Unpaid working time by sex,Average hours per week,Guatemala,GTM,2022,44.40042877,15.88731098,FALSE,28.513117789999995,2.794710119660539
+2640,Unpaid working time by sex,Average hours per week,Costa Rica,CRI,2022,35.18754196,18.15541649,FALSE,17.032125469999997,1.9381291516711439
+2640,Unpaid working time by sex,Average hours per week,Uruguay,URY,2022,34.90673065,20.95878792,FALSE,13.947942730000001,1.6654937672559837
+2640,Unpaid working time by sex,Average hours per week,Chile,CHL,2023,35.6,20.1,FALSE,15.5,1.771144278606965
+2640,Unpaid working time by sex,Average hours per week,El Salvador,SLV,2022,45.3,26.8,FALSE,18.499999999999996,1.6902985074626864
+2640,Unpaid working time by sex,Average hours per week,Peru,PER,2024,38.5,17.1,FALSE,21.4,2.251461988304093

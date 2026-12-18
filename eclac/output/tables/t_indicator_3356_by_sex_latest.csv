@@ -1,35 +1,35 @@
-indicator_id,indicator_name,unit,country,iso3,year,geographic_area,Men,Women,gap,ratio
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Bolivia (Plurinational State of),BOL,2001,Urban,11.87534,22.7634,10.888060000000001,1.916863011922185
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Bolivia (Plurinational State of),BOL,2001,Rural,12.5771,24.40843,11.83133,1.9407041368837012
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Bolivia (Plurinational State of),BOL,2001,Total,12.13192,23.32629,11.194370000000001,1.9227203938041135
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Ecuador,ECU,2012,Urban,4.80366,19.19804,14.394379999999998,3.9965443016366686
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Ecuador,ECU,2012,Rural,4.56614,20.85316,16.28702,4.566912096431559
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Ecuador,ECU,2012,Total,4.72192,19.74504,15.023119999999999,4.181570208728653
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Honduras,HND,2009,Urban,3.46882,14.33785,10.869029999999999,4.133350822469889
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Honduras,HND,2009,Rural,2.53916,16.6992,14.160040000000002,6.576663148442793
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Honduras,HND,2009,Total,2.96688,15.50313,12.53625,5.225398398317425
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Nicaragua,NIC,1998,Urban,11.3,21.3,10,1.8849557522123894
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Nicaragua,NIC,1998,Rural,12.5,25.4,12.899999999999999,2.032
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Nicaragua,NIC,1998,Total,12.08333,22.91667,10.83334,1.896552523186903
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Paraguay,PRY,2016,Urban,4.70669,14.26036,9.55367,3.0298065094578144
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Paraguay,PRY,2016,Rural,3.88587,16.31597,12.4301,4.198794607127876
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Paraguay,PRY,2016,Total,4.38621,15.0025,10.61629,3.420378869228787
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Brazil,BRA,2019,Urban,5.40092,11.78274,6.38182,2.1816172059575036
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Brazil,BRA,2019,Rural,4.89228,13.13487,8.24259,2.684815668767936
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Brazil,BRA,2019,Total,5.32417,11.95379,6.62962,2.2451931474765083
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Colombia,COL,2021,Urban,6,18,12,3
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Colombia,COL,2021,Rural,5.4,22.6,17.200000000000003,4.185185185185185
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Dominican Republic,DOM,2021,Urban,6,14.3,8.3,2.3833333333333333
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Dominican Republic,DOM,2021,Rural,5.5,15.2,9.7,2.7636363636363637
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Guatemala,GTM,2022,Urban,4.0164862,19.184889,15.168402799999999,4.77653552002743
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Guatemala,GTM,2022,Rural,3.7649937,24.660903,20.8959093,6.550051597695901
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Guatemala,GTM,2022,Total,3.8763905,22.234236,18.3578455,5.73580912449352
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Costa Rica,CRI,2022,Urban,9.691426903,19.53552067,9.844093767,2.0157527746458825
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Costa Rica,CRI,2022,Rural,9.355296195,21.70805633,12.352760135000002,2.32040289024756
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Costa Rica,CRI,2022,Total,9.601222038,20.07978058,10.478558542000002,2.0913775871995934
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,El Salvador,SLV,2022,Urban,9.6,21.3,11.700000000000001,2.21875
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,El Salvador,SLV,2022,Rural,8.7,26.5,17.8,3.0459770114942533
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,El Salvador,SLV,2022,Total,9.2,23.2,14,2.5217391304347827
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Peru,PER,2024,Urban,6.6,18.2,11.6,2.757575757575758
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Peru,PER,2024,Rural,6,20.9,14.899999999999999,3.483333333333333
-3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Peru,PER,2024,Total,6.5,18.8,12.3,2.8923076923076922
+indicator_id,indicator_name,unit,country,iso3,year,geographic_area,Men,Women,few_obs,gap,ratio
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Bolivia (Plurinational State of),BOL,2001,Urban,11.87534,22.7634,FALSE,10.888060000000001,1.916863011922185
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Bolivia (Plurinational State of),BOL,2001,Rural,12.5771,24.40843,FALSE,11.83133,1.9407041368837012
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Bolivia (Plurinational State of),BOL,2001,Total,12.13192,23.32629,FALSE,11.194370000000001,1.9227203938041135
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Ecuador,ECU,2012,Urban,4.80366,19.19804,FALSE,14.394379999999998,3.9965443016366686
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Ecuador,ECU,2012,Rural,4.56614,20.85316,FALSE,16.28702,4.566912096431559
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Ecuador,ECU,2012,Total,4.72192,19.74504,FALSE,15.023119999999999,4.181570208728653
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Honduras,HND,2009,Urban,3.46882,14.33785,FALSE,10.869029999999999,4.133350822469889
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Honduras,HND,2009,Rural,2.53916,16.6992,FALSE,14.160040000000002,6.576663148442793
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Honduras,HND,2009,Total,2.96688,15.50313,FALSE,12.53625,5.225398398317425
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Nicaragua,NIC,1998,Urban,11.3,21.3,FALSE,10,1.8849557522123894
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Nicaragua,NIC,1998,Rural,12.5,25.4,FALSE,12.899999999999999,2.032
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Nicaragua,NIC,1998,Total,12.08333,22.91667,FALSE,10.83334,1.896552523186903
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Paraguay,PRY,2016,Urban,4.70669,14.26036,FALSE,9.55367,3.0298065094578144
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Paraguay,PRY,2016,Rural,3.88587,16.31597,FALSE,12.4301,4.198794607127876
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Paraguay,PRY,2016,Total,4.38621,15.0025,FALSE,10.61629,3.420378869228787
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Brazil,BRA,2019,Urban,5.40092,11.78274,FALSE,6.38182,2.1816172059575036
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Brazil,BRA,2019,Rural,4.89228,13.13487,FALSE,8.24259,2.684815668767936
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Brazil,BRA,2019,Total,5.32417,11.95379,FALSE,6.62962,2.2451931474765083
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Colombia,COL,2021,Urban,6,18,FALSE,12,3
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Colombia,COL,2021,Rural,5.4,22.6,FALSE,17.200000000000003,4.185185185185185
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Dominican Republic,DOM,2021,Urban,6,14.3,FALSE,8.3,2.3833333333333333
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Dominican Republic,DOM,2021,Rural,5.5,15.2,FALSE,9.7,2.7636363636363637
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Guatemala,GTM,2022,Urban,4.0164862,19.184889,FALSE,15.168402799999999,4.77653552002743
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Guatemala,GTM,2022,Rural,3.7649937,24.660903,FALSE,20.8959093,6.550051597695901
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Guatemala,GTM,2022,Total,3.8763905,22.234236,FALSE,18.3578455,5.73580912449352
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Costa Rica,CRI,2022,Urban,9.691426903,19.53552067,FALSE,9.844093767,2.0157527746458825
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Costa Rica,CRI,2022,Rural,9.355296195,21.70805633,FALSE,12.352760135000002,2.32040289024756
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Costa Rica,CRI,2022,Total,9.601222038,20.07978058,FALSE,10.478558542000002,2.0913775871995934
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,El Salvador,SLV,2022,Urban,9.6,21.3,FALSE,11.700000000000001,2.21875
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,El Salvador,SLV,2022,Rural,8.7,26.5,FALSE,17.8,3.0459770114942533
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,El Salvador,SLV,2022,Total,9.2,23.2,FALSE,14,2.5217391304347827
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Peru,PER,2024,Urban,6.6,18.2,FALSE,11.6,2.757575757575758
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Peru,PER,2024,Rural,6,20.9,FALSE,14.899999999999999,3.483333333333333
+3356,"Proportion of time spent on unpaid domestic and care work, by sex and geographic area",Percentages,Peru,PER,2024,Total,6.5,18.8,FALSE,12.3,2.8923076923076922

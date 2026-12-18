@@ -1,101 +1,101 @@
-indicator_id,indicator_name,unit,country,iso3,year,activity_situation,Men,Women,gap,ratio
-2685,Unpaid working time by labour market status and sex,Average hours per week,Ecuador,ECU,2012,Employed,11.27535343,36.79898834,25.523634910000002,3.2636660631931966
-2685,Unpaid working time by labour market status and sex,Average hours per week,Ecuador,ECU,2012,Unemployed,15.33141613,38.95675278,23.62533665,2.5409755008717516
-2685,Unpaid working time by labour market status and sex,Average hours per week,Ecuador,ECU,2012,Student,7.054610729,16.71020508,9.655594351000001,2.3686927205363597
-2685,Unpaid working time by labour market status and sex,Average hours per week,Ecuador,ECU,2012,Full-time homemaker,24.92543983,47.54586411,22.620424279999998,1.907523575683278
-2685,Unpaid working time by labour market status and sex,Average hours per week,Ecuador,ECU,2012,Retired and/or rentier,12.51382637,32.53738403,20.023557659999998,2.600114710557551
-2685,Unpaid working time by labour market status and sex,Average hours per week,Ecuador,ECU,2012,Disabled and/or elderly,13.68275166,22.53817368,8.85542202,1.6471959909853398
-2685,Unpaid working time by labour market status and sex,Average hours per week,Ecuador,ECU,2012,Inactive,11.95210266,17.68585587,5.7337532100000015,1.479727573725509
-2685,Unpaid working time by labour market status and sex,Average hours per week,Honduras,HND,2009,Employed,13.75712967,27.5284996,13.77136993,2.0010351185415556
-2685,Unpaid working time by labour market status and sex,Average hours per week,Honduras,HND,2009,Unemployed,17.3640995,29.5935154,12.229415900000003,1.704293125019239
-2685,Unpaid working time by labour market status and sex,Average hours per week,Honduras,HND,2009,Inactive,16.43953133,28.72940254,12.289871209999998,1.7475803879866445
-2685,Unpaid working time by labour market status and sex,Average hours per week,Panama,PAN,2011,Employed,13.43344975,27.60927582,14.175826070000001,2.0552632669802486
-2685,Unpaid working time by labour market status and sex,Average hours per week,Panama,PAN,2011,Unemployed,17.74299049,38.69332504,20.950334549999997,2.1807668251757035
-2685,Unpaid working time by labour market status and sex,Average hours per week,Panama,PAN,2011,Student,9.856019974,15.38248825,5.526468275999999,1.5607200767225229
-2685,Unpaid working time by labour market status and sex,Average hours per week,Panama,PAN,2011,Full-time homemaker,24.43841743,43.56624603,19.1278286,1.7826950601358968
-2685,Unpaid working time by labour market status and sex,Average hours per week,Panama,PAN,2011,Retired and/or rentier,21.65018082,33.17555618,11.525375360000002,1.5323454550251652
-2685,Unpaid working time by labour market status and sex,Average hours per week,Panama,PAN,2011,Disabled and/or elderly,NA,19.74407768,NA,NA
-2685,Unpaid working time by labour market status and sex,Average hours per week,Panama,PAN,2011,Inactive,17.66155052,NA,NA,NA
-2685,Unpaid working time by labour market status and sex,Average hours per week,Paraguay,PRY,2016,Employed,10.42833519,24.86671448,14.438379289999999,2.3845334875546897
-2685,Unpaid working time by labour market status and sex,Average hours per week,Paraguay,PRY,2016,Unemployed,12.9616642,30.74689102,17.78522682,2.3721406869960417
-2685,Unpaid working time by labour market status and sex,Average hours per week,Paraguay,PRY,2016,Student,7.079452515,13.66128826,6.581835744999999,1.929709710045283
-2685,Unpaid working time by labour market status and sex,Average hours per week,Paraguay,PRY,2016,Full-time homemaker,35.73590469,39.59891129,3.8630065999999985,1.1080987492414314
-2685,Unpaid working time by labour market status and sex,Average hours per week,Paraguay,PRY,2016,Retired and/or rentier,12.96174049,23.46507835,10.503337859999998,1.8103339106428906
-2685,Unpaid working time by labour market status and sex,Average hours per week,Paraguay,PRY,2016,Disabled and/or elderly,11.33618546,18.01021004,6.674024580000001,1.5887363614109398
-2685,Unpaid working time by labour market status and sex,Average hours per week,Paraguay,PRY,2016,Inactive,12.5971508,34.627677919999996,22.030527119999995,2.748849995508508
-2685,Unpaid working time by labour market status and sex,Average hours per week,Brazil,BRA,2019,Employed,11.38981438,19.20388031,7.814065929999998,1.6860573552209195
-2685,Unpaid working time by labour market status and sex,Average hours per week,Brazil,BRA,2019,Unemployed,13.93829441,24.29554939,10.357254980000002,1.7430790795012345
-2685,Unpaid working time by labour market status and sex,Average hours per week,Brazil,BRA,2019,Student,8.583231926,12.7908659,4.207633974,1.490215575004375
-2685,Unpaid working time by labour market status and sex,Average hours per week,Brazil,BRA,2019,Full-time homemaker,25.20321655,33.001091,7.797874450000002,1.3093999702192776
-2685,Unpaid working time by labour market status and sex,Average hours per week,Brazil,BRA,2019,Retired and/or rentier,15.54045582,22.5894413,7.048985480000001,1.453589364536413
-2685,Unpaid working time by labour market status and sex,Average hours per week,Brazil,BRA,2019,Disabled and/or elderly,15.06932163,23.2416687,8.172347070000002,1.5423168521222945
-2685,Unpaid working time by labour market status and sex,Average hours per week,Brazil,BRA,2019,Inactive,14.72535419,25.15176964,10.426415450000002,1.7080587207254132
-2685,Unpaid working time by labour market status and sex,Average hours per week,Honduras,HND,2009,Student,12.95885753632,19.99025344849,7.031395912170002,1.5425938121831337
-2685,Unpaid working time by labour market status and sex,Average hours per week,Honduras,HND,2009,Full-time homemaker,19.60751914978,36.12413787842,16.51661872864,1.8423614738035494
-2685,Unpaid working time by labour market status and sex,Average hours per week,Honduras,HND,2009,Retired and/or rentier,17.89169883728,28.08916473389,10.197465896610002,1.5699551501147602
-2685,Unpaid working time by labour market status and sex,Average hours per week,Honduras,HND,2009,Disabled and/or elderly,14.01655101776,19.77131271362,5.754761695859999,1.4105690257587828
-2685,Unpaid working time by labour market status and sex,Average hours per week,Mexico,MEX,2019,Employed,17.01877022,39.4332695,22.41449928,2.3170457671294655
-2685,Unpaid working time by labour market status and sex,Average hours per week,Mexico,MEX,2019,Unemployed,23.19251823,39.57981491,16.387296680000002,1.7065768588597117
-2685,Unpaid working time by labour market status and sex,Average hours per week,Mexico,MEX,2019,Student,12.97827148,20.63895607,7.660684589999999,1.590270021844234
-2685,Unpaid working time by labour market status and sex,Average hours per week,Mexico,MEX,2019,Full-time homemaker,24.48749161,53.29024887,28.80275726,2.176223262011768
-2685,Unpaid working time by labour market status and sex,Average hours per week,Mexico,MEX,2019,Retired and/or rentier,22.06872177,38.83867264,16.76995087,1.7598967917025852
-2685,Unpaid working time by labour market status and sex,Average hours per week,Mexico,MEX,2019,Disabled and/or elderly,13.03321457,15.06054306,2.0273284900000004,1.1555509179344388
-2685,Unpaid working time by labour market status and sex,Average hours per week,Mexico,MEX,2019,Inactive,19.25914764,27.13772583,7.8785781900000025,1.4090823922880527
-2685,Unpaid working time by labour market status and sex,Average hours per week,Colombia,COL,2021,Employed,16.11623192,29.07723618,12.96100426,1.8042205103734943
-2685,Unpaid working time by labour market status and sex,Average hours per week,Colombia,COL,2021,Unemployed,19.57196045,35.71280289,16.14084244,1.8246921651632502
-2685,Unpaid working time by labour market status and sex,Average hours per week,Colombia,COL,2021,Student,11.15508556,17.34017563,6.185090070000001,1.5544637050726486
-2685,Unpaid working time by labour market status and sex,Average hours per week,Colombia,COL,2021,Full-time homemaker,23.19412613,43.84893036,20.654804229999996,1.8905187509213566
-2685,Unpaid working time by labour market status and sex,Average hours per week,Colombia,COL,2021,Retired and/or rentier,21.16890526,33.9630928,12.79418754,1.604385884997815
-2685,Unpaid working time by labour market status and sex,Average hours per week,Colombia,COL,2021,Disabled and/or elderly,17.50406456,19.90633965,2.40227509,1.1372409866157396
-2685,Unpaid working time by labour market status and sex,Average hours per week,Colombia,COL,2021,Inactive,18.79868317,29.60329819,10.80461502,1.5747538230359994
-2685,Unpaid working time by labour market status and sex,Average hours per week,Dominican Republic,DOM,2021,Employed,12.17531681,26.36692429,14.19160748,2.1656047806775716
-2685,Unpaid working time by labour market status and sex,Average hours per week,Dominican Republic,DOM,2021,Unemployed,14.0802021,34.55501938,20.474817279999996,2.454156491120252
-2685,Unpaid working time by labour market status and sex,Average hours per week,Dominican Republic,DOM,2021,Student,9.12386322,17.73820114,8.61433792,1.9441546538221777
-2685,Unpaid working time by labour market status and sex,Average hours per week,Dominican Republic,DOM,2021,Full-time homemaker,14.52147388,27.50575447,12.98428059,1.8941434386961828
-2685,Unpaid working time by labour market status and sex,Average hours per week,Dominican Republic,DOM,2021,Retired and/or rentier,9.921210289,18.34169388,8.420483591000002,1.8487355217473913
-2685,Unpaid working time by labour market status and sex,Average hours per week,Dominican Republic,DOM,2021,Disabled and/or elderly,8.585694313,17.90298843,9.317294117000001,2.0852114898724325
-2685,Unpaid working time by labour market status and sex,Average hours per week,Dominican Republic,DOM,2021,Inactive,14.23631096,25.07157516,10.835264199999997,1.7611005569100042
-2685,Unpaid working time by labour market status and sex,Average hours per week,Argentina,ARG,2021,Employed,19.82987213,29.29001427,9.460142140000002,1.4770652114134435
-2685,Unpaid working time by labour market status and sex,Average hours per week,Argentina,ARG,2021,Unemployed,28.3169899,39.56510162,11.24811172,1.3972213063507857
-2685,Unpaid working time by labour market status and sex,Average hours per week,Argentina,ARG,2021,Student,13.50377846,17.83934975,4.335571290000001,1.321063567714958
-2685,Unpaid working time by labour market status and sex,Average hours per week,Argentina,ARG,2021,Full-time homemaker,31.49801826,49.09147263,17.59345437,1.5585575011346762
-2685,Unpaid working time by labour market status and sex,Average hours per week,Argentina,ARG,2021,Inactive,26.80493546,34.97097397,8.166038510000003,1.304646826036417
-2685,Unpaid working time by labour market status and sex,Average hours per week,Guatemala,GTM,2022,Employed,15.2329855,40.75885391,25.52586841,2.6756970201278008
-2685,Unpaid working time by labour market status and sex,Average hours per week,Guatemala,GTM,2022,Unemployed,16.28563499,38.16065598,21.875020990000003,2.343209583380206
-2685,Unpaid working time by labour market status and sex,Average hours per week,Guatemala,GTM,2022,Student,13.30827236,22.96895027,9.66067791,1.7259152539616345
-2685,Unpaid working time by labour market status and sex,Average hours per week,Guatemala,GTM,2022,Full-time homemaker,33.87485886,49.50309372,15.62823486,1.4613520287889399
-2685,Unpaid working time by labour market status and sex,Average hours per week,Guatemala,GTM,2022,Retired and/or rentier,13.31671143,28.02436638,14.70765495,2.1044509770532738
-2685,Unpaid working time by labour market status and sex,Average hours per week,Guatemala,GTM,2022,Disabled and/or elderly,13.98402119,38.15696716,24.17294597,2.7286119379800513
-2685,Unpaid working time by labour market status and sex,Average hours per week,Guatemala,GTM,2022,Inactive,20.38000679,35.3336792,14.95367241,1.7337422682968595
-2685,Unpaid working time by labour market status and sex,Average hours per week,Costa Rica,CRI,2021,Employed,16.97138405,28.92583847,11.954454419999998,1.7043888927844983
-2685,Unpaid working time by labour market status and sex,Average hours per week,Costa Rica,CRI,2021,Unemployed,22.97925186,37.36794662,14.388694759999996,1.6261602791797765
-2685,Unpaid working time by labour market status and sex,Average hours per week,Costa Rica,CRI,2021,Student,11.36302948,21.02191734,9.658887860000002,1.8500275280461564
-2685,Unpaid working time by labour market status and sex,Average hours per week,Costa Rica,CRI,2021,Full-time homemaker,29.74506378,48.70675278,18.961689000000003,1.6374734692197725
-2685,Unpaid working time by labour market status and sex,Average hours per week,Costa Rica,CRI,2021,Retired and/or rentier,23.63345718,36.21366119,12.580204010000003,1.5323048555353171
-2685,Unpaid working time by labour market status and sex,Average hours per week,Costa Rica,CRI,2021,Disabled and/or elderly,21.524776459999998,31.97886658,10.45409012,1.4856770586875587
-2685,Unpaid working time by labour market status and sex,Average hours per week,Costa Rica,CRI,2021,Inactive,13.90975475,22.3402195,8.43046475,1.6060829181765408
-2685,Unpaid working time by labour market status and sex,Average hours per week,Uruguay,URY,2022,Employed,20.5,34.1,13.600000000000001,1.6634146341463416
-2685,Unpaid working time by labour market status and sex,Average hours per week,Uruguay,URY,2022,Unemployed,23.1,40.9,17.799999999999997,1.7705627705627704
-2685,Unpaid working time by labour market status and sex,Average hours per week,Uruguay,URY,2022,Retired and/or rentier,28.2,33.8,5.599999999999998,1.1985815602836878
-2685,Unpaid working time by labour market status and sex,Average hours per week,Uruguay,URY,2022,Inactive,20.5,32.3,11.799999999999997,1.5756097560975608
-2685,Unpaid working time by labour market status and sex,Average hours per week,Chile,CHL,2023,Employed,21.1,35.8,14.699999999999996,1.696682464454976
-2685,Unpaid working time by labour market status and sex,Average hours per week,Chile,CHL,2023,Unemployed,27.2,39.6,12.400000000000002,1.4558823529411766
-2685,Unpaid working time by labour market status and sex,Average hours per week,Chile,CHL,2023,Student,12.2,15.2,3,1.2459016393442623
-2685,Unpaid working time by labour market status and sex,Average hours per week,Chile,CHL,2023,Full-time homemaker,41.4,50.9,9.5,1.2294685990338163
-2685,Unpaid working time by labour market status and sex,Average hours per week,Chile,CHL,2023,Retired and/or rentier,20.9,31.4,10.5,1.5023923444976077
-2685,Unpaid working time by labour market status and sex,Average hours per week,Chile,CHL,2023,Disabled and/or elderly,19.8,34.6,14.8,1.7474747474747474
-2685,Unpaid working time by labour market status and sex,Average hours per week,Chile,CHL,2023,Inactive,20.7,40.6,19.900000000000002,1.961352657004831
-2685,Unpaid working time by labour market status and sex,Average hours per week,El Salvador,SLV,2022,Employed,26.4,37.8,11.399999999999999,1.4318181818181819
-2685,Unpaid working time by labour market status and sex,Average hours per week,El Salvador,SLV,2022,Unemployed,34,49.4,15.399999999999999,1.4529411764705882
-2685,Unpaid working time by labour market status and sex,Average hours per week,El Salvador,SLV,2022,Student,20.6,29.3,8.7,1.4223300970873787
-2685,Unpaid working time by labour market status and sex,Average hours per week,El Salvador,SLV,2022,Full-time homemaker,38,58.2,20.200000000000003,1.5315789473684212
-2685,Unpaid working time by labour market status and sex,Average hours per week,El Salvador,SLV,2022,Retired and/or rentier,33.6,39.4,5.799999999999997,1.1726190476190474
-2685,Unpaid working time by labour market status and sex,Average hours per week,El Salvador,SLV,2022,Disabled and/or elderly,31.2,42.4,11.2,1.358974358974359
-2685,Unpaid working time by labour market status and sex,Average hours per week,El Salvador,SLV,2022,Inactive,31.6,51.4,19.799999999999997,1.6265822784810124
-2685,Unpaid working time by labour market status and sex,Average hours per week,Peru,PER,2024,Employed,16.1,33.2,17.1,2.062111801242236
-2685,Unpaid working time by labour market status and sex,Average hours per week,Peru,PER,2024,Unemployed,28.2,50.5,22.3,1.7907801418439717
-2685,Unpaid working time by labour market status and sex,Average hours per week,Peru,PER,2024,Student,11.3,15.7,4.399999999999999,1.3893805309734513
-2685,Unpaid working time by labour market status and sex,Average hours per week,Peru,PER,2024,Full-time homemaker,37.7,57.9,20.199999999999996,1.5358090185676392
-2685,Unpaid working time by labour market status and sex,Average hours per week,Peru,PER,2024,Retired and/or rentier,27.8,34.8,6.9999999999999964,1.251798561151079
-2685,Unpaid working time by labour market status and sex,Average hours per week,Peru,PER,2024,Disabled and/or elderly,23.3,32.2,8.900000000000002,1.3819742489270388
-2685,Unpaid working time by labour market status and sex,Average hours per week,Peru,PER,2024,Inactive,27.4,55.7,28.300000000000004,2.0328467153284673
+indicator_id,indicator_name,unit,country,iso3,year,activity_situation,Men,Women,few_obs,gap,ratio
+2685,Unpaid working time by labour market status and sex,Average hours per week,Ecuador,ECU,2012,Employed,11.27535343,36.79898834,FALSE,25.523634910000002,3.2636660631931966
+2685,Unpaid working time by labour market status and sex,Average hours per week,Ecuador,ECU,2012,Unemployed,15.33141613,38.95675278,FALSE,23.62533665,2.5409755008717516
+2685,Unpaid working time by labour market status and sex,Average hours per week,Ecuador,ECU,2012,Student,7.054610729,16.71020508,FALSE,9.655594351000001,2.3686927205363597
+2685,Unpaid working time by labour market status and sex,Average hours per week,Ecuador,ECU,2012,Full-time homemaker,24.92543983,47.54586411,FALSE,22.620424279999998,1.907523575683278
+2685,Unpaid working time by labour market status and sex,Average hours per week,Ecuador,ECU,2012,Retired and/or rentier,12.51382637,32.53738403,FALSE,20.023557659999998,2.600114710557551
+2685,Unpaid working time by labour market status and sex,Average hours per week,Ecuador,ECU,2012,Disabled and/or elderly,13.68275166,22.53817368,FALSE,8.85542202,1.6471959909853398
+2685,Unpaid working time by labour market status and sex,Average hours per week,Ecuador,ECU,2012,Inactive,11.95210266,17.68585587,FALSE,5.7337532100000015,1.479727573725509
+2685,Unpaid working time by labour market status and sex,Average hours per week,Honduras,HND,2009,Employed,13.75712967,27.5284996,FALSE,13.77136993,2.0010351185415556
+2685,Unpaid working time by labour market status and sex,Average hours per week,Honduras,HND,2009,Unemployed,17.3640995,29.5935154,FALSE,12.229415900000003,1.704293125019239
+2685,Unpaid working time by labour market status and sex,Average hours per week,Honduras,HND,2009,Inactive,16.43953133,28.72940254,FALSE,12.289871209999998,1.7475803879866445
+2685,Unpaid working time by labour market status and sex,Average hours per week,Panama,PAN,2011,Employed,13.43344975,27.60927582,FALSE,14.175826070000001,2.0552632669802486
+2685,Unpaid working time by labour market status and sex,Average hours per week,Panama,PAN,2011,Unemployed,17.74299049,38.69332504,FALSE,20.950334549999997,2.1807668251757035
+2685,Unpaid working time by labour market status and sex,Average hours per week,Panama,PAN,2011,Student,9.856019974,15.38248825,FALSE,5.526468275999999,1.5607200767225229
+2685,Unpaid working time by labour market status and sex,Average hours per week,Panama,PAN,2011,Full-time homemaker,24.43841743,43.56624603,FALSE,19.1278286,1.7826950601358968
+2685,Unpaid working time by labour market status and sex,Average hours per week,Panama,PAN,2011,Retired and/or rentier,21.65018082,33.17555618,FALSE,11.525375360000002,1.5323454550251652
+2685,Unpaid working time by labour market status and sex,Average hours per week,Panama,PAN,2011,Disabled and/or elderly,NA,19.74407768,FALSE,NA,NA
+2685,Unpaid working time by labour market status and sex,Average hours per week,Panama,PAN,2011,Inactive,17.66155052,NA,FALSE,NA,NA
+2685,Unpaid working time by labour market status and sex,Average hours per week,Paraguay,PRY,2016,Employed,10.42833519,24.86671448,FALSE,14.438379289999999,2.3845334875546897
+2685,Unpaid working time by labour market status and sex,Average hours per week,Paraguay,PRY,2016,Unemployed,12.9616642,30.74689102,FALSE,17.78522682,2.3721406869960417
+2685,Unpaid working time by labour market status and sex,Average hours per week,Paraguay,PRY,2016,Student,7.079452515,13.66128826,FALSE,6.581835744999999,1.929709710045283
+2685,Unpaid working time by labour market status and sex,Average hours per week,Paraguay,PRY,2016,Full-time homemaker,35.73590469,39.59891129,FALSE,3.8630065999999985,1.1080987492414314
+2685,Unpaid working time by labour market status and sex,Average hours per week,Paraguay,PRY,2016,Retired and/or rentier,12.96174049,23.46507835,FALSE,10.503337859999998,1.8103339106428906
+2685,Unpaid working time by labour market status and sex,Average hours per week,Paraguay,PRY,2016,Disabled and/or elderly,11.33618546,18.01021004,FALSE,6.674024580000001,1.5887363614109398
+2685,Unpaid working time by labour market status and sex,Average hours per week,Paraguay,PRY,2016,Inactive,12.5971508,34.627677919999996,FALSE,22.030527119999995,2.748849995508508
+2685,Unpaid working time by labour market status and sex,Average hours per week,Brazil,BRA,2019,Employed,11.38981438,19.20388031,FALSE,7.814065929999998,1.6860573552209195
+2685,Unpaid working time by labour market status and sex,Average hours per week,Brazil,BRA,2019,Unemployed,13.93829441,24.29554939,FALSE,10.357254980000002,1.7430790795012345
+2685,Unpaid working time by labour market status and sex,Average hours per week,Brazil,BRA,2019,Student,8.583231926,12.7908659,FALSE,4.207633974,1.490215575004375
+2685,Unpaid working time by labour market status and sex,Average hours per week,Brazil,BRA,2019,Full-time homemaker,25.20321655,33.001091,FALSE,7.797874450000002,1.3093999702192776
+2685,Unpaid working time by labour market status and sex,Average hours per week,Brazil,BRA,2019,Retired and/or rentier,15.54045582,22.5894413,FALSE,7.048985480000001,1.453589364536413
+2685,Unpaid working time by labour market status and sex,Average hours per week,Brazil,BRA,2019,Disabled and/or elderly,15.06932163,23.2416687,FALSE,8.172347070000002,1.5423168521222945
+2685,Unpaid working time by labour market status and sex,Average hours per week,Brazil,BRA,2019,Inactive,14.72535419,25.15176964,FALSE,10.426415450000002,1.7080587207254132
+2685,Unpaid working time by labour market status and sex,Average hours per week,Honduras,HND,2009,Student,12.95885753632,19.99025344849,FALSE,7.031395912170002,1.5425938121831337
+2685,Unpaid working time by labour market status and sex,Average hours per week,Honduras,HND,2009,Full-time homemaker,19.60751914978,36.12413787842,FALSE,16.51661872864,1.8423614738035494
+2685,Unpaid working time by labour market status and sex,Average hours per week,Honduras,HND,2009,Retired and/or rentier,17.89169883728,28.08916473389,FALSE,10.197465896610002,1.5699551501147602
+2685,Unpaid working time by labour market status and sex,Average hours per week,Honduras,HND,2009,Disabled and/or elderly,14.01655101776,19.77131271362,FALSE,5.754761695859999,1.4105690257587828
+2685,Unpaid working time by labour market status and sex,Average hours per week,Mexico,MEX,2019,Employed,17.01877022,39.4332695,FALSE,22.41449928,2.3170457671294655
+2685,Unpaid working time by labour market status and sex,Average hours per week,Mexico,MEX,2019,Unemployed,23.19251823,39.57981491,FALSE,16.387296680000002,1.7065768588597117
+2685,Unpaid working time by labour market status and sex,Average hours per week,Mexico,MEX,2019,Student,12.97827148,20.63895607,FALSE,7.660684589999999,1.590270021844234
+2685,Unpaid working time by labour market status and sex,Average hours per week,Mexico,MEX,2019,Full-time homemaker,24.48749161,53.29024887,FALSE,28.80275726,2.176223262011768
+2685,Unpaid working time by labour market status and sex,Average hours per week,Mexico,MEX,2019,Retired and/or rentier,22.06872177,38.83867264,FALSE,16.76995087,1.7598967917025852
+2685,Unpaid working time by labour market status and sex,Average hours per week,Mexico,MEX,2019,Disabled and/or elderly,13.03321457,15.06054306,FALSE,2.0273284900000004,1.1555509179344388
+2685,Unpaid working time by labour market status and sex,Average hours per week,Mexico,MEX,2019,Inactive,19.25914764,27.13772583,FALSE,7.8785781900000025,1.4090823922880527
+2685,Unpaid working time by labour market status and sex,Average hours per week,Colombia,COL,2021,Employed,16.11623192,29.07723618,FALSE,12.96100426,1.8042205103734943
+2685,Unpaid working time by labour market status and sex,Average hours per week,Colombia,COL,2021,Unemployed,19.57196045,35.71280289,FALSE,16.14084244,1.8246921651632502
+2685,Unpaid working time by labour market status and sex,Average hours per week,Colombia,COL,2021,Student,11.15508556,17.34017563,FALSE,6.185090070000001,1.5544637050726486
+2685,Unpaid working time by labour market status and sex,Average hours per week,Colombia,COL,2021,Full-time homemaker,23.19412613,43.84893036,FALSE,20.654804229999996,1.8905187509213566
+2685,Unpaid working time by labour market status and sex,Average hours per week,Colombia,COL,2021,Retired and/or rentier,21.16890526,33.9630928,FALSE,12.79418754,1.604385884997815
+2685,Unpaid working time by labour market status and sex,Average hours per week,Colombia,COL,2021,Disabled and/or elderly,17.50406456,19.90633965,FALSE,2.40227509,1.1372409866157396
+2685,Unpaid working time by labour market status and sex,Average hours per week,Colombia,COL,2021,Inactive,18.79868317,29.60329819,FALSE,10.80461502,1.5747538230359994
+2685,Unpaid working time by labour market status and sex,Average hours per week,Dominican Republic,DOM,2021,Employed,12.17531681,26.36692429,FALSE,14.19160748,2.1656047806775716
+2685,Unpaid working time by labour market status and sex,Average hours per week,Dominican Republic,DOM,2021,Unemployed,14.0802021,34.55501938,FALSE,20.474817279999996,2.454156491120252
+2685,Unpaid working time by labour market status and sex,Average hours per week,Dominican Republic,DOM,2021,Student,9.12386322,17.73820114,FALSE,8.61433792,1.9441546538221777
+2685,Unpaid working time by labour market status and sex,Average hours per week,Dominican Republic,DOM,2021,Full-time homemaker,14.52147388,27.50575447,FALSE,12.98428059,1.8941434386961828
+2685,Unpaid working time by labour market status and sex,Average hours per week,Dominican Republic,DOM,2021,Retired and/or rentier,9.921210289,18.34169388,FALSE,8.420483591000002,1.8487355217473913
+2685,Unpaid working time by labour market status and sex,Average hours per week,Dominican Republic,DOM,2021,Disabled and/or elderly,8.585694313,17.90298843,FALSE,9.317294117000001,2.0852114898724325
+2685,Unpaid working time by labour market status and sex,Average hours per week,Dominican Republic,DOM,2021,Inactive,14.23631096,25.07157516,FALSE,10.835264199999997,1.7611005569100042
+2685,Unpaid working time by labour market status and sex,Average hours per week,Argentina,ARG,2021,Employed,19.82987213,29.29001427,FALSE,9.460142140000002,1.4770652114134435
+2685,Unpaid working time by labour market status and sex,Average hours per week,Argentina,ARG,2021,Unemployed,28.3169899,39.56510162,FALSE,11.24811172,1.3972213063507857
+2685,Unpaid working time by labour market status and sex,Average hours per week,Argentina,ARG,2021,Student,13.50377846,17.83934975,FALSE,4.335571290000001,1.321063567714958
+2685,Unpaid working time by labour market status and sex,Average hours per week,Argentina,ARG,2021,Full-time homemaker,31.49801826,49.09147263,FALSE,17.59345437,1.5585575011346762
+2685,Unpaid working time by labour market status and sex,Average hours per week,Argentina,ARG,2021,Inactive,26.80493546,34.97097397,FALSE,8.166038510000003,1.304646826036417
+2685,Unpaid working time by labour market status and sex,Average hours per week,Guatemala,GTM,2022,Employed,15.2329855,40.75885391,FALSE,25.52586841,2.6756970201278008
+2685,Unpaid working time by labour market status and sex,Average hours per week,Guatemala,GTM,2022,Unemployed,16.28563499,38.16065598,FALSE,21.875020990000003,2.343209583380206
+2685,Unpaid working time by labour market status and sex,Average hours per week,Guatemala,GTM,2022,Student,13.30827236,22.96895027,FALSE,9.66067791,1.7259152539616345
+2685,Unpaid working time by labour market status and sex,Average hours per week,Guatemala,GTM,2022,Full-time homemaker,33.87485886,49.50309372,FALSE,15.62823486,1.4613520287889399
+2685,Unpaid working time by labour market status and sex,Average hours per week,Guatemala,GTM,2022,Retired and/or rentier,13.31671143,28.02436638,FALSE,14.70765495,2.1044509770532738
+2685,Unpaid working time by labour market status and sex,Average hours per week,Guatemala,GTM,2022,Disabled and/or elderly,13.98402119,38.15696716,FALSE,24.17294597,2.7286119379800513
+2685,Unpaid working time by labour market status and sex,Average hours per week,Guatemala,GTM,2022,Inactive,20.38000679,35.3336792,FALSE,14.95367241,1.7337422682968595
+2685,Unpaid working time by labour market status and sex,Average hours per week,Costa Rica,CRI,2021,Employed,16.97138405,28.92583847,FALSE,11.954454419999998,1.7043888927844983
+2685,Unpaid working time by labour market status and sex,Average hours per week,Costa Rica,CRI,2021,Unemployed,22.97925186,37.36794662,FALSE,14.388694759999996,1.6261602791797765
+2685,Unpaid working time by labour market status and sex,Average hours per week,Costa Rica,CRI,2021,Student,11.36302948,21.02191734,FALSE,9.658887860000002,1.8500275280461564
+2685,Unpaid working time by labour market status and sex,Average hours per week,Costa Rica,CRI,2021,Full-time homemaker,29.74506378,48.70675278,FALSE,18.961689000000003,1.6374734692197725
+2685,Unpaid working time by labour market status and sex,Average hours per week,Costa Rica,CRI,2021,Retired and/or rentier,23.63345718,36.21366119,FALSE,12.580204010000003,1.5323048555353171
+2685,Unpaid working time by labour market status and sex,Average hours per week,Costa Rica,CRI,2021,Disabled and/or elderly,21.524776459999998,31.97886658,FALSE,10.45409012,1.4856770586875587
+2685,Unpaid working time by labour market status and sex,Average hours per week,Costa Rica,CRI,2021,Inactive,13.90975475,22.3402195,FALSE,8.43046475,1.6060829181765408
+2685,Unpaid working time by labour market status and sex,Average hours per week,Uruguay,URY,2022,Employed,20.5,34.1,FALSE,13.600000000000001,1.6634146341463416
+2685,Unpaid working time by labour market status and sex,Average hours per week,Uruguay,URY,2022,Unemployed,23.1,40.9,FALSE,17.799999999999997,1.7705627705627704
+2685,Unpaid working time by labour market status and sex,Average hours per week,Uruguay,URY,2022,Retired and/or rentier,28.2,33.8,FALSE,5.599999999999998,1.1985815602836878
+2685,Unpaid working time by labour market status and sex,Average hours per week,Uruguay,URY,2022,Inactive,20.5,32.3,FALSE,11.799999999999997,1.5756097560975608
+2685,Unpaid working time by labour market status and sex,Average hours per week,Chile,CHL,2023,Employed,21.1,35.8,FALSE,14.699999999999996,1.696682464454976
+2685,Unpaid working time by labour market status and sex,Average hours per week,Chile,CHL,2023,Unemployed,27.2,39.6,FALSE,12.400000000000002,1.4558823529411766
+2685,Unpaid working time by labour market status and sex,Average hours per week,Chile,CHL,2023,Student,12.2,15.2,FALSE,3,1.2459016393442623
+2685,Unpaid working time by labour market status and sex,Average hours per week,Chile,CHL,2023,Full-time homemaker,41.4,50.9,FALSE,9.5,1.2294685990338163
+2685,Unpaid working time by labour market status and sex,Average hours per week,Chile,CHL,2023,Retired and/or rentier,20.9,31.4,FALSE,10.5,1.5023923444976077
+2685,Unpaid working time by labour market status and sex,Average hours per week,Chile,CHL,2023,Disabled and/or elderly,19.8,34.6,FALSE,14.8,1.7474747474747474
+2685,Unpaid working time by labour market status and sex,Average hours per week,Chile,CHL,2023,Inactive,20.7,40.6,FALSE,19.900000000000002,1.961352657004831
+2685,Unpaid working time by labour market status and sex,Average hours per week,El Salvador,SLV,2022,Employed,26.4,37.8,FALSE,11.399999999999999,1.4318181818181819
+2685,Unpaid working time by labour market status and sex,Average hours per week,El Salvador,SLV,2022,Unemployed,34,49.4,FALSE,15.399999999999999,1.4529411764705882
+2685,Unpaid working time by labour market status and sex,Average hours per week,El Salvador,SLV,2022,Student,20.6,29.3,FALSE,8.7,1.4223300970873787
+2685,Unpaid working time by labour market status and sex,Average hours per week,El Salvador,SLV,2022,Full-time homemaker,38,58.2,TRUE,20.200000000000003,1.5315789473684212
+2685,Unpaid working time by labour market status and sex,Average hours per week,El Salvador,SLV,2022,Retired and/or rentier,33.6,39.4,TRUE,5.799999999999997,1.1726190476190474
+2685,Unpaid working time by labour market status and sex,Average hours per week,El Salvador,SLV,2022,Disabled and/or elderly,31.2,42.4,TRUE,11.2,1.358974358974359
+2685,Unpaid working time by labour market status and sex,Average hours per week,El Salvador,SLV,2022,Inactive,31.6,51.4,FALSE,19.799999999999997,1.6265822784810124
+2685,Unpaid working time by labour market status and sex,Average hours per week,Peru,PER,2024,Employed,16.1,33.2,FALSE,17.1,2.062111801242236
+2685,Unpaid working time by labour market status and sex,Average hours per week,Peru,PER,2024,Unemployed,28.2,50.5,FALSE,22.3,1.7907801418439717
+2685,Unpaid working time by labour market status and sex,Average hours per week,Peru,PER,2024,Student,11.3,15.7,FALSE,4.399999999999999,1.3893805309734513
+2685,Unpaid working time by labour market status and sex,Average hours per week,Peru,PER,2024,Full-time homemaker,37.7,57.9,TRUE,20.199999999999996,1.5358090185676392
+2685,Unpaid working time by labour market status and sex,Average hours per week,Peru,PER,2024,Retired and/or rentier,27.8,34.8,TRUE,6.9999999999999964,1.251798561151079
+2685,Unpaid working time by labour market status and sex,Average hours per week,Peru,PER,2024,Disabled and/or elderly,23.3,32.2,TRUE,8.900000000000002,1.3819742489270388
+2685,Unpaid working time by labour market status and sex,Average hours per week,Peru,PER,2024,Inactive,27.4,55.7,FALSE,28.300000000000004,2.0328467153284673

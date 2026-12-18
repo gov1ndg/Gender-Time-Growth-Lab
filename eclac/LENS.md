@@ -21,12 +21,13 @@ These are descriptive aggregates. They cannot identify causes and they carry no 
 
 ## The questions
 1. **The unpaid gap.** Women's minus men's weekly hours of unpaid domestic and care work;
-   the ratio of the two; women's share of combined unpaid hours.
+   the ratio of the two.
 2. **The total burden.** Women's minus men's total working time, and how paid and unpaid
    hours make it up.
-3. **The trade-off.** Women's unpaid hours against their paid hours across country-rounds.
+3. **The trade-off.** Women's unpaid hours against their paid hours within each country.
    The descriptive face of the female labour supply question this project is about.
-4. **Change over time.** The gap in countries with two or more survey rounds.
+4. **Change over time.** The gap in countries with two or more survey rounds, compared like
+   for like: same survey, same activities counted (same coverage footnotes).
 5. **Heterogeneity.** Income quintile, area, age or household type, wherever ECLAC's
    indicators carry those breakdowns.
 
@@ -35,8 +36,11 @@ These are descriptive aggregates. They cannot identify causes and they carry no 
   survey or module), activity list, reference period and age floor. ECLAC states the series
   is not comparable across countries and should not feed regional averages. Charts sort
   countries for legibility only.
-- **Averages among participants.** Hours are divided by people aged 15+ who did any paid or
-  unpaid work, not by the whole population.
+- **Who is averaged differs by indicator.** 2503 divides by people aged 15+ who did any paid
+  or unpaid work; 2640 to 2685 by people 15+ who did some unpaid work (2648: ages 20 to 44);
+  3201 by the whole population 15+. Cuba 2016 is ages 15 to 74 over the whole population.
+- **Report counts and ranges, not regional medians.** Since countries are not comparable,
+  the report says "in 15 of 16 countries" and gives the range, never a cross-country median.
 - **Rounds within a country can differ.** Survey redesigns show up as breaks. Footnote ids
   are kept with every value (`notes_ids`) so a break can be checked.
 - **Ratios travel better than gaps.** A ratio partly nets out how fully a survey counts

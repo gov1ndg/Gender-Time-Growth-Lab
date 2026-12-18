@@ -51,7 +51,14 @@ ECLAC gender pages' related labour market and income indicators: 55 indicators i
 28 whose names mark them as time use (`TIME_USE_KEEP` in `00_config.R`), drops cells ECLAC
 publishes empty, collapses a handful of cells published twice with the same value, and
 labels two household types that ECLAC's English labels leave as "Translation in
-progress..." by their member id.
+progress..." by their member id. It also:
+- drops ECLAC's regional aggregate rows (no country code);
+- stops with an error if a cell is published twice with different values;
+- flags values ECLAC marks as resting on too few observations (`few_obs`, note 8059);
+- adds `survey_id` and `survey`, which correct one known source tag (`SOURCE_FIX` in
+  `00_config.R`: Guatemala 2022, tagged with Mexico's survey in 2503 and 3201 only);
+- adds `coverage_notes`, the footnotes that change which activities or people a round
+  counts. Trends in the report compare only rounds with the same survey and coverage notes.
 
 ## Where every number comes from
 - Each figure on the report is ECLAC's own published value from the API, never recomputed.
@@ -60,4 +67,7 @@ progress..." by their member id.
   size and SHA-256 hash. `data/clean/raw_folder.txt` says which pull the tidy tables came from.
 - In `data/clean/timeuse_long.csv`, `source_id` links each value to the survey listed in
   `sources.csv`, and `notes_ids` to ECLAC's footnotes in `footnotes.csv`.
+- `output/session_info.txt` records the R and package versions of the last run.
+- `run_all.R` writes `site/inputs.md5`, hashes of the scripts and clean data behind the
+  rendered page. The atlas build warns if they no longer match, which means the page is stale.
 - API documentation: https://statistics.cepal.org/portal/cepalstat/open-data.html?lang=en

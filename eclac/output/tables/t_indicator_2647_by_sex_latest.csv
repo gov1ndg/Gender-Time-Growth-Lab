@@ -1,103 +1,103 @@
-indicator_id,indicator_name,unit,country,iso3,year,household_type,Men,Women,gap,ratio
-2647,Unpaid working time by type of household and sex,Average hours per week,Brazil,BRA,2019,One person,15.31531048,20.23987579,4.924565309999998,1.3215452482292738
-2647,Unpaid working time by type of household and sex,Average hours per week,Brazil,BRA,2019,Couple with children,11.93531704,23.93061066,11.99529362,2.0050251350507904
-2647,Unpaid working time by type of household and sex,Average hours per week,Brazil,BRA,2019,Lone parent,12.1428299,21.18492699,9.04209709,1.7446449603975758
-2647,Unpaid working time by type of household and sex,Average hours per week,Brazil,BRA,2019,Couple without children,13.12366962,22.4346447,9.31097508,1.7094795396106597
-2647,Unpaid working time by type of household and sex,Average hours per week,Brazil,BRA,2019,Extended family,11.27536011,22.3586235,11.08326339,1.9829631410326638
-2647,Unpaid working time by type of household and sex,Average hours per week,Brazil,BRA,2019,Translation in progress... [member 88231],11.20816708,20.12036896,8.91220188,1.7951524826840821
-2647,Unpaid working time by type of household and sex,Average hours per week,Brazil,BRA,2019,Translation in progress... [member 88232],12.45518875,20.44065666,7.985467909999999,1.6411358406752365
-2647,Unpaid working time by type of household and sex,Average hours per week,Ecuador,ECU,2012,One person,21.973438260000002,30.5959549,8.622516639999997,1.3924063470620458
-2647,Unpaid working time by type of household and sex,Average hours per week,Ecuador,ECU,2012,Couple with children,10.31545067,41.73931885,31.423868179999996,4.046291353162953
-2647,Unpaid working time by type of household and sex,Average hours per week,Ecuador,ECU,2012,Lone parent,11.44570446,34.88684464,23.441140179999998,3.0480294823198677
-2647,Unpaid working time by type of household and sex,Average hours per week,Ecuador,ECU,2012,Couple without children,12.66399097,37.5226593,24.85866833,2.962941097232952
-2647,Unpaid working time by type of household and sex,Average hours per week,Ecuador,ECU,2012,Extended family,9.431886673,35.73399353,26.302106857,3.7886368622614177
-2647,Unpaid working time by type of household and sex,Average hours per week,Ecuador,ECU,2012,Translation in progress... [member 88231],9.022784233,36.01768112,26.994896887,3.9918588530875714
-2647,Unpaid working time by type of household and sex,Average hours per week,Ecuador,ECU,2012,Translation in progress... [member 88232],12.86338043,30.47462463,17.6112442,2.3690992267419086
-2647,Unpaid working time by type of household and sex,Average hours per week,Honduras,HND,2009,One person,13.60823154,20.19628143,6.588049889999999,1.4841224130141453
-2647,Unpaid working time by type of household and sex,Average hours per week,Honduras,HND,2009,Couple with children,14.47100163,33.69304657,19.22204494,2.3283147519070524
-2647,Unpaid working time by type of household and sex,Average hours per week,Honduras,HND,2009,Lone parent,14.10954189,28.08762932,13.978087430000002,1.9906832935452594
-2647,Unpaid working time by type of household and sex,Average hours per week,Honduras,HND,2009,Couple without children,13.37268162,25.72867012,12.3559885,1.9239723827359019
-2647,Unpaid working time by type of household and sex,Average hours per week,Honduras,HND,2009,Extended family,13.66150284,30.10166931,16.440166469999998,2.2033937014501985
-2647,Unpaid working time by type of household and sex,Average hours per week,Honduras,HND,2009,Translation in progress... [member 88231],14.34835148,30.31614685,15.96779537,2.1128661987586046
-2647,Unpaid working time by type of household and sex,Average hours per week,Honduras,HND,2009,Translation in progress... [member 88232],14.03363705,24.77254677,10.738909720000002,1.7652264114953724
-2647,Unpaid working time by type of household and sex,Average hours per week,Mexico,MEX,2019,One person,21.76474953,31.97292709,10.20817756,1.4690234337835726
-2647,Unpaid working time by type of household and sex,Average hours per week,Mexico,MEX,2019,Couple with children,16.64859772,47.04127884,30.392681119999995,2.825540002296361
-2647,Unpaid working time by type of household and sex,Average hours per week,Mexico,MEX,2019,Lone parent,18.67937088,36.77390289,18.094532010000002,1.9686906548535752
-2647,Unpaid working time by type of household and sex,Average hours per week,Mexico,MEX,2019,Couple without children,17.55446243,40.68704987,23.132587440000002,2.3177610839547653
-2647,Unpaid working time by type of household and sex,Average hours per week,Mexico,MEX,2019,Extended family,16.40548515,42.94696426,26.54147911,2.617841768611153
-2647,Unpaid working time by type of household and sex,Average hours per week,Mexico,MEX,2019,Translation in progress... [member 88231],16.42559814,45.37342072,28.947822579999997,2.7623603313115024
-2647,Unpaid working time by type of household and sex,Average hours per week,Mexico,MEX,2019,Translation in progress... [member 88232],18.67175484,34.69008636,16.018331520000004,1.8578910582996926
-2647,Unpaid working time by type of household and sex,Average hours per week,Panama,PAN,2011,One person,17.81684303,27.31065369,9.493810659999998,1.5328559410898057
-2647,Unpaid working time by type of household and sex,Average hours per week,Panama,PAN,2011,Couple with children,13.61546803,34.76139069,21.145922659999997,2.553080849913317
-2647,Unpaid working time by type of household and sex,Average hours per week,Panama,PAN,2011,Lone parent,12.78917599,30.90039253,18.11121654,2.416136313564014
-2647,Unpaid working time by type of household and sex,Average hours per week,Panama,PAN,2011,Couple without children,14.94276142,29.8429203,14.90015888,1.9971489513348597
-2647,Unpaid working time by type of household and sex,Average hours per week,Panama,PAN,2011,Extended family,13.22204971,30.18823814,16.96618843,2.2831738499037906
-2647,Unpaid working time by type of household and sex,Average hours per week,Panama,PAN,2011,Translation in progress... [member 88231],13.78436852,NA,NA,NA
-2647,Unpaid working time by type of household and sex,Average hours per week,Panama,PAN,2011,Translation in progress... [member 88232],14.07167339,28.16893387,14.09726048,2.0018183402421905
-2647,Unpaid working time by type of household and sex,Average hours per week,Paraguay,PRY,2016,One person,16.46935081,26.40324974,9.933898929999998,1.603174894056434
-2647,Unpaid working time by type of household and sex,Average hours per week,Paraguay,PRY,2016,Couple with children,13.72388554,32.57884598,18.85496044,2.3738791674591595
-2647,Unpaid working time by type of household and sex,Average hours per week,Paraguay,PRY,2016,Lone parent,11.74503517,26.96522903,15.22019386,2.2958832084961736
-2647,Unpaid working time by type of household and sex,Average hours per week,Paraguay,PRY,2016,Couple without children,13.429574969999999,25.68380737,12.254232400000001,1.9124810299189985
-2647,Unpaid working time by type of household and sex,Average hours per week,Paraguay,PRY,2016,Extended family,11.50396252,26.95159149,15.447628969999998,2.3428093966008503
-2647,Unpaid working time by type of household and sex,Average hours per week,Paraguay,PRY,2016,Translation in progress... [member 88231],12.42381191,21.00791168,8.58409977,1.6909392891798858
-2647,Unpaid working time by type of household and sex,Average hours per week,Paraguay,PRY,2016,Translation in progress... [member 88232],12.63983727,22.55821991,9.918382639999999,1.7846922731782922
-2647,Unpaid working time by type of household and sex,Average hours per week,Dominican Republic,DOM,2016,One person,9.701825142,16.93676186,7.234936718,1.7457294490579265
-2647,Unpaid working time by type of household and sex,Average hours per week,Dominican Republic,DOM,2016,Couple with children,13.40435028,38.55150223,25.147151949999998,2.876044077087487
-2647,Unpaid working time by type of household and sex,Average hours per week,Dominican Republic,DOM,2016,Lone parent,13.76895618,33.05779266,19.288836479999997,2.400893156157898
-2647,Unpaid working time by type of household and sex,Average hours per week,Dominican Republic,DOM,2016,Couple without children,12.17381096,22.663951870000002,10.490140910000001,1.8616973718803336
-2647,Unpaid working time by type of household and sex,Average hours per week,Dominican Republic,DOM,2016,Extended family,13.0113039,34.1802597,21.1689558,2.6269665179367614
-2647,Unpaid working time by type of household and sex,Average hours per week,Dominican Republic,DOM,2016,Translation in progress... [member 88231],21.70327568,38.72013855,17.01686287,1.7840688714875137
-2647,Unpaid working time by type of household and sex,Average hours per week,Dominican Republic,DOM,2016,Translation in progress... [member 88232],11.15749264,27.03087044,15.873377800000002,2.4226653166763823
-2647,Unpaid working time by type of household and sex,Average hours per week,Colombia,COL,2021,One person,19.32165337,26.36548042,7.043827050000001,1.3645561233872814
-2647,Unpaid working time by type of household and sex,Average hours per week,Colombia,COL,2021,Couple with children,17.0459919,39.89670181,22.850709910000003,2.3405327213607325
-2647,Unpaid working time by type of household and sex,Average hours per week,Colombia,COL,2021,Lone parent,15.76010227,33.33609772,17.575995449999997,2.115220900784167
-2647,Unpaid working time by type of household and sex,Average hours per week,Colombia,COL,2021,Couple without children,16.71803665,32.68935013,15.971313480000003,1.9553342784423196
-2647,Unpaid working time by type of household and sex,Average hours per week,Colombia,COL,2021,Extended family,15.79347134,34.96604919,19.17257785,2.213955908568483
-2647,Unpaid working time by type of household and sex,Average hours per week,Colombia,COL,2021,Translation in progress... [member 88231],15.72549725,33.74612808,18.020630829999998,2.1459498255293643
-2647,Unpaid working time by type of household and sex,Average hours per week,Colombia,COL,2021,Translation in progress... [member 88232],17.22479439,29.67549706,12.450702670000002,1.7228360692205629
-2647,Unpaid working time by type of household and sex,Average hours per week,Argentina,ARG,2021,One person,19.35338402,25.25484467,5.901460650000001,1.3049317186028742
-2647,Unpaid working time by type of household and sex,Average hours per week,Costa Rica,CRI,2022,One person,24.96382713,37.49630737,12.532480239999998,1.5020255978675334
-2647,Unpaid working time by type of household and sex,Average hours per week,Costa Rica,CRI,2022,Couple with children,15.19664955,33.5505867,18.353937149999997,2.2077620852946493
-2647,Unpaid working time by type of household and sex,Average hours per week,Costa Rica,CRI,2022,Lone parent,16.23141861,32.33451462,16.10309601,1.9920941845513775
-2647,Unpaid working time by type of household and sex,Average hours per week,Costa Rica,CRI,2022,Couple without children,20.69309998,41.13980484,20.446704859999997,1.9880928850564612
-2647,Unpaid working time by type of household and sex,Average hours per week,Costa Rica,CRI,2022,Extended family,14.78774452,31.81241608,17.024671559999998,2.1512689806734637
-2647,Unpaid working time by type of household and sex,Average hours per week,Costa Rica,CRI,2022,Translation in progress... [member 88231],13.99193096,30.88728523,16.89535427,2.207506978007559
-2647,Unpaid working time by type of household and sex,Average hours per week,Costa Rica,CRI,2022,Translation in progress... [member 88232],18.47712135,32.61144257,14.13432122,1.7649633810517784
-2647,Unpaid working time by type of household and sex,Average hours per week,Guatemala,GTM,2022,One person,19.15956116,30.42858887,11.26902771,1.5881673184418594
-2647,Unpaid working time by type of household and sex,Average hours per week,Guatemala,GTM,2022,Couple with children,15.93397713,47.95975494,32.02577781,3.0099048435122238
-2647,Unpaid working time by type of household and sex,Average hours per week,Guatemala,GTM,2022,Lone parent,16.05675888,41.26508331,25.20832443,2.569950985649976
-2647,Unpaid working time by type of household and sex,Average hours per week,Guatemala,GTM,2022,Couple without children,13.50017071,36.26567459,22.765503880000004,2.686312297009465
-2647,Unpaid working time by type of household and sex,Average hours per week,Guatemala,GTM,2022,Extended family,15.23517418,44.54899216,29.313817979999996,2.924088141931568
-2647,Unpaid working time by type of household and sex,Average hours per week,Guatemala,GTM,2022,Translation in progress... [member 88232],20.78028488,41.07963943,20.29935455,1.9768564130483663
-2647,Unpaid working time by type of household and sex,Average hours per week,Uruguay,URY,2022,One person,21.88242722,30.01415443,8.131727210000001,1.371609928288385
-2647,Unpaid working time by type of household and sex,Average hours per week,Uruguay,URY,2022,Couple with children,21.19603539,40.22266769,19.026632300000003,1.8976505252004112
-2647,Unpaid working time by type of household and sex,Average hours per week,Uruguay,URY,2022,Lone parent,22.12048912,34.29800034,12.177511220000003,1.5505082258325762
-2647,Unpaid working time by type of household and sex,Average hours per week,Uruguay,URY,2022,Couple without children,20.82287216,29.8558979,9.03302574,1.4338030637940582
-2647,Unpaid working time by type of household and sex,Average hours per week,Uruguay,URY,2022,Extended family,18.36906433,36.95939255,18.590328219999996,2.0120454632868063
-2647,Unpaid working time by type of household and sex,Average hours per week,Uruguay,URY,2022,Translation in progress... [member 88232],21.19292259,29.3736496,8.180727010000002,1.3860122158828685
-2647,Unpaid working time by type of household and sex,Average hours per week,Argentina,ARG,2021,Couple with children,22.05668259,40.08787918,18.03119659,1.8174935880056113
-2647,Unpaid working time by type of household and sex,Average hours per week,Argentina,ARG,2021,Lone parent,18.81587601,29.03870773,10.222831719999999,1.5433088374183008
-2647,Unpaid working time by type of household and sex,Average hours per week,Argentina,ARG,2021,Couple without children,21.51482773,29.85536385,8.34053612,1.387664555099833
-2647,Unpaid working time by type of household and sex,Average hours per week,Argentina,ARG,2021,Extended family,22.8901844,38.42610168,15.535917280000003,1.678715252289536
-2647,Unpaid working time by type of household and sex,Average hours per week,Argentina,ARG,2021,Translation in progress... [member 88232],20.47980881,28.34111786,7.861309049999999,1.3838565644304957
-2647,Unpaid working time by type of household and sex,Average hours per week,Chile,CHL,2023,One person,21.1,28.6,7.5,1.3554502369668247
-2647,Unpaid working time by type of household and sex,Average hours per week,Chile,CHL,2023,Couple with children,22,40.6,18.6,1.8454545454545455
-2647,Unpaid working time by type of household and sex,Average hours per week,Chile,CHL,2023,Lone parent,20.4,34.2,13.800000000000004,1.6764705882352944
-2647,Unpaid working time by type of household and sex,Average hours per week,Chile,CHL,2023,Couple without children,20.2,33,12.8,1.6336633663366338
-2647,Unpaid working time by type of household and sex,Average hours per week,Chile,CHL,2023,Extended family,18.6,35.5,16.9,1.9086021505376343
-2647,Unpaid working time by type of household and sex,Average hours per week,Chile,CHL,2023,Translation in progress... [member 88231],19.1,36.3,17.199999999999996,1.9005235602094237
-2647,Unpaid working time by type of household and sex,Average hours per week,Chile,CHL,2023,Translation in progress... [member 88232],19.4,32.6,13.200000000000003,1.6804123711340209
-2647,Unpaid working time by type of household and sex,Average hours per week,El Salvador,SLV,2022,One person,23.5,38.6,15.100000000000001,1.6425531914893619
-2647,Unpaid working time by type of household and sex,Average hours per week,El Salvador,SLV,2022,Couple with children,27.4,50.3,22.9,1.8357664233576643
-2647,Unpaid working time by type of household and sex,Average hours per week,El Salvador,SLV,2022,Lone parent,26.7,40.1,13.400000000000002,1.50187265917603
-2647,Unpaid working time by type of household and sex,Average hours per week,El Salvador,SLV,2022,Couple without children,27.4,43,15.600000000000001,1.5693430656934306
-2647,Unpaid working time by type of household and sex,Average hours per week,El Salvador,SLV,2022,Extended family,26.9,45,18.1,1.6728624535315986
-2647,Unpaid working time by type of household and sex,Average hours per week,El Salvador,SLV,2022,Translation in progress... [member 88231],27.4,52,24.6,1.8978102189781023
-2647,Unpaid working time by type of household and sex,Average hours per week,El Salvador,SLV,2022,Translation in progress... [member 88232],24,37.6,13.600000000000001,1.5666666666666667
-2647,Unpaid working time by type of household and sex,Average hours per week,Peru,PER,2024,One person,18.4,29.6,11.200000000000003,1.6086956521739133
-2647,Unpaid working time by type of household and sex,Average hours per week,Peru,PER,2024,Couple with children,16.3,43.7,27.400000000000002,2.6809815950920246
-2647,Unpaid working time by type of household and sex,Average hours per week,Peru,PER,2024,Lone parent,15.8,33.4,17.599999999999998,2.113924050632911
-2647,Unpaid working time by type of household and sex,Average hours per week,Peru,PER,2024,Couple without children,20.3,37.5,17.2,1.8472906403940885
-2647,Unpaid working time by type of household and sex,Average hours per week,Peru,PER,2024,Extended family,16.6,37.6,21,2.265060240963855
-2647,Unpaid working time by type of household and sex,Average hours per week,Peru,PER,2024,Translation in progress... [member 88231],17.4,39.1,21.700000000000003,2.2471264367816093
-2647,Unpaid working time by type of household and sex,Average hours per week,Peru,PER,2024,Translation in progress... [member 88232],20.7,33.7,13.000000000000004,1.6280193236714977
+indicator_id,indicator_name,unit,country,iso3,year,household_type,Men,Women,few_obs,gap,ratio
+2647,Unpaid working time by type of household and sex,Average hours per week,Brazil,BRA,2019,One person,15.31531048,20.23987579,FALSE,4.924565309999998,1.3215452482292738
+2647,Unpaid working time by type of household and sex,Average hours per week,Brazil,BRA,2019,Couple with children,11.93531704,23.93061066,FALSE,11.99529362,2.0050251350507904
+2647,Unpaid working time by type of household and sex,Average hours per week,Brazil,BRA,2019,Lone parent,12.1428299,21.18492699,FALSE,9.04209709,1.7446449603975758
+2647,Unpaid working time by type of household and sex,Average hours per week,Brazil,BRA,2019,Couple without children,13.12366962,22.4346447,FALSE,9.31097508,1.7094795396106597
+2647,Unpaid working time by type of household and sex,Average hours per week,Brazil,BRA,2019,Extended family,11.27536011,22.3586235,FALSE,11.08326339,1.9829631410326638
+2647,Unpaid working time by type of household and sex,Average hours per week,Brazil,BRA,2019,Translation in progress... [member 88231],11.20816708,20.12036896,FALSE,8.91220188,1.7951524826840821
+2647,Unpaid working time by type of household and sex,Average hours per week,Brazil,BRA,2019,Translation in progress... [member 88232],12.45518875,20.44065666,FALSE,7.985467909999999,1.6411358406752365
+2647,Unpaid working time by type of household and sex,Average hours per week,Ecuador,ECU,2012,One person,21.973438260000002,30.5959549,FALSE,8.622516639999997,1.3924063470620458
+2647,Unpaid working time by type of household and sex,Average hours per week,Ecuador,ECU,2012,Couple with children,10.31545067,41.73931885,FALSE,31.423868179999996,4.046291353162953
+2647,Unpaid working time by type of household and sex,Average hours per week,Ecuador,ECU,2012,Lone parent,11.44570446,34.88684464,FALSE,23.441140179999998,3.0480294823198677
+2647,Unpaid working time by type of household and sex,Average hours per week,Ecuador,ECU,2012,Couple without children,12.66399097,37.5226593,FALSE,24.85866833,2.962941097232952
+2647,Unpaid working time by type of household and sex,Average hours per week,Ecuador,ECU,2012,Extended family,9.431886673,35.73399353,FALSE,26.302106857,3.7886368622614177
+2647,Unpaid working time by type of household and sex,Average hours per week,Ecuador,ECU,2012,Translation in progress... [member 88231],9.022784233,36.01768112,FALSE,26.994896887,3.9918588530875714
+2647,Unpaid working time by type of household and sex,Average hours per week,Ecuador,ECU,2012,Translation in progress... [member 88232],12.86338043,30.47462463,FALSE,17.6112442,2.3690992267419086
+2647,Unpaid working time by type of household and sex,Average hours per week,Honduras,HND,2009,One person,13.60823154,20.19628143,FALSE,6.588049889999999,1.4841224130141453
+2647,Unpaid working time by type of household and sex,Average hours per week,Honduras,HND,2009,Couple with children,14.47100163,33.69304657,FALSE,19.22204494,2.3283147519070524
+2647,Unpaid working time by type of household and sex,Average hours per week,Honduras,HND,2009,Lone parent,14.10954189,28.08762932,FALSE,13.978087430000002,1.9906832935452594
+2647,Unpaid working time by type of household and sex,Average hours per week,Honduras,HND,2009,Couple without children,13.37268162,25.72867012,FALSE,12.3559885,1.9239723827359019
+2647,Unpaid working time by type of household and sex,Average hours per week,Honduras,HND,2009,Extended family,13.66150284,30.10166931,FALSE,16.440166469999998,2.2033937014501985
+2647,Unpaid working time by type of household and sex,Average hours per week,Honduras,HND,2009,Translation in progress... [member 88231],14.34835148,30.31614685,FALSE,15.96779537,2.1128661987586046
+2647,Unpaid working time by type of household and sex,Average hours per week,Honduras,HND,2009,Translation in progress... [member 88232],14.03363705,24.77254677,FALSE,10.738909720000002,1.7652264114953724
+2647,Unpaid working time by type of household and sex,Average hours per week,Mexico,MEX,2019,One person,21.76474953,31.97292709,FALSE,10.20817756,1.4690234337835726
+2647,Unpaid working time by type of household and sex,Average hours per week,Mexico,MEX,2019,Couple with children,16.64859772,47.04127884,FALSE,30.392681119999995,2.825540002296361
+2647,Unpaid working time by type of household and sex,Average hours per week,Mexico,MEX,2019,Lone parent,18.67937088,36.77390289,FALSE,18.094532010000002,1.9686906548535752
+2647,Unpaid working time by type of household and sex,Average hours per week,Mexico,MEX,2019,Couple without children,17.55446243,40.68704987,FALSE,23.132587440000002,2.3177610839547653
+2647,Unpaid working time by type of household and sex,Average hours per week,Mexico,MEX,2019,Extended family,16.40548515,42.94696426,FALSE,26.54147911,2.617841768611153
+2647,Unpaid working time by type of household and sex,Average hours per week,Mexico,MEX,2019,Translation in progress... [member 88231],16.42559814,45.37342072,FALSE,28.947822579999997,2.7623603313115024
+2647,Unpaid working time by type of household and sex,Average hours per week,Mexico,MEX,2019,Translation in progress... [member 88232],18.67175484,34.69008636,FALSE,16.018331520000004,1.8578910582996926
+2647,Unpaid working time by type of household and sex,Average hours per week,Panama,PAN,2011,One person,17.81684303,27.31065369,FALSE,9.493810659999998,1.5328559410898057
+2647,Unpaid working time by type of household and sex,Average hours per week,Panama,PAN,2011,Couple with children,13.61546803,34.76139069,FALSE,21.145922659999997,2.553080849913317
+2647,Unpaid working time by type of household and sex,Average hours per week,Panama,PAN,2011,Lone parent,12.78917599,30.90039253,FALSE,18.11121654,2.416136313564014
+2647,Unpaid working time by type of household and sex,Average hours per week,Panama,PAN,2011,Couple without children,14.94276142,29.8429203,FALSE,14.90015888,1.9971489513348597
+2647,Unpaid working time by type of household and sex,Average hours per week,Panama,PAN,2011,Extended family,13.22204971,30.18823814,FALSE,16.96618843,2.2831738499037906
+2647,Unpaid working time by type of household and sex,Average hours per week,Panama,PAN,2011,Translation in progress... [member 88231],13.78436852,NA,FALSE,NA,NA
+2647,Unpaid working time by type of household and sex,Average hours per week,Panama,PAN,2011,Translation in progress... [member 88232],14.07167339,28.16893387,FALSE,14.09726048,2.0018183402421905
+2647,Unpaid working time by type of household and sex,Average hours per week,Paraguay,PRY,2016,One person,16.46935081,26.40324974,FALSE,9.933898929999998,1.603174894056434
+2647,Unpaid working time by type of household and sex,Average hours per week,Paraguay,PRY,2016,Couple with children,13.72388554,32.57884598,FALSE,18.85496044,2.3738791674591595
+2647,Unpaid working time by type of household and sex,Average hours per week,Paraguay,PRY,2016,Lone parent,11.74503517,26.96522903,FALSE,15.22019386,2.2958832084961736
+2647,Unpaid working time by type of household and sex,Average hours per week,Paraguay,PRY,2016,Couple without children,13.429574969999999,25.68380737,FALSE,12.254232400000001,1.9124810299189985
+2647,Unpaid working time by type of household and sex,Average hours per week,Paraguay,PRY,2016,Extended family,11.50396252,26.95159149,FALSE,15.447628969999998,2.3428093966008503
+2647,Unpaid working time by type of household and sex,Average hours per week,Paraguay,PRY,2016,Translation in progress... [member 88231],12.42381191,21.00791168,FALSE,8.58409977,1.6909392891798858
+2647,Unpaid working time by type of household and sex,Average hours per week,Paraguay,PRY,2016,Translation in progress... [member 88232],12.63983727,22.55821991,FALSE,9.918382639999999,1.7846922731782922
+2647,Unpaid working time by type of household and sex,Average hours per week,Dominican Republic,DOM,2016,One person,9.701825142,16.93676186,FALSE,7.234936718,1.7457294490579265
+2647,Unpaid working time by type of household and sex,Average hours per week,Dominican Republic,DOM,2016,Couple with children,13.40435028,38.55150223,FALSE,25.147151949999998,2.876044077087487
+2647,Unpaid working time by type of household and sex,Average hours per week,Dominican Republic,DOM,2016,Lone parent,13.76895618,33.05779266,FALSE,19.288836479999997,2.400893156157898
+2647,Unpaid working time by type of household and sex,Average hours per week,Dominican Republic,DOM,2016,Couple without children,12.17381096,22.663951870000002,FALSE,10.490140910000001,1.8616973718803336
+2647,Unpaid working time by type of household and sex,Average hours per week,Dominican Republic,DOM,2016,Extended family,13.0113039,34.1802597,FALSE,21.1689558,2.6269665179367614
+2647,Unpaid working time by type of household and sex,Average hours per week,Dominican Republic,DOM,2016,Translation in progress... [member 88231],21.70327568,38.72013855,FALSE,17.01686287,1.7840688714875137
+2647,Unpaid working time by type of household and sex,Average hours per week,Dominican Republic,DOM,2016,Translation in progress... [member 88232],11.15749264,27.03087044,FALSE,15.873377800000002,2.4226653166763823
+2647,Unpaid working time by type of household and sex,Average hours per week,Colombia,COL,2021,One person,19.32165337,26.36548042,FALSE,7.043827050000001,1.3645561233872814
+2647,Unpaid working time by type of household and sex,Average hours per week,Colombia,COL,2021,Couple with children,17.0459919,39.89670181,FALSE,22.850709910000003,2.3405327213607325
+2647,Unpaid working time by type of household and sex,Average hours per week,Colombia,COL,2021,Lone parent,15.76010227,33.33609772,FALSE,17.575995449999997,2.115220900784167
+2647,Unpaid working time by type of household and sex,Average hours per week,Colombia,COL,2021,Couple without children,16.71803665,32.68935013,FALSE,15.971313480000003,1.9553342784423196
+2647,Unpaid working time by type of household and sex,Average hours per week,Colombia,COL,2021,Extended family,15.79347134,34.96604919,FALSE,19.17257785,2.213955908568483
+2647,Unpaid working time by type of household and sex,Average hours per week,Colombia,COL,2021,Translation in progress... [member 88231],15.72549725,33.74612808,FALSE,18.020630829999998,2.1459498255293643
+2647,Unpaid working time by type of household and sex,Average hours per week,Colombia,COL,2021,Translation in progress... [member 88232],17.22479439,29.67549706,FALSE,12.450702670000002,1.7228360692205629
+2647,Unpaid working time by type of household and sex,Average hours per week,Argentina,ARG,2021,One person,19.35338402,25.25484467,FALSE,5.901460650000001,1.3049317186028742
+2647,Unpaid working time by type of household and sex,Average hours per week,Costa Rica,CRI,2022,One person,24.96382713,37.49630737,FALSE,12.532480239999998,1.5020255978675334
+2647,Unpaid working time by type of household and sex,Average hours per week,Costa Rica,CRI,2022,Couple with children,15.19664955,33.5505867,FALSE,18.353937149999997,2.2077620852946493
+2647,Unpaid working time by type of household and sex,Average hours per week,Costa Rica,CRI,2022,Lone parent,16.23141861,32.33451462,FALSE,16.10309601,1.9920941845513775
+2647,Unpaid working time by type of household and sex,Average hours per week,Costa Rica,CRI,2022,Couple without children,20.69309998,41.13980484,FALSE,20.446704859999997,1.9880928850564612
+2647,Unpaid working time by type of household and sex,Average hours per week,Costa Rica,CRI,2022,Extended family,14.78774452,31.81241608,FALSE,17.024671559999998,2.1512689806734637
+2647,Unpaid working time by type of household and sex,Average hours per week,Costa Rica,CRI,2022,Translation in progress... [member 88231],13.99193096,30.88728523,FALSE,16.89535427,2.207506978007559
+2647,Unpaid working time by type of household and sex,Average hours per week,Costa Rica,CRI,2022,Translation in progress... [member 88232],18.47712135,32.61144257,FALSE,14.13432122,1.7649633810517784
+2647,Unpaid working time by type of household and sex,Average hours per week,Guatemala,GTM,2022,One person,19.15956116,30.42858887,FALSE,11.26902771,1.5881673184418594
+2647,Unpaid working time by type of household and sex,Average hours per week,Guatemala,GTM,2022,Couple with children,15.93397713,47.95975494,FALSE,32.02577781,3.0099048435122238
+2647,Unpaid working time by type of household and sex,Average hours per week,Guatemala,GTM,2022,Lone parent,16.05675888,41.26508331,FALSE,25.20832443,2.569950985649976
+2647,Unpaid working time by type of household and sex,Average hours per week,Guatemala,GTM,2022,Couple without children,13.50017071,36.26567459,FALSE,22.765503880000004,2.686312297009465
+2647,Unpaid working time by type of household and sex,Average hours per week,Guatemala,GTM,2022,Extended family,15.23517418,44.54899216,FALSE,29.313817979999996,2.924088141931568
+2647,Unpaid working time by type of household and sex,Average hours per week,Guatemala,GTM,2022,Translation in progress... [member 88232],20.78028488,41.07963943,FALSE,20.29935455,1.9768564130483663
+2647,Unpaid working time by type of household and sex,Average hours per week,Uruguay,URY,2022,One person,21.88242722,30.01415443,FALSE,8.131727210000001,1.371609928288385
+2647,Unpaid working time by type of household and sex,Average hours per week,Uruguay,URY,2022,Couple with children,21.19603539,40.22266769,FALSE,19.026632300000003,1.8976505252004112
+2647,Unpaid working time by type of household and sex,Average hours per week,Uruguay,URY,2022,Lone parent,22.12048912,34.29800034,FALSE,12.177511220000003,1.5505082258325762
+2647,Unpaid working time by type of household and sex,Average hours per week,Uruguay,URY,2022,Couple without children,20.82287216,29.8558979,FALSE,9.03302574,1.4338030637940582
+2647,Unpaid working time by type of household and sex,Average hours per week,Uruguay,URY,2022,Extended family,18.36906433,36.95939255,FALSE,18.590328219999996,2.0120454632868063
+2647,Unpaid working time by type of household and sex,Average hours per week,Uruguay,URY,2022,Translation in progress... [member 88232],21.19292259,29.3736496,FALSE,8.180727010000002,1.3860122158828685
+2647,Unpaid working time by type of household and sex,Average hours per week,Argentina,ARG,2021,Couple with children,22.05668259,40.08787918,FALSE,18.03119659,1.8174935880056113
+2647,Unpaid working time by type of household and sex,Average hours per week,Argentina,ARG,2021,Lone parent,18.81587601,29.03870773,FALSE,10.222831719999999,1.5433088374183008
+2647,Unpaid working time by type of household and sex,Average hours per week,Argentina,ARG,2021,Couple without children,21.51482773,29.85536385,FALSE,8.34053612,1.387664555099833
+2647,Unpaid working time by type of household and sex,Average hours per week,Argentina,ARG,2021,Extended family,22.8901844,38.42610168,FALSE,15.535917280000003,1.678715252289536
+2647,Unpaid working time by type of household and sex,Average hours per week,Argentina,ARG,2021,Translation in progress... [member 88232],20.47980881,28.34111786,FALSE,7.861309049999999,1.3838565644304957
+2647,Unpaid working time by type of household and sex,Average hours per week,Chile,CHL,2023,One person,21.1,28.6,FALSE,7.5,1.3554502369668247
+2647,Unpaid working time by type of household and sex,Average hours per week,Chile,CHL,2023,Couple with children,22,40.6,FALSE,18.6,1.8454545454545455
+2647,Unpaid working time by type of household and sex,Average hours per week,Chile,CHL,2023,Lone parent,20.4,34.2,FALSE,13.800000000000004,1.6764705882352944
+2647,Unpaid working time by type of household and sex,Average hours per week,Chile,CHL,2023,Couple without children,20.2,33,FALSE,12.8,1.6336633663366338
+2647,Unpaid working time by type of household and sex,Average hours per week,Chile,CHL,2023,Extended family,18.6,35.5,FALSE,16.9,1.9086021505376343
+2647,Unpaid working time by type of household and sex,Average hours per week,Chile,CHL,2023,Translation in progress... [member 88231],19.1,36.3,FALSE,17.199999999999996,1.9005235602094237
+2647,Unpaid working time by type of household and sex,Average hours per week,Chile,CHL,2023,Translation in progress... [member 88232],19.4,32.6,FALSE,13.200000000000003,1.6804123711340209
+2647,Unpaid working time by type of household and sex,Average hours per week,El Salvador,SLV,2022,One person,23.5,38.6,FALSE,15.100000000000001,1.6425531914893619
+2647,Unpaid working time by type of household and sex,Average hours per week,El Salvador,SLV,2022,Couple with children,27.4,50.3,FALSE,22.9,1.8357664233576643
+2647,Unpaid working time by type of household and sex,Average hours per week,El Salvador,SLV,2022,Lone parent,26.7,40.1,FALSE,13.400000000000002,1.50187265917603
+2647,Unpaid working time by type of household and sex,Average hours per week,El Salvador,SLV,2022,Couple without children,27.4,43,FALSE,15.600000000000001,1.5693430656934306
+2647,Unpaid working time by type of household and sex,Average hours per week,El Salvador,SLV,2022,Extended family,26.9,45,FALSE,18.1,1.6728624535315986
+2647,Unpaid working time by type of household and sex,Average hours per week,El Salvador,SLV,2022,Translation in progress... [member 88231],27.4,52,FALSE,24.6,1.8978102189781023
+2647,Unpaid working time by type of household and sex,Average hours per week,El Salvador,SLV,2022,Translation in progress... [member 88232],24,37.6,FALSE,13.600000000000001,1.5666666666666667
+2647,Unpaid working time by type of household and sex,Average hours per week,Peru,PER,2024,One person,18.4,29.6,FALSE,11.200000000000003,1.6086956521739133
+2647,Unpaid working time by type of household and sex,Average hours per week,Peru,PER,2024,Couple with children,16.3,43.7,FALSE,27.400000000000002,2.6809815950920246
+2647,Unpaid working time by type of household and sex,Average hours per week,Peru,PER,2024,Lone parent,15.8,33.4,FALSE,17.599999999999998,2.113924050632911
+2647,Unpaid working time by type of household and sex,Average hours per week,Peru,PER,2024,Couple without children,20.3,37.5,FALSE,17.2,1.8472906403940885
+2647,Unpaid working time by type of household and sex,Average hours per week,Peru,PER,2024,Extended family,16.6,37.6,FALSE,21,2.265060240963855
+2647,Unpaid working time by type of household and sex,Average hours per week,Peru,PER,2024,Translation in progress... [member 88231],17.4,39.1,FALSE,21.700000000000003,2.2471264367816093
+2647,Unpaid working time by type of household and sex,Average hours per week,Peru,PER,2024,Translation in progress... [member 88232],20.7,33.7,FALSE,13.000000000000004,1.6280193236714977

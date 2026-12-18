@@ -34,12 +34,22 @@ fetch <- function(url, dest, tries = 4) {
     if (ok) break
     Sys.sleep(2^i)
   }
-  sha <- if (ok) system2("sha256sum", shQuote(dest), stdout = TRUE) else NA
-  sha <- if (length(sha) && !is.na(sha[1])) sub(" .*$", "", sha[1]) else NA_character_
+  sha <- if (ok) sha256_file(dest) else NA_character_
   manifest[nrow(manifest) + 1, ] <<- list(basename(dest), url,
     format(Sys.time(), "%Y-%m-%dT%H:%M:%SZ", tz = "UTC"),
     if (ok) file.size(dest) else NA, sha, ok)
   ok
+}
+
+# SHA-256 of a file: sha256sum on Linux, shasum on macOS, certutil on Windows.
+sha256_file <- function(f) {
+  cmd <- if (nzchar(Sys.which("sha256sum"))) list("sha256sum", shQuote(f))
+         else if (nzchar(Sys.which("shasum"))) list("shasum", c("-a", "256", shQuote(f)))
+         else if (.Platform$OS.type == "windows") list("certutil", c("-hashfile", shQuote(f), "SHA256"))
+         else return(NA_character_)
+  o <- tryCatch(system2(cmd[[1]], cmd[[2]], stdout = TRUE), error = function(e) character())
+  if (!length(o) || is.na(o[1])) return(NA_character_)
+  if (cmd[[1]] == "certutil") tolower(gsub(" ", "", o[2])) else sub("\\s.*$", "", o[1])
 }
 
 logf("Run started; writing to ", out)
