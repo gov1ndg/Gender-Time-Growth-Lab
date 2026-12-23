@@ -141,6 +141,7 @@ Result: 13,683 values.
 | `sources.csv` | 531 | The survey behind each source id, per indicator (for example "Argentina: Module on unpaid work and time use in the Anual Urban Household Survey"). |
 | `footnotes.csv` | 921 | The text of every footnote id, per indicator. |
 | `raw_folder.txt` | 1 | Which raw pull these tables were built from. |
+| `labour_long.csv` | 82,476 | Ten of the labour market indicators (120, 2287, 2296, 119, 252, 136, 2679, 2323, 2677, 5531), same treatment as above (decoded, empty and regional cells dropped, duplicates checked, few-observation values flagged). Used only by `eclac/analysis/`. No survey or coverage-note columns: these come from ECLAC's harmonised household surveys, not time-use surveys. |
 
 The three helper columns in `timeuse_long.csv`:
 
@@ -209,6 +210,18 @@ The eight figures, each drawn from the tables or indicators above:
 Everything in stages 1 to 4 is committed to the repository: raw JSON, clean CSVs, output tables
 and figures, the rendered page and the scripts. Anyone can rebuild stages 2 to 4 from the
 committed raw folder with `Rscript eclac/run_all.R`.
+
+---
+
+## The analysis folder, `eclac/analysis/`
+
+A second page, https://gov1ndg.github.io/Gender-Time-Growth-Lab/eclac/analysis/, built the same way:
+`R/prep.R` reads `timeuse_long.csv` and `labour_long.csv` and writes one small table per exhibit to
+`analysis/data/`; one script per chart writes `analysis/plots/`; `report/index.qmd` renders
+`analysis/site/index.html`, which the site build copies. Reading rules for its two tests are in
+`analysis/PREREG.md`, written before the results, and every choice is in `analysis/NOTES.md`.
+Aggregation there follows the same rule: differences within a country (between two rounds, two years,
+two quintiles, or women and men) and counts of countries, never averages across countries.
 
 ---
 

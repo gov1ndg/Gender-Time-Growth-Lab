@@ -3,7 +3,8 @@
 Descriptive statistics on gender and time use in Latin America and the Caribbean, from
 ECLAC's CEPALSTAT database and Gender Equality Observatory. The questions and the rules for
 reading the numbers are in [LENS.md](LENS.md). What each dataset holds, how it was processed and what was
-aggregated over what, from the raw download to the page, is in [DATA_LINEAGE.md](DATA_LINEAGE.md). The rendered report is published with the
+aggregated over what, from the raw download to the page, is in [DATA_LINEAGE.md](DATA_LINEAGE.md). Exhibits in the style of the 11 December Growth Lab deck, on time use, participation, pay and
+employment structure, are in [analysis/](analysis/) and on the page **https://gov1ndg.github.io/Gender-Time-Growth-Lab/eclac/analysis/**. The rendered report is published with the
 atlas at **https://gov1ndg.github.io/Gender-Time-Growth-Lab/eclac/**.
 
 ## Layout

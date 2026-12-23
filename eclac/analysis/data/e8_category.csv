@@ -1,0 +1,341 @@
+country,year,sex,category,value,when
+Bolivia (Plurinational State of),2000,Men,Employees,37.6,First
+Bolivia (Plurinational State of),2000,Men,Self_employed,49.2,First
+Bolivia (Plurinational State of),2000,Men,Employers,2.8,First
+Bolivia (Plurinational State of),2000,Men,Unpaid family workers,10.3,First
+Bolivia (Plurinational State of),2000,Men,Domestic service,0.1,First
+Bolivia (Plurinational State of),2000,Women,Employees,21.2,First
+Bolivia (Plurinational State of),2000,Women,Self_employed,39,First
+Bolivia (Plurinational State of),2000,Women,Employers,1.1,First
+Bolivia (Plurinational State of),2000,Women,Unpaid family workers,32.7,First
+Bolivia (Plurinational State of),2000,Women,Domestic service,6,First
+Bolivia (Plurinational State of),2025,Men,Employees,38.5,Latest
+Bolivia (Plurinational State of),2025,Men,Self_employed,49.9,Latest
+Bolivia (Plurinational State of),2025,Men,Employers,4,Latest
+Bolivia (Plurinational State of),2025,Men,Unpaid family workers,7.4,Latest
+Bolivia (Plurinational State of),2025,Men,Domestic service,0.2,Latest
+Bolivia (Plurinational State of),2025,Women,Employees,31.4,Latest
+Bolivia (Plurinational State of),2025,Women,Self_employed,42.6,Latest
+Bolivia (Plurinational State of),2025,Women,Employers,1.6,Latest
+Bolivia (Plurinational State of),2025,Women,Unpaid family workers,20.8,Latest
+Bolivia (Plurinational State of),2025,Women,Domestic service,3.6,Latest
+Brazil,2001,Men,Employees,60.4,First
+Brazil,2001,Men,Self_employed,29.1,First
+Brazil,2001,Men,Employers,5.6,First
+Brazil,2001,Men,Unpaid family workers,4.1,First
+Brazil,2001,Men,Domestic service,0.8,First
+Brazil,2001,Women,Employees,47.7,First
+Brazil,2001,Women,Self_employed,22.9,First
+Brazil,2001,Women,Employers,2.5,First
+Brazil,2001,Women,Unpaid family workers,8.9,First
+Brazil,2001,Women,Domestic service,17.9,First
+Brazil,2025,Men,Employees,63.9,Latest
+Brazil,2025,Men,Self_employed,29.2,Latest
+Brazil,2025,Men,Employers,5.4,Latest
+Brazil,2025,Men,Unpaid family workers,0.7,Latest
+Brazil,2025,Men,Domestic service,0.8,Latest
+Brazil,2025,Women,Employees,63.1,Latest
+Brazil,2025,Women,Self_employed,20.4,Latest
+Brazil,2025,Women,Employers,3.1,Latest
+Brazil,2025,Women,Unpaid family workers,1.8,Latest
+Brazil,2025,Women,Domestic service,11.5,Latest
+Chile,2000,Men,Employees,72.6,First
+Chile,2000,Men,Self_employed,21.1,First
+Chile,2000,Men,Employers,5.2,First
+Chile,2000,Men,Unpaid family workers,0.9,First
+Chile,2000,Men,Domestic service,0.1,First
+Chile,2000,Women,Employees,61.8,First
+Chile,2000,Women,Self_employed,17,First
+Chile,2000,Women,Employers,2.5,First
+Chile,2000,Women,Unpaid family workers,2.5,First
+Chile,2000,Women,Domestic service,16.2,First
+Chile,2024,Men,Employees,75,Latest
+Chile,2024,Men,Self_employed,20.7,Latest
+Chile,2024,Men,Employers,4,Latest
+Chile,2024,Men,Unpaid family workers,0.3,Latest
+Chile,2024,Men,Domestic service,0.1,Latest
+Chile,2024,Women,Employees,72.9,Latest
+Chile,2024,Women,Self_employed,18.9,Latest
+Chile,2024,Women,Employers,2.2,Latest
+Chile,2024,Women,Unpaid family workers,0.5,Latest
+Chile,2024,Women,Domestic service,5.5,Latest
+Colombia,2002,Men,Employees,48.4,First
+Colombia,2002,Men,Self_employed,41.8,First
+Colombia,2002,Men,Employers,6.4,First
+Colombia,2002,Men,Unpaid family workers,3,First
+Colombia,2002,Men,Domestic service,0.4,First
+Colombia,2002,Women,Employees,40.2,First
+Colombia,2002,Women,Self_employed,37.1,First
+Colombia,2002,Women,Employers,2.9,First
+Colombia,2002,Women,Unpaid family workers,7.8,First
+Colombia,2002,Women,Domestic service,12.1,First
+Colombia,2025,Men,Employees,46.3,Latest
+Colombia,2025,Men,Self_employed,49.2,Latest
+Colombia,2025,Men,Employers,3,Latest
+Colombia,2025,Men,Unpaid family workers,1.1,Latest
+Colombia,2025,Men,Domestic service,0.4,Latest
+Colombia,2025,Women,Employees,50.5,Latest
+Colombia,2025,Women,Self_employed,38.4,Latest
+Colombia,2025,Women,Employers,1.7,Latest
+Colombia,2025,Women,Unpaid family workers,2.8,Latest
+Colombia,2025,Women,Domestic service,6.7,Latest
+Costa Rica,2000,Men,Employees,68.6,First
+Costa Rica,2000,Men,Self_employed,22.5,First
+Costa Rica,2000,Men,Employers,7.1,First
+Costa Rica,2000,Men,Unpaid family workers,1.5,First
+Costa Rica,2000,Men,Domestic service,0.3,First
+Costa Rica,2000,Women,Employees,63.9,First
+Costa Rica,2000,Women,Self_employed,16.8,First
+Costa Rica,2000,Women,Employers,3.1,First
+Costa Rica,2000,Women,Unpaid family workers,2.8,First
+Costa Rica,2000,Women,Domestic service,13.4,First
+Costa Rica,2025,Men,Employees,71.5,Latest
+Costa Rica,2025,Men,Self_employed,23,Latest
+Costa Rica,2025,Men,Employers,3.9,Latest
+Costa Rica,2025,Men,Unpaid family workers,0.5,Latest
+Costa Rica,2025,Men,Domestic service,1.2,Latest
+Costa Rica,2025,Women,Employees,66.2,Latest
+Costa Rica,2025,Women,Self_employed,16.6,Latest
+Costa Rica,2025,Women,Employers,2.3,Latest
+Costa Rica,2025,Women,Unpaid family workers,0.9,Latest
+Costa Rica,2025,Women,Domestic service,13.9,Latest
+Ecuador,2001,Men,Employees,56.2,First
+Ecuador,2001,Men,Self_employed,29.2,First
+Ecuador,2001,Men,Employers,6.9,First
+Ecuador,2001,Men,Unpaid family workers,6.9,First
+Ecuador,2001,Men,Domestic service,0.7,First
+Ecuador,2001,Women,Employees,35.4,First
+Ecuador,2001,Women,Self_employed,31.1,First
+Ecuador,2001,Women,Employers,3.3,First
+Ecuador,2001,Women,Unpaid family workers,21.2,First
+Ecuador,2001,Women,Domestic service,8.4,First
+Ecuador,2025,Men,Employees,57.8,Latest
+Ecuador,2025,Men,Self_employed,33,Latest
+Ecuador,2025,Men,Employers,2.6,Latest
+Ecuador,2025,Men,Unpaid family workers,6.3,Latest
+Ecuador,2025,Men,Domestic service,0.3,Latest
+Ecuador,2025,Women,Employees,37.5,Latest
+Ecuador,2025,Women,Self_employed,37.2,Latest
+Ecuador,2025,Women,Employers,1.7,Latest
+Ecuador,2025,Women,Unpaid family workers,17.6,Latest
+Ecuador,2025,Women,Domestic service,6,Latest
+El Salvador,2000,Men,Employees,61.1,First
+El Salvador,2000,Men,Self_employed,24.7,First
+El Salvador,2000,Men,Employers,7.2,First
+El Salvador,2000,Men,Unpaid family workers,6.3,First
+El Salvador,2000,Men,Domestic service,0.5,First
+El Salvador,2000,Women,Employees,41.7,First
+El Salvador,2000,Women,Self_employed,38.9,First
+El Salvador,2000,Women,Employers,3.2,First
+El Salvador,2000,Women,Unpaid family workers,6.3,First
+El Salvador,2000,Women,Domestic service,9.9,First
+El Salvador,2025,Men,Employees,68.9,Latest
+El Salvador,2025,Men,Self_employed,22.2,Latest
+El Salvador,2025,Men,Employers,5.6,Latest
+El Salvador,2025,Men,Unpaid family workers,2.9,Latest
+El Salvador,2025,Men,Domestic service,0.5,Latest
+El Salvador,2025,Women,Employees,48.4,Latest
+El Salvador,2025,Women,Self_employed,33.6,Latest
+El Salvador,2025,Women,Employers,2.8,Latest
+El Salvador,2025,Women,Unpaid family workers,5.2,Latest
+El Salvador,2025,Women,Domestic service,10,Latest
+Guatemala,2000,Men,Employees,54.5,First
+Guatemala,2000,Men,Self_employed,28.7,First
+Guatemala,2000,Men,Employers,5.1,First
+Guatemala,2000,Men,Unpaid family workers,11.3,First
+Guatemala,2000,Men,Domestic service,0.5,First
+Guatemala,2000,Women,Employees,34.1,First
+Guatemala,2000,Women,Self_employed,33.6,First
+Guatemala,2000,Women,Employers,5,First
+Guatemala,2000,Women,Unpaid family workers,18.8,First
+Guatemala,2000,Women,Domestic service,8.5,First
+Guatemala,2023,Men,Employees,71,Latest
+Guatemala,2023,Men,Self_employed,19.9,Latest
+Guatemala,2023,Men,Employers,2.5,Latest
+Guatemala,2023,Men,Unpaid family workers,6.5,Latest
+Guatemala,2023,Men,Domestic service,0.2,Latest
+Guatemala,2023,Women,Employees,44.9,Latest
+Guatemala,2023,Women,Self_employed,28.1,Latest
+Guatemala,2023,Women,Employers,2.3,Latest
+Guatemala,2023,Women,Unpaid family workers,9.9,Latest
+Guatemala,2023,Women,Domestic service,14.9,Latest
+Honduras,2001,Men,Employees,45.7,First
+Honduras,2001,Men,Self_employed,40.7,First
+Honduras,2001,Men,Employers,4.4,First
+Honduras,2001,Men,Unpaid family workers,9,First
+Honduras,2001,Men,Domestic service,0.3,First
+Honduras,2001,Women,Employees,40.2,First
+Honduras,2001,Women,Self_employed,39.5,First
+Honduras,2001,Women,Employers,2.5,First
+Honduras,2001,Women,Unpaid family workers,9,First
+Honduras,2001,Women,Domestic service,8.7,First
+Honduras,2025,Men,Employees,67.2,Latest
+Honduras,2025,Men,Self_employed,23.2,Latest
+Honduras,2025,Men,Employers,6,Latest
+Honduras,2025,Men,Unpaid family workers,3.4,Latest
+Honduras,2025,Men,Domestic service,0.3,Latest
+Honduras,2025,Women,Employees,42.5,Latest
+Honduras,2025,Women,Self_employed,39.6,Latest
+Honduras,2025,Women,Employers,3.6,Latest
+Honduras,2025,Women,Unpaid family workers,8,Latest
+Honduras,2025,Women,Domestic service,6.4,Latest
+Mexico,2000,Men,Employees,68.6,First
+Mexico,2000,Men,Self_employed,19.7,First
+Mexico,2000,Men,Employers,6.2,First
+Mexico,2000,Men,Unpaid family workers,4.8,First
+Mexico,2000,Men,Domestic service,0.7,First
+Mexico,2000,Women,Employees,53.9,First
+Mexico,2000,Women,Self_employed,25.7,First
+Mexico,2000,Women,Employers,2.3,First
+Mexico,2000,Women,Unpaid family workers,11.8,First
+Mexico,2000,Women,Domestic service,6.4,First
+Mexico,2024,Men,Employees,76.8,Latest
+Mexico,2024,Men,Self_employed,11.4,Latest
+Mexico,2024,Men,Employers,8.8,Latest
+Mexico,2024,Men,Unpaid family workers,2.9,Latest
+Mexico,2024,Men,Domestic service,0.2,Latest
+Mexico,2024,Women,Employees,63,Latest
+Mexico,2024,Women,Self_employed,16.8,Latest
+Mexico,2024,Women,Employers,7.2,Latest
+Mexico,2024,Women,Unpaid family workers,5.4,Latest
+Mexico,2024,Women,Domestic service,7.6,Latest
+Nicaragua,2001,Men,Employees,54.3,First
+Nicaragua,2001,Men,Self_employed,26.2,First
+Nicaragua,2001,Men,Employers,6.9,First
+Nicaragua,2001,Men,Unpaid family workers,12.5,First
+Nicaragua,2001,Men,Domestic service,0.1,First
+Nicaragua,2001,Women,Employees,37.4,First
+Nicaragua,2001,Women,Self_employed,35.9,First
+Nicaragua,2001,Women,Employers,2.5,First
+Nicaragua,2001,Women,Unpaid family workers,12.8,First
+Nicaragua,2001,Women,Domestic service,11.4,First
+Nicaragua,2014,Men,Employees,56.6,Latest
+Nicaragua,2014,Men,Self_employed,25.8,Latest
+Nicaragua,2014,Men,Employers,7.2,Latest
+Nicaragua,2014,Men,Unpaid family workers,10.3,Latest
+Nicaragua,2014,Men,Domestic service,0.1,Latest
+Nicaragua,2014,Women,Employees,41,Latest
+Nicaragua,2014,Women,Self_employed,38.7,Latest
+Nicaragua,2014,Women,Employers,2.6,Latest
+Nicaragua,2014,Women,Unpaid family workers,9.4,Latest
+Nicaragua,2014,Women,Domestic service,8.3,Latest
+Panama,2000,Men,Employees,59.1,First
+Panama,2000,Men,Self_employed,33.3,First
+Panama,2000,Men,Employers,3.4,First
+Panama,2000,Men,Unpaid family workers,3,First
+Panama,2000,Men,Domestic service,1.2,First
+Panama,2000,Women,Employees,64.9,First
+Panama,2000,Women,Self_employed,17.3,First
+Panama,2000,Women,Employers,1.6,First
+Panama,2000,Women,Unpaid family workers,1.8,First
+Panama,2000,Women,Domestic service,14.5,First
+Panama,2025,Men,Employees,58,Latest
+Panama,2025,Men,Self_employed,34.3,Latest
+Panama,2025,Men,Employers,3.4,Latest
+Panama,2025,Men,Unpaid family workers,3.3,Latest
+Panama,2025,Men,Domestic service,0.9,Latest
+Panama,2025,Women,Employees,54.9,Latest
+Panama,2025,Women,Self_employed,27.5,Latest
+Panama,2025,Women,Employers,1.6,Latest
+Panama,2025,Women,Unpaid family workers,5.3,Latest
+Panama,2025,Women,Domestic service,10.7,Latest
+Paraguay,2001,Men,Employees,43.6,First
+Paraguay,2001,Men,Self_employed,36.3,First
+Paraguay,2001,Men,Employers,7.9,First
+Paraguay,2001,Men,Unpaid family workers,11.1,First
+Paraguay,2001,Men,Domestic service,1.1,First
+Paraguay,2001,Women,Employees,27.7,First
+Paraguay,2001,Women,Self_employed,42.8,First
+Paraguay,2001,Women,Employers,3.1,First
+Paraguay,2001,Women,Unpaid family workers,8.8,First
+Paraguay,2001,Women,Domestic service,17.5,First
+Paraguay,2025,Men,Employees,61.1,Latest
+Paraguay,2025,Men,Self_employed,28.3,Latest
+Paraguay,2025,Men,Employers,7.3,Latest
+Paraguay,2025,Men,Unpaid family workers,2.7,Latest
+Paraguay,2025,Men,Domestic service,0.7,Latest
+Paraguay,2025,Women,Employees,45.3,Latest
+Paraguay,2025,Women,Self_employed,28.7,Latest
+Paraguay,2025,Women,Employers,3.3,Latest
+Paraguay,2025,Women,Unpaid family workers,7.3,Latest
+Paraguay,2025,Women,Domestic service,15.5,Latest
+Peru,2001,Men,Employees,46.9,First
+Peru,2001,Men,Self_employed,38.1,First
+Peru,2001,Men,Employers,7.2,First
+Peru,2001,Men,Unpaid family workers,7.4,First
+Peru,2001,Men,Domestic service,0.3,First
+Peru,2001,Women,Employees,28.1,First
+Peru,2001,Women,Self_employed,37.9,First
+Peru,2001,Women,Employers,2.5,First
+Peru,2001,Women,Unpaid family workers,23.9,First
+Peru,2001,Women,Domestic service,7.7,First
+Peru,2025,Men,Employees,52,Latest
+Peru,2025,Men,Self_employed,39.8,Latest
+Peru,2025,Men,Employers,4.1,Latest
+Peru,2025,Men,Unpaid family workers,4,Latest
+Peru,2025,Men,Domestic service,0.1,Latest
+Peru,2025,Women,Employees,40,Latest
+Peru,2025,Women,Self_employed,40.6,Latest
+Peru,2025,Women,Employers,1.9,Latest
+Peru,2025,Women,Unpaid family workers,12.8,Latest
+Peru,2025,Women,Domestic service,4.6,Latest
+Dominican Republic,2000,Men,Employees,49.8,First
+Dominican Republic,2000,Men,Self_employed,45.3,First
+Dominican Republic,2000,Men,Employers,3,First
+Dominican Republic,2000,Men,Unpaid family workers,1.3,First
+Dominican Republic,2000,Men,Domestic service,0.6,First
+Dominican Republic,2000,Women,Employees,58.4,First
+Dominican Republic,2000,Women,Self_employed,25.7,First
+Dominican Republic,2000,Women,Employers,1.6,First
+Dominican Republic,2000,Women,Unpaid family workers,2.1,First
+Dominican Republic,2000,Women,Domestic service,12.2,First
+Dominican Republic,2025,Men,Employees,49.8,Latest
+Dominican Republic,2025,Men,Self_employed,42.2,Latest
+Dominican Republic,2025,Men,Employers,6.8,Latest
+Dominican Republic,2025,Men,Unpaid family workers,0.6,Latest
+Dominican Republic,2025,Men,Domestic service,0.6,Latest
+Dominican Republic,2025,Women,Employees,60,Latest
+Dominican Republic,2025,Women,Self_employed,24.5,Latest
+Dominican Republic,2025,Women,Employers,2.3,Latest
+Dominican Republic,2025,Women,Unpaid family workers,2.2,Latest
+Dominican Republic,2025,Women,Domestic service,11,Latest
+Uruguay,2007,Men,Employees,66.7,First
+Uruguay,2007,Men,Self_employed,25.4,First
+Uruguay,2007,Men,Employers,6.3,First
+Uruguay,2007,Men,Unpaid family workers,0.9,First
+Uruguay,2007,Men,Domestic service,0.8,First
+Uruguay,2007,Women,Employees,56.9,First
+Uruguay,2007,Women,Self_employed,21.1,First
+Uruguay,2007,Women,Employers,2.9,First
+Uruguay,2007,Women,Unpaid family workers,2.9,First
+Uruguay,2007,Women,Domestic service,16.1,First
+Uruguay,2025,Men,Employees,68.6,Latest
+Uruguay,2025,Men,Self_employed,26.5,Latest
+Uruguay,2025,Men,Employers,4.3,Latest
+Uruguay,2025,Men,Unpaid family workers,0.6,Latest
+Uruguay,2025,Men,Domestic service,0.1,Latest
+Uruguay,2025,Women,Employees,66,Latest
+Uruguay,2025,Women,Self_employed,24.2,Latest
+Uruguay,2025,Women,Employers,2.2,Latest
+Uruguay,2025,Women,Unpaid family workers,1,Latest
+Uruguay,2025,Women,Domestic service,6.7,Latest
+Venezuela (Bolivarian Republic of),2000,Men,Employees,55.7,First
+Venezuela (Bolivarian Republic of),2000,Men,Self_employed,35.9,First
+Venezuela (Bolivarian Republic of),2000,Men,Employers,6.9,First
+Venezuela (Bolivarian Republic of),2000,Men,Unpaid family workers,1.4,First
+Venezuela (Bolivarian Republic of),2000,Men,Domestic service,0.1,First
+Venezuela (Bolivarian Republic of),2000,Women,Employees,52.3,First
+Venezuela (Bolivarian Republic of),2000,Women,Self_employed,37.9,First
+Venezuela (Bolivarian Republic of),2000,Women,Employers,1.9,First
+Venezuela (Bolivarian Republic of),2000,Women,Unpaid family workers,2.3,First
+Venezuela (Bolivarian Republic of),2000,Women,Domestic service,5.6,First
+Venezuela (Bolivarian Republic of),2014,Men,Employees,55.7,Latest
+Venezuela (Bolivarian Republic of),2014,Men,Self_employed,39.2,Latest
+Venezuela (Bolivarian Republic of),2014,Men,Employers,4.5,Latest
+Venezuela (Bolivarian Republic of),2014,Men,Unpaid family workers,0.4,Latest
+Venezuela (Bolivarian Republic of),2014,Men,Domestic service,0.1,Latest
+Venezuela (Bolivarian Republic of),2014,Women,Employees,59.2,Latest
+Venezuela (Bolivarian Republic of),2014,Women,Self_employed,34.3,Latest
+Venezuela (Bolivarian Republic of),2014,Women,Employers,1.8,Latest
+Venezuela (Bolivarian Republic of),2014,Women,Unpaid family workers,0.9,Latest
+Venezuela (Bolivarian Republic of),2014,Women,Domestic service,3.8,Latest

@@ -1,0 +1,365 @@
+country,year,kind
+Brazil,2012,Time-use round
+Colombia,2012,Time-use round
+Ecuador,2012,Time-use round
+Guatemala,2011,Time-use round
+Honduras,2009,Time-use round
+Panama,2011,Time-use round
+Peru,2010,Time-use round
+Uruguay,2007,Time-use round
+Argentina,2013,Time-use round
+Costa Rica,2011,Time-use round
+Uruguay,2013,Time-use round
+Guatemala,2014,Time-use round
+Mexico,2014,Time-use round
+Chile,2015,Time-use round
+El Salvador,2010,Time-use round
+Paraguay,2016,Time-use round
+Dominican Republic,2016,Time-use round
+Colombia,2017,Time-use round
+Costa Rica,2017,Time-use round
+El Salvador,2017,Time-use round
+Cuba,2016,Time-use round
+Brazil,2017,Time-use round
+Guatemala,2017,Time-use round
+Mexico,2019,Time-use round
+Brazil,2019,Time-use round
+Guatemala,2019,Time-use round
+Argentina,2021,Time-use round
+Colombia,2021,Time-use round
+Dominican Republic,2021,Time-use round
+Costa Rica,2022,Time-use round
+Guatemala,2022,Time-use round
+Uruguay,2022,Time-use round
+Chile,2023,Time-use round
+El Salvador,2022,Time-use round
+Peru,2024,Time-use round
+Bolivia,2001,Time-use round
+Cuba,2001,Time-use round
+Nicaragua,1998,Time-use round
+Mexico,2024,Time-use round
+Bolivia,2000,Participation and income
+Bolivia,2001,Participation and income
+Bolivia,2002,Participation and income
+Bolivia,2004,Participation and income
+Bolivia,2005,Participation and income
+Bolivia,2006,Participation and income
+Bolivia,2007,Participation and income
+Bolivia,2008,Participation and income
+Bolivia,2009,Participation and income
+Bolivia,2011,Participation and income
+Bolivia,2012,Participation and income
+Bolivia,2013,Participation and income
+Bolivia,2014,Participation and income
+Bolivia,2015,Participation and income
+Bolivia,2016,Participation and income
+Bolivia,2017,Participation and income
+Bolivia,2018,Participation and income
+Bolivia,2019,Participation and income
+Bolivia,2020,Participation and income
+Bolivia,2021,Participation and income
+Bolivia,2022,Participation and income
+Bolivia,2023,Participation and income
+Bolivia,2024,Participation and income
+Bolivia,2025,Participation and income
+Brazil,2001,Participation and income
+Brazil,2002,Participation and income
+Brazil,2003,Participation and income
+Brazil,2004,Participation and income
+Brazil,2005,Participation and income
+Brazil,2006,Participation and income
+Brazil,2007,Participation and income
+Brazil,2008,Participation and income
+Brazil,2009,Participation and income
+Brazil,2011,Participation and income
+Brazil,2012,Participation and income
+Brazil,2013,Participation and income
+Brazil,2014,Participation and income
+Brazil,2015,Participation and income
+Brazil,2016,Participation and income
+Brazil,2017,Participation and income
+Brazil,2018,Participation and income
+Brazil,2019,Participation and income
+Brazil,2020,Participation and income
+Brazil,2021,Participation and income
+Brazil,2022,Participation and income
+Brazil,2023,Participation and income
+Brazil,2024,Participation and income
+Brazil,2025,Participation and income
+Chile,2000,Participation and income
+Chile,2003,Participation and income
+Chile,2006,Participation and income
+Chile,2009,Participation and income
+Chile,2011,Participation and income
+Chile,2013,Participation and income
+Chile,2015,Participation and income
+Chile,2017,Participation and income
+Chile,2020,Participation and income
+Chile,2022,Participation and income
+Chile,2024,Participation and income
+Colombia,2002,Participation and income
+Colombia,2003,Participation and income
+Colombia,2004,Participation and income
+Colombia,2005,Participation and income
+Colombia,2008,Participation and income
+Colombia,2009,Participation and income
+Colombia,2010,Participation and income
+Colombia,2011,Participation and income
+Colombia,2012,Participation and income
+Colombia,2013,Participation and income
+Colombia,2014,Participation and income
+Colombia,2015,Participation and income
+Colombia,2016,Participation and income
+Colombia,2017,Participation and income
+Colombia,2018,Participation and income
+Colombia,2019,Participation and income
+Colombia,2020,Participation and income
+Colombia,2021,Participation and income
+Colombia,2022,Participation and income
+Colombia,2023,Participation and income
+Colombia,2024,Participation and income
+Colombia,2025,Participation and income
+Costa Rica,2000,Participation and income
+Costa Rica,2001,Participation and income
+Costa Rica,2002,Participation and income
+Costa Rica,2005,Participation and income
+Costa Rica,2006,Participation and income
+Costa Rica,2003,Participation and income
+Costa Rica,2004,Participation and income
+Costa Rica,2007,Participation and income
+Costa Rica,2008,Participation and income
+Costa Rica,2009,Participation and income
+Costa Rica,2010,Participation and income
+Costa Rica,2011,Participation and income
+Costa Rica,2012,Participation and income
+Costa Rica,2013,Participation and income
+Costa Rica,2014,Participation and income
+Costa Rica,2015,Participation and income
+Costa Rica,2016,Participation and income
+Costa Rica,2017,Participation and income
+Costa Rica,2018,Participation and income
+Costa Rica,2019,Participation and income
+Costa Rica,2020,Participation and income
+Costa Rica,2021,Participation and income
+Costa Rica,2022,Participation and income
+Costa Rica,2023,Participation and income
+Costa Rica,2024,Participation and income
+Costa Rica,2025,Participation and income
+Ecuador,2001,Participation and income
+Ecuador,2003,Participation and income
+Ecuador,2005,Participation and income
+Ecuador,2006,Participation and income
+Ecuador,2007,Participation and income
+Ecuador,2008,Participation and income
+Ecuador,2009,Participation and income
+Ecuador,2012,Participation and income
+Ecuador,2013,Participation and income
+Ecuador,2010,Participation and income
+Ecuador,2011,Participation and income
+Ecuador,2016,Participation and income
+Ecuador,2014,Participation and income
+Ecuador,2015,Participation and income
+Ecuador,2020,Participation and income
+Ecuador,2017,Participation and income
+Ecuador,2018,Participation and income
+Ecuador,2019,Participation and income
+Ecuador,2021,Participation and income
+Ecuador,2022,Participation and income
+Ecuador,2023,Participation and income
+Ecuador,2024,Participation and income
+Ecuador,2025,Participation and income
+El Salvador,2000,Participation and income
+El Salvador,2001,Participation and income
+El Salvador,2002,Participation and income
+El Salvador,2003,Participation and income
+El Salvador,2004,Participation and income
+El Salvador,2005,Participation and income
+El Salvador,2006,Participation and income
+El Salvador,2007,Participation and income
+El Salvador,2009,Participation and income
+El Salvador,2010,Participation and income
+El Salvador,2012,Participation and income
+El Salvador,2013,Participation and income
+El Salvador,2014,Participation and income
+El Salvador,2015,Participation and income
+El Salvador,2016,Participation and income
+El Salvador,2017,Participation and income
+El Salvador,2018,Participation and income
+El Salvador,2019,Participation and income
+El Salvador,2020,Participation and income
+El Salvador,2021,Participation and income
+El Salvador,2022,Participation and income
+El Salvador,2023,Participation and income
+El Salvador,2024,Participation and income
+El Salvador,2025,Participation and income
+Guatemala,2000,Participation and income
+Guatemala,2023,Participation and income
+Guatemala,2006,Participation and income
+Guatemala,2014,Participation and income
+Honduras,2001,Participation and income
+Honduras,2004,Participation and income
+Honduras,2005,Participation and income
+Honduras,2009,Participation and income
+Honduras,2010,Participation and income
+Honduras,2011,Participation and income
+Honduras,2012,Participation and income
+Honduras,2013,Participation and income
+Honduras,2014,Participation and income
+Honduras,2015,Participation and income
+Honduras,2016,Participation and income
+Honduras,2018,Participation and income
+Honduras,2019,Participation and income
+Honduras,2022,Participation and income
+Honduras,2023,Participation and income
+Honduras,2024,Participation and income
+Honduras,2025,Participation and income
+Mexico,2000,Participation and income
+Mexico,2002,Participation and income
+Mexico,2004,Participation and income
+Mexico,2006,Participation and income
+Mexico,2008,Participation and income
+Mexico,2010,Participation and income
+Mexico,2012,Participation and income
+Mexico,2014,Participation and income
+Mexico,2016,Participation and income
+Mexico,2024,Participation and income
+Mexico,2018,Participation and income
+Mexico,2020,Participation and income
+Mexico,2022,Participation and income
+Nicaragua,2001,Participation and income
+Nicaragua,2005,Participation and income
+Nicaragua,2009,Participation and income
+Nicaragua,2014,Participation and income
+Panama,2000,Participation and income
+Panama,2001,Participation and income
+Panama,2002,Participation and income
+Panama,2003,Participation and income
+Panama,2004,Participation and income
+Panama,2005,Participation and income
+Panama,2006,Participation and income
+Panama,2009,Participation and income
+Panama,2011,Participation and income
+Panama,2007,Participation and income
+Panama,2008,Participation and income
+Panama,2013,Participation and income
+Panama,2014,Participation and income
+Panama,2015,Participation and income
+Panama,2016,Participation and income
+Panama,2017,Participation and income
+Panama,2018,Participation and income
+Panama,2019,Participation and income
+Panama,2021,Participation and income
+Panama,2022,Participation and income
+Panama,2023,Participation and income
+Panama,2024,Participation and income
+Panama,2025,Participation and income
+Paraguay,2001,Participation and income
+Paraguay,2002,Participation and income
+Paraguay,2003,Participation and income
+Paraguay,2004,Participation and income
+Paraguay,2005,Participation and income
+Paraguay,2006,Participation and income
+Paraguay,2007,Participation and income
+Paraguay,2008,Participation and income
+Paraguay,2009,Participation and income
+Paraguay,2010,Participation and income
+Paraguay,2013,Participation and income
+Paraguay,2014,Participation and income
+Paraguay,2011,Participation and income
+Paraguay,2012,Participation and income
+Paraguay,2015,Participation and income
+Paraguay,2016,Participation and income
+Paraguay,2017,Participation and income
+Paraguay,2018,Participation and income
+Paraguay,2019,Participation and income
+Paraguay,2020,Participation and income
+Paraguay,2021,Participation and income
+Paraguay,2022,Participation and income
+Paraguay,2023,Participation and income
+Paraguay,2024,Participation and income
+Paraguay,2025,Participation and income
+Peru,2001,Participation and income
+Peru,2002,Participation and income
+Peru,2003,Participation and income
+Peru,2004,Participation and income
+Peru,2005,Participation and income
+Peru,2006,Participation and income
+Peru,2007,Participation and income
+Peru,2008,Participation and income
+Peru,2009,Participation and income
+Peru,2010,Participation and income
+Peru,2011,Participation and income
+Peru,2012,Participation and income
+Peru,2013,Participation and income
+Peru,2014,Participation and income
+Peru,2015,Participation and income
+Peru,2016,Participation and income
+Peru,2017,Participation and income
+Peru,2018,Participation and income
+Peru,2019,Participation and income
+Peru,2020,Participation and income
+Peru,2021,Participation and income
+Peru,2022,Participation and income
+Peru,2023,Participation and income
+Peru,2024,Participation and income
+Peru,2025,Participation and income
+Dominican Republic,2000,Participation and income
+Dominican Republic,2001,Participation and income
+Dominican Republic,2002,Participation and income
+Dominican Republic,2003,Participation and income
+Dominican Republic,2004,Participation and income
+Dominican Republic,2005,Participation and income
+Dominican Republic,2006,Participation and income
+Dominican Republic,2007,Participation and income
+Dominican Republic,2008,Participation and income
+Dominican Republic,2009,Participation and income
+Dominican Republic,2010,Participation and income
+Dominican Republic,2011,Participation and income
+Dominican Republic,2012,Participation and income
+Dominican Republic,2013,Participation and income
+Dominican Republic,2014,Participation and income
+Dominican Republic,2015,Participation and income
+Dominican Republic,2016,Participation and income
+Dominican Republic,2017,Participation and income
+Dominican Republic,2018,Participation and income
+Dominican Republic,2019,Participation and income
+Dominican Republic,2020,Participation and income
+Dominican Republic,2021,Participation and income
+Dominican Republic,2022,Participation and income
+Dominican Republic,2023,Participation and income
+Dominican Republic,2024,Participation and income
+Dominican Republic,2025,Participation and income
+Uruguay,2007,Participation and income
+Uruguay,2008,Participation and income
+Uruguay,2009,Participation and income
+Uruguay,2010,Participation and income
+Uruguay,2011,Participation and income
+Uruguay,2012,Participation and income
+Uruguay,2013,Participation and income
+Uruguay,2014,Participation and income
+Uruguay,2015,Participation and income
+Uruguay,2016,Participation and income
+Uruguay,2017,Participation and income
+Uruguay,2018,Participation and income
+Uruguay,2019,Participation and income
+Uruguay,2020,Participation and income
+Uruguay,2021,Participation and income
+Uruguay,2022,Participation and income
+Uruguay,2023,Participation and income
+Venezuela,2000,Participation and income
+Venezuela,2001,Participation and income
+Venezuela,2002,Participation and income
+Uruguay,2024,Participation and income
+Uruguay,2025,Participation and income
+Venezuela,2003,Participation and income
+Venezuela,2004,Participation and income
+Venezuela,2005,Participation and income
+Venezuela,2006,Participation and income
+Venezuela,2007,Participation and income
+Venezuela,2008,Participation and income
+Venezuela,2009,Participation and income
+Venezuela,2010,Participation and income
+Venezuela,2011,Participation and income
+Venezuela,2012,Participation and income
+Venezuela,2013,Participation and income
+Venezuela,2014,Participation and income

@@ -36,6 +36,15 @@ EXPECTED_TIME_USE_IDS <- c(2503, 2506, 2507, 2509, 2510, 2591, 2592, 2593, 2640,
   2644, 2645, 2646, 2647, 2648, 2652, 2653, 2656, 2685, 2744, 3201, 3356, 3357, 3358,
   3830, 3831, 3832)
 
+# Labour market indicators from the same ECLAC gender pages, tidied into labour_long.csv for
+# the analysis in eclac/analysis/ (household surveys, ECLAC's BADEHOG; not time use).
+#   120 participation by sex, age, area      2287 labour income by sex and job type (poverty lines)
+#   2296 women-to-men income ratio            119 urban unemployment by sex and schooling
+#   252 urban low-productivity (informal) jobs   136 employment by category   2679 by sector productivity
+#   2323 women's main-job hours by children   2677 women dedicated to unpaid work by children
+#   5531 outside the labour force for domestic and care work
+LABOUR_IDS <- c(120L, 2287L, 2296L, 119L, 252L, 136L, 2679L, 2323L, 2677L, 5531L)
+
 # ECLAC footnote 8059: "The data for this category are not representative due to too few
 # observations". Values carrying it are kept but flagged (few_obs) in the tidy data.
 FEW_OBS_NOTE <- "8059"

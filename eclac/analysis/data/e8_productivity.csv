@@ -1,0 +1,115 @@
+country,year,sex,productivity,value
+Bolivia (Plurinational State of),2025,Men,Unspecified,0.1
+Bolivia (Plurinational State of),2025,Men,High productivity sector,10.5
+Bolivia (Plurinational State of),2025,Men,Low productivity sector,51.9
+Bolivia (Plurinational State of),2025,Men,Intermediate productivity sector,37.5
+Bolivia (Plurinational State of),2025,Women,High productivity sector,7.5
+Bolivia (Plurinational State of),2025,Women,Low productivity sector,80.2
+Bolivia (Plurinational State of),2025,Women,Intermediate productivity sector,12.3
+Brazil,2025,Men,High productivity sector,13.1
+Brazil,2025,Men,Low productivity sector,50.8
+Brazil,2025,Men,Intermediate productivity sector,36.1
+Brazil,2025,Women,Unspecified,0.1
+Brazil,2025,Women,High productivity sector,12.9
+Brazil,2025,Women,Low productivity sector,74.6
+Brazil,2025,Women,Intermediate productivity sector,12.4
+Chile,2024,Men,High productivity sector,16.1
+Chile,2024,Men,Low productivity sector,47.5
+Chile,2024,Men,Intermediate productivity sector,36.4
+Chile,2024,Women,High productivity sector,12.1
+Chile,2024,Women,Low productivity sector,75.4
+Chile,2024,Women,Intermediate productivity sector,12.5
+Colombia,2025,Men,High productivity sector,12.2
+Colombia,2025,Men,Low productivity sector,52.6
+Colombia,2025,Men,Intermediate productivity sector,35.2
+Colombia,2025,Women,High productivity sector,15.1
+Colombia,2025,Women,Low productivity sector,69.4
+Colombia,2025,Women,Intermediate productivity sector,15.5
+Costa Rica,2025,Men,Unspecified,0.1
+Costa Rica,2025,Men,High productivity sector,15.9
+Costa Rica,2025,Men,Low productivity sector,50.7
+Costa Rica,2025,Men,Intermediate productivity sector,33.2
+Costa Rica,2025,Women,Unspecified,0.1
+Costa Rica,2025,Women,High productivity sector,14.1
+Costa Rica,2025,Women,Low productivity sector,70.8
+Costa Rica,2025,Women,Intermediate productivity sector,15
+Ecuador,2025,Men,High productivity sector,7.1
+Ecuador,2025,Men,Low productivity sector,61
+Ecuador,2025,Men,Intermediate productivity sector,31.9
+Ecuador,2025,Women,High productivity sector,7.5
+Ecuador,2025,Women,Low productivity sector,80.2
+Ecuador,2025,Women,Intermediate productivity sector,12.3
+El Salvador,2025,Men,High productivity sector,9.2
+El Salvador,2025,Men,Low productivity sector,53.2
+El Salvador,2025,Men,Intermediate productivity sector,37.6
+El Salvador,2025,Women,High productivity sector,6.4
+El Salvador,2025,Women,Low productivity sector,74
+El Salvador,2025,Women,Intermediate productivity sector,19.7
+Guatemala,2023,Men,High productivity sector,6.8
+Guatemala,2023,Men,Low productivity sector,50
+Guatemala,2023,Men,Intermediate productivity sector,43.3
+Guatemala,2023,Women,High productivity sector,13.7
+Guatemala,2023,Women,Low productivity sector,44
+Guatemala,2023,Women,Intermediate productivity sector,42.3
+Honduras,2025,Men,Unspecified,0.9
+Honduras,2025,Men,High productivity sector,5.9
+Honduras,2025,Men,Low productivity sector,60.5
+Honduras,2025,Men,Intermediate productivity sector,32.8
+Honduras,2025,Women,Unspecified,0.7
+Honduras,2025,Women,High productivity sector,5.3
+Honduras,2025,Women,Low productivity sector,75.7
+Honduras,2025,Women,Intermediate productivity sector,18.3
+Mexico,2024,Men,Unspecified,0.7
+Mexico,2024,Men,High productivity sector,9.2
+Mexico,2024,Men,Low productivity sector,53.3
+Mexico,2024,Men,Intermediate productivity sector,36.8
+Mexico,2024,Women,Unspecified,0.4
+Mexico,2024,Women,High productivity sector,7.8
+Mexico,2024,Women,Low productivity sector,73.6
+Mexico,2024,Women,Intermediate productivity sector,18.3
+Nicaragua,2014,Men,Unspecified,0.1
+Nicaragua,2014,Men,High productivity sector,5.4
+Nicaragua,2014,Men,Low productivity sector,71.3
+Nicaragua,2014,Men,Intermediate productivity sector,23.3
+Nicaragua,2014,Women,Unspecified,0.1
+Nicaragua,2014,Women,High productivity sector,3.5
+Nicaragua,2014,Women,Low productivity sector,81.7
+Nicaragua,2014,Women,Intermediate productivity sector,14.8
+Panama,2025,Men,High productivity sector,12.4
+Panama,2025,Men,Low productivity sector,55.1
+Panama,2025,Men,Intermediate productivity sector,32.5
+Panama,2025,Women,High productivity sector,10.8
+Panama,2025,Women,Low productivity sector,76.6
+Panama,2025,Women,Intermediate productivity sector,12.6
+Paraguay,2025,Men,High productivity sector,7.5
+Paraguay,2025,Men,Low productivity sector,59.3
+Paraguay,2025,Men,Intermediate productivity sector,33.2
+Paraguay,2025,Women,High productivity sector,8.1
+Paraguay,2025,Women,Low productivity sector,81.3
+Paraguay,2025,Women,Intermediate productivity sector,10.5
+Peru,2025,Women,High productivity sector,6.4
+Peru,2025,Women,Low productivity sector,83.1
+Peru,2025,Women,Intermediate productivity sector,10.5
+Peru,2025,Men,High productivity sector,8.6
+Peru,2025,Men,Low productivity sector,57.5
+Peru,2025,Men,Intermediate productivity sector,33.9
+Dominican Republic,2025,Men,High productivity sector,9
+Dominican Republic,2025,Men,Low productivity sector,54.4
+Dominican Republic,2025,Men,Intermediate productivity sector,36.7
+Dominican Republic,2025,Women,High productivity sector,7.6
+Dominican Republic,2025,Women,Low productivity sector,82.6
+Dominican Republic,2025,Women,Intermediate productivity sector,9.8
+Uruguay,2025,Men,High productivity sector,12.8
+Uruguay,2025,Men,Low productivity sector,50.8
+Uruguay,2025,Men,Intermediate productivity sector,36.4
+Uruguay,2025,Women,High productivity sector,13.7
+Uruguay,2025,Women,Low productivity sector,74.3
+Uruguay,2025,Women,Intermediate productivity sector,12
+Venezuela (Bolivarian Republic of),2014,Men,Unspecified,0.2
+Venezuela (Bolivarian Republic of),2014,Men,High productivity sector,8.1
+Venezuela (Bolivarian Republic of),2014,Men,Low productivity sector,52.6
+Venezuela (Bolivarian Republic of),2014,Men,Intermediate productivity sector,39
+Venezuela (Bolivarian Republic of),2014,Women,Unspecified,0.3
+Venezuela (Bolivarian Republic of),2014,Women,High productivity sector,6.4
+Venezuela (Bolivarian Republic of),2014,Women,Low productivity sector,80.7
+Venezuela (Bolivarian Republic of),2014,Women,Intermediate productivity sector,12.7

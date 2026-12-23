@@ -1,0 +1,261 @@
+country,year,sex,q,work,value
+Argentina,2013,Men,1,Paid,35.9327735900878
+Argentina,2013,Women,1,Paid,10.8097629547119
+Argentina,2013,Men,1,Unpaid,17.3038311004638
+Argentina,2013,Women,1,Unpaid,58.1591529846191
+Argentina,2013,Men,2,Paid,40.6175231933593
+Argentina,2013,Women,2,Paid,14.8149013519287
+Argentina,2013,Men,2,Unpaid,15.8763799667358
+Argentina,2013,Women,2,Unpaid,52.5313415527343
+Argentina,2013,Men,3,Paid,39.1436538696289
+Argentina,2013,Women,3,Paid,17.3700675964355
+Argentina,2013,Men,3,Unpaid,15.6252307891845
+Argentina,2013,Women,3,Unpaid,45.2455558776855
+Argentina,2013,Men,4,Paid,36.8255271911621
+Argentina,2013,Women,4,Paid,20.6928443908691
+Argentina,2013,Men,4,Unpaid,15.7273178100585
+Argentina,2013,Women,4,Unpaid,37.580753326416
+Argentina,2013,Men,5,Paid,30.4626960754394
+Argentina,2013,Women,5,Paid,15.2521209716796
+Argentina,2013,Men,5,Unpaid,15.4221200942993
+Argentina,2013,Women,5,Unpaid,29.723684310913
+Ecuador,2012,Men,1,Paid,32.4893341064453
+Ecuador,2012,Women,1,Paid,12.5437431335449
+Ecuador,2012,Men,1,Unpaid,11.7668571472167
+Ecuador,2012,Women,1,Unpaid,41.4448051452636
+Ecuador,2012,Men,2,Paid,37.9265632629394
+Ecuador,2012,Women,2,Paid,12.240083694458
+Ecuador,2012,Men,2,Unpaid,9.4316234588623
+Ecuador,2012,Women,2,Unpaid,41.1633338928222
+Ecuador,2012,Men,3,Paid,41.0427017211914
+Ecuador,2012,Women,3,Paid,16.3169994354248
+Ecuador,2012,Men,3,Unpaid,8.9415969848633
+Ecuador,2012,Women,3,Unpaid,38.3726272583007
+Ecuador,2012,Men,4,Paid,42.6223983764648
+Ecuador,2012,Women,4,Paid,21.5180435180664
+Ecuador,2012,Men,4,Unpaid,9.3592939376831
+Ecuador,2012,Women,4,Unpaid,34.8288536071777
+Ecuador,2012,Men,5,Paid,41.5909690856933
+Ecuador,2012,Women,5,Paid,27.8905124664306
+Ecuador,2012,Men,5,Unpaid,10.6339950561523
+Ecuador,2012,Women,5,Unpaid,31.7932300567626
+Honduras,2009,Men,1,Paid,38.7355308532714
+Honduras,2009,Women,1,Paid,6.1289758682251
+Honduras,2009,Men,1,Unpaid,5.062237739563
+Honduras,2009,Women,1,Unpaid,32.2489318847656
+Honduras,2009,Men,2,Paid,37.9114341735839
+Honduras,2009,Women,2,Paid,9.6800718307495
+Honduras,2009,Men,2,Unpaid,5.7822284698486
+Honduras,2009,Women,2,Unpaid,30.8452796936035
+Honduras,2009,Men,3,Paid,38.2903518676757
+Honduras,2009,Women,3,Paid,12.6520481109619
+Honduras,2009,Men,3,Unpaid,6.5829548835754
+Honduras,2009,Women,3,Unpaid,30.5740032196044
+Honduras,2009,Men,4,Paid,38.992748260498
+Honduras,2009,Women,4,Paid,16.8436412811279
+Honduras,2009,Men,4,Unpaid,7.6490898132324
+Honduras,2009,Women,4,Unpaid,28.4552574157714
+Honduras,2009,Men,5,Paid,39.0626106262207
+Honduras,2009,Women,5,Paid,22.4244689941406
+Honduras,2009,Men,5,Unpaid,7.9725923538208
+Honduras,2009,Women,5,Unpaid,24.8645877838134
+Uruguay,2013,Men,1,Paid,32.5275039672851
+Uruguay,2013,Women,1,Paid,12.3032865524291
+Uruguay,2013,Men,1,Unpaid,18.2942237854003
+Uruguay,2013,Women,1,Unpaid,46.3322105407714
+Uruguay,2013,Men,2,Paid,37.3972816467285
+Uruguay,2013,Women,2,Paid,21.230333328247
+Uruguay,2013,Men,2,Unpaid,14.7767009735107
+Uruguay,2013,Women,2,Unpaid,39.8955917358398
+Uruguay,2013,Men,3,Paid,36.7865562438964
+Uruguay,2013,Women,3,Paid,22.1549530029296
+Uruguay,2013,Men,3,Unpaid,16.5451545715332
+Uruguay,2013,Women,3,Unpaid,35.6108512878417
+Uruguay,2013,Men,4,Paid,38.1979179382324
+Uruguay,2013,Women,4,Paid,24.9382610321044
+Uruguay,2013,Men,4,Unpaid,16.673770904541
+Uruguay,2013,Women,4,Unpaid,34.3501167297363
+Uruguay,2013,Men,5,Paid,37.9918518066406
+Uruguay,2013,Women,5,Paid,26.4987182617187
+Uruguay,2013,Men,5,Unpaid,14.6950416564941
+Uruguay,2013,Women,5,Unpaid,28.9231796264648
+Paraguay,2016,Men,1,Paid,16.952816009521
+Paraguay,2016,Women,1,Paid,8.037535667419
+Paraguay,2016,Men,1,Unpaid,19.497528076172
+Paraguay,2016,Women,1,Unpaid,31.856119155884
+Paraguay,2016,Men,2,Paid,32.411945343018
+Paraguay,2016,Women,2,Paid,12.456130981445
+Paraguay,2016,Men,2,Unpaid,12.363965034485
+Paraguay,2016,Women,2,Unpaid,31.998374938965
+Paraguay,2016,Men,3,Paid,39.525619506836
+Paraguay,2016,Women,3,Paid,17.433542251587
+Paraguay,2016,Men,3,Unpaid,10.49303817749
+Paraguay,2016,Women,3,Unpaid,29.982355117798
+Paraguay,2016,Men,4,Paid,43.014312744141
+Paraguay,2016,Women,4,Paid,23.624620437622
+Paraguay,2016,Men,4,Unpaid,8.725989341736
+Paraguay,2016,Women,4,Unpaid,25.893873214722
+Paraguay,2016,Men,5,Paid,41.274787902832
+Paraguay,2016,Women,5,Paid,26.390293121338
+Paraguay,2016,Men,5,Unpaid,9.570045471191
+Paraguay,2016,Women,5,Unpaid,23.91166305542
+Mexico,2019,Men,1,Paid,34.033126831055
+Mexico,2019,Women,1,Paid,10.817024230957
+Mexico,2019,Men,1,Unpaid,18.051965713501
+Mexico,2019,Women,1,Unpaid,49.285739898682
+Mexico,2019,Men,2,Paid,44.496673583984
+Mexico,2019,Women,2,Paid,17.802875518799
+Mexico,2019,Men,2,Unpaid,15.78669834137
+Mexico,2019,Women,2,Unpaid,45.869903564453
+Mexico,2019,Men,3,Paid,46.617961883545
+Mexico,2019,Women,3,Paid,24.846467971802
+Mexico,2019,Men,3,Unpaid,15.905910491943
+Mexico,2019,Women,3,Unpaid,41.54825592041
+Mexico,2019,Men,4,Paid,48.232521057129
+Mexico,2019,Women,4,Paid,29.851337432861
+Mexico,2019,Men,4,Unpaid,17.868385314941
+Mexico,2019,Women,4,Unpaid,38.029514312744
+Mexico,2019,Men,5,Paid,47.366691589355
+Mexico,2019,Women,5,Paid,28.981620788574
+Mexico,2019,Men,5,Unpaid,17.042797088623
+Mexico,2019,Women,5,Unpaid,37.823627471924
+Brazil,2019,Men,1,Paid,18.6173820495605
+Brazil,2019,Women,1,Paid,7.311108589172
+Brazil,2019,Men,1,Unpaid,12.563794136047
+Brazil,2019,Women,1,Unpaid,25.618093490601
+Brazil,2019,Men,2,Paid,26.7156200408935
+Brazil,2019,Women,2,Paid,13.266068458557
+Brazil,2019,Men,2,Unpaid,10.893375396729
+Brazil,2019,Women,2,Unpaid,24.133617401123
+Brazil,2019,Men,3,Paid,26.8556613922119
+Brazil,2019,Women,3,Paid,15.825944900513
+Brazil,2019,Men,3,Unpaid,11.443092346191
+Brazil,2019,Women,3,Unpaid,22.352844238281
+Brazil,2019,Men,4,Paid,32.5239143371582
+Brazil,2019,Women,4,Paid,22.173210144043
+Brazil,2019,Men,4,Unpaid,10.630266189575
+Brazil,2019,Women,4,Unpaid,20.925104141235
+Brazil,2019,Men,5,Paid,33.1856460571289
+Brazil,2019,Women,5,Paid,23.182735443115
+Brazil,2019,Men,5,Unpaid,10.52617931366
+Brazil,2019,Women,5,Unpaid,18.611831665039
+Colombia,2021,Men,1,Paid,29.41321945
+Colombia,2021,Women,1,Paid,9.209283829
+Colombia,2021,Men,1,Unpaid,13.61094666
+Colombia,2021,Women,1,Unpaid,35.91829681
+Colombia,2021,Men,2,Paid,36.39484406
+Colombia,2021,Women,2,Paid,10.33939362
+Colombia,2021,Men,2,Unpaid,12.34220409
+Colombia,2021,Women,2,Unpaid,38.13549423
+Colombia,2021,Men,3,Paid,41.22000504
+Colombia,2021,Women,3,Paid,14.34941673
+Colombia,2021,Men,3,Unpaid,11.87764931
+Colombia,2021,Women,3,Unpaid,36.83158875
+Colombia,2021,Men,4,Paid,42.67942429
+Colombia,2021,Women,4,Paid,20.90626907
+Colombia,2021,Men,4,Unpaid,11.41458607
+Colombia,2021,Women,4,Unpaid,33.0181427
+Colombia,2021,Men,5,Paid,42.96567917
+Colombia,2021,Women,5,Paid,26.95906448
+Colombia,2021,Men,5,Unpaid,12.90510464
+Colombia,2021,Women,5,Unpaid,27.9798851
+Costa Rica,2022,Men,1,Paid,29.3
+Costa Rica,2022,Women,1,Paid,7.2
+Costa Rica,2022,Men,1,Unpaid,18.3
+Costa Rica,2022,Women,1,Unpaid,41.6
+Costa Rica,2022,Men,2,Paid,34.6
+Costa Rica,2022,Women,2,Paid,12.5
+Costa Rica,2022,Men,2,Unpaid,17.3
+Costa Rica,2022,Women,2,Unpaid,37.3
+Costa Rica,2022,Men,3,Paid,37.7
+Costa Rica,2022,Women,3,Paid,19.4
+Costa Rica,2022,Men,3,Unpaid,16.6
+Costa Rica,2022,Women,3,Unpaid,34.5
+Costa Rica,2022,Men,4,Paid,41.3
+Costa Rica,2022,Women,4,Paid,25.9
+Costa Rica,2022,Men,4,Unpaid,17.4
+Costa Rica,2022,Women,4,Unpaid,31.4
+Costa Rica,2022,Men,5,Paid,40.1
+Costa Rica,2022,Women,5,Paid,29.7
+Costa Rica,2022,Men,5,Unpaid,19.9
+Costa Rica,2022,Women,5,Unpaid,30.4
+Guatemala,2022,Men,1,Paid,41.4
+Guatemala,2022,Women,1,Paid,9.5
+Guatemala,2022,Men,1,Unpaid,4.5
+Guatemala,2022,Women,1,Unpaid,32.6
+Guatemala,2022,Men,2,Paid,45
+Guatemala,2022,Women,2,Paid,13.7
+Guatemala,2022,Men,2,Unpaid,4.1
+Guatemala,2022,Women,2,Unpaid,32.9
+Guatemala,2022,Men,3,Paid,45.8
+Guatemala,2022,Women,3,Paid,17.5
+Guatemala,2022,Men,3,Unpaid,4
+Guatemala,2022,Women,3,Unpaid,29.8
+Guatemala,2022,Men,4,Paid,45.8
+Guatemala,2022,Women,4,Paid,19.2
+Guatemala,2022,Men,4,Unpaid,5
+Guatemala,2022,Women,4,Unpaid,29.5
+Guatemala,2022,Men,5,Paid,43
+Guatemala,2022,Women,5,Paid,24.2
+Guatemala,2022,Men,5,Unpaid,6.1
+Guatemala,2022,Women,5,Unpaid,26.4
+Chile,2023,Men,1,Paid,19.7
+Chile,2023,Women,1,Paid,10.7
+Chile,2023,Men,1,Unpaid,18.9
+Chile,2023,Women,1,Unpaid,39
+Chile,2023,Men,2,Paid,26.4
+Chile,2023,Women,2,Paid,14.5
+Chile,2023,Men,2,Unpaid,19.1
+Chile,2023,Women,2,Unpaid,37.1
+Chile,2023,Men,3,Paid,30
+Chile,2023,Women,3,Paid,19
+Chile,2023,Men,3,Unpaid,20
+Chile,2023,Women,3,Unpaid,35.6
+Chile,2023,Men,4,Paid,34.4
+Chile,2023,Women,4,Paid,24.1
+Chile,2023,Men,4,Unpaid,20.8
+Chile,2023,Women,4,Unpaid,33.6
+Chile,2023,Men,5,Paid,37.5
+Chile,2023,Women,5,Paid,28.5
+Chile,2023,Men,5,Unpaid,20.6
+Chile,2023,Women,5,Unpaid,31.7
+El Salvador,2022,Men,1,Paid,33.1
+El Salvador,2022,Women,1,Paid,10.7
+El Salvador,2022,Men,1,Unpaid,26.6
+El Salvador,2022,Women,1,Unpaid,54.2
+El Salvador,2022,Men,2,Paid,40.9
+El Salvador,2022,Women,2,Paid,17
+El Salvador,2022,Men,2,Unpaid,23.5
+El Salvador,2022,Women,2,Unpaid,48.2
+El Salvador,2022,Men,3,Paid,40
+El Salvador,2022,Women,3,Paid,18.3
+El Salvador,2022,Men,3,Unpaid,22.9
+El Salvador,2022,Women,3,Unpaid,43.7
+El Salvador,2022,Men,4,Paid,42.3
+El Salvador,2022,Women,4,Paid,26
+El Salvador,2022,Men,4,Unpaid,22.5
+El Salvador,2022,Women,4,Unpaid,38.9
+El Salvador,2022,Men,5,Paid,45.9
+El Salvador,2022,Women,5,Paid,31
+El Salvador,2022,Men,5,Unpaid,18.7
+El Salvador,2022,Women,5,Unpaid,34.8
+Peru,2024,Men,1,Paid,31
+Peru,2024,Women,1,Paid,17.1
+Peru,2024,Men,1,Unpaid,22.3
+Peru,2024,Women,1,Unpaid,45.9
+Peru,2024,Men,2,Paid,38.2
+Peru,2024,Women,2,Paid,19.2
+Peru,2024,Men,2,Unpaid,16.6
+Peru,2024,Women,2,Unpaid,42.4
+Peru,2024,Men,3,Paid,44.2
+Peru,2024,Women,3,Paid,25.3
+Peru,2024,Men,3,Unpaid,14.4
+Peru,2024,Women,3,Unpaid,38.7
+Peru,2024,Men,4,Paid,46
+Peru,2024,Women,4,Paid,29
+Peru,2024,Men,4,Unpaid,13.6
+Peru,2024,Women,4,Unpaid,33.2
+Peru,2024,Men,5,Paid,46.7
+Peru,2024,Women,5,Paid,34
+Peru,2024,Men,5,Unpaid,12.9
+Peru,2024,Women,5,Unpaid,28.5

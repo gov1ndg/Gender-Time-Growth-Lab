@@ -27,6 +27,8 @@ jobs:
       # The ECLAC time-use report (eclac/), rendered with Quarto and committed as one HTML file.
       - name: Add the ECLAC report
         run: if [ -f eclac/site/index.html ]; then mkdir -p dist/eclac && cp eclac/site/index.html dist/eclac/; fi
+      - name: Add the ECLAC analysis page
+        run: if [ -f eclac/analysis/site/index.html ]; then mkdir -p dist/eclac/analysis && cp eclac/analysis/site/index.html dist/eclac/analysis/; fi
       # Warn (without failing) if the report's scripts or data changed after it was last rendered.
       - name: Check the ECLAC report is current
         run: |

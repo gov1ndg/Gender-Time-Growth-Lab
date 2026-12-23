@@ -144,5 +144,14 @@ write_csv(bind_rows(map(parts, "meta")),             file.path(CLEAN_DIR, "indic
 write_csv(distinct(bind_rows(map(parts, "sources"))),file.path(CLEAN_DIR, "sources.csv"),      na = "")
 write_csv(distinct(bind_rows(map(parts, "notes"))),  file.path(CLEAN_DIR, "footnotes.csv"),    na = "")
 writeLines(raw_dir, file.path(CLEAN_DIR, "raw_folder.txt"))
+
+# Labour market indicators (LABOUR_IDS), same treatment, for eclac/analysis/. No survey or
+# coverage-note columns: these come from ECLAC's harmonised household surveys, not time use.
+all_parts <- map(files, read_indicator) %>% compact()
+lab_parts <- all_parts[vapply(all_parts, function(p) p$meta$indicator_id %in% LABOUR_IDS, logical(1))]
+labour <- bind_rows(map(lab_parts, "data")) %>%
+  relocate(indicator_id, indicator_name, unit, country, iso3, year, any_of("sex"), value)
+write_csv(labour, file.path(CLEAN_DIR, "labour_long.csv"), na = "")
+message("Labour tables: ", nrow(labour), " values across ", length(lab_parts), " indicators")
 message("Tidy tables written from ", raw_dir, ": ", nrow(long), " values across ",
         length(parts), " time-use indicators (of ", nrow(all_meta), " downloaded)")

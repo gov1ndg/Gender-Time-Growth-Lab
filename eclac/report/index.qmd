@@ -38,7 +38,7 @@ and_list <- function(x) if (length(x) <= 1) x else paste(paste(head(x, -1), coll
 ROUND_FLAGS$mark <- enc2utf8(ROUND_FLAGS$mark)
 ```
 
-[Back to the Time-Use Data Atlas](../)
+[Back to the Time-Use Data Atlas](../) · [Analysis: freed time, wages and work](analysis/)
 
 A woman in Mexico City finishes her shift, then starts the second one: cooking, cleaning, a child's homework, an ageing parent. National statistics count only the first. ECLAC's time-use indicators count both, and the arithmetic is unflattering. In the latest survey round in each of the `r n_distinct(lat$country)` countries ECLAC reports, women do more unpaid domestic and care work than men in **all `r sum(lat$unpaid_gap > 0)`**, by between **`r f1(min(lat$unpaid_gap))` and `r f1(max(lat$unpaid_gap))` hours a week**.
 

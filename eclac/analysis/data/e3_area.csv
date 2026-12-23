@@ -1,0 +1,89 @@
+country,year,sex,area,work,value
+Paraguay,2016,Women,Urban,Paid,21.73787117
+Paraguay,2016,Women,Urban,Unpaid,25.64863968
+Paraguay,2016,Men,Urban,Paid,39.46326828
+Paraguay,2016,Men,Urban,Unpaid,9.146900177
+Paraguay,2016,Women,Rural,Paid,11.82343769
+Paraguay,2016,Women,Rural,Unpaid,33.39605331
+Paraguay,2016,Men,Rural,Paid,29.16473579
+Paraguay,2016,Men,Rural,Unpaid,15.96336937
+Ecuador,2012,Women,Urban,Paid,19.64544868
+Ecuador,2012,Women,Urban,Unpaid,34.7795372
+Ecuador,2012,Women,Rural,Paid,16.45010567
+Ecuador,2012,Women,Rural,Unpaid,42.12084579
+Ecuador,2012,Men,Urban,Paid,40.0538559
+Ecuador,2012,Men,Urban,Unpaid,9.094632149
+Ecuador,2012,Men,Rural,Paid,38.81720734
+Ecuador,2012,Men,Rural,Unpaid,11.73623562
+Honduras,2009,Women,Urban,Paid,18.26506996
+Honduras,2009,Women,Urban,Unpaid,27.14526939
+Honduras,2009,Women,Rural,Paid,10.29767704
+Honduras,2009,Women,Rural,Unpaid,31.01396179
+Honduras,2009,Men,Urban,Paid,37.35848618
+Honduras,2009,Men,Urban,Unpaid,7.852680206
+Honduras,2009,Men,Rural,Paid,39.64746857
+Honduras,2009,Men,Rural,Unpaid,5.821125031
+Uruguay,2007,Women,Urban,Paid,19.37755203
+Uruguay,2007,Men,Urban,Paid,35.95866776
+Uruguay,2007,Women,Urban,Unpaid,43.29906082
+Uruguay,2007,Men,Urban,Unpaid,17.39316368
+Uruguay,2007,Women,Rural,Paid,15.08590412
+Uruguay,2007,Men,Rural,Paid,44.4945755
+Uruguay,2007,Women,Rural,Unpaid,51.69594193
+Uruguay,2007,Men,Rural,Unpaid,17.95799828
+Brazil,2019,Women,Urban,Paid,17.71169472
+Brazil,2019,Men,Urban,Paid,28.81231689
+Brazil,2019,Women,Urban,Unpaid,21.52615166
+Brazil,2019,Men,Urban,Unpaid,10.64315987
+Brazil,2019,Women,Rural,Paid,10.45505905
+Brazil,2019,Men,Rural,Paid,25.17413139
+Brazil,2019,Women,Rural,Unpaid,26.31705475
+Brazil,2019,Men,Rural,Unpaid,13.88340092
+Colombia,2021,Women,Urban,Paid,18.50756073
+Colombia,2021,Men,Urban,Paid,38.60403824
+Colombia,2021,Women,Urban,Unpaid,32.30259705
+Colombia,2021,Men,Urban,Unpaid,12.04636383
+Colombia,2021,Women,Rural,Paid,10.75806713
+Colombia,2021,Men,Rural,Paid,42.32204819
+Colombia,2021,Women,Rural,Unpaid,40.92336273
+Colombia,2021,Men,Rural,Unpaid,13.41314507
+Dominican Republic,2021,Women,Urban,Paid,23.3631897
+Dominican Republic,2021,Men,Urban,Paid,37.48661804
+Dominican Republic,2021,Women,Urban,Unpaid,25.13712883
+Dominican Republic,2021,Men,Urban,Unpaid,10.93494511
+Dominican Republic,2021,Women,Rural,Paid,18.35097313
+Dominican Republic,2021,Men,Rural,Paid,37.6710434
+Dominican Republic,2021,Women,Rural,Unpaid,27.38925171
+Dominican Republic,2021,Men,Rural,Unpaid,10.8758049
+Costa Rica,2022,Women,Urban,Paid,20.00730515
+Costa Rica,2022,Men,Urban,Paid,36.92775726
+Costa Rica,2022,Women,Urban,Unpaid,33.97663116
+Costa Rica,2022,Men,Urban,Unpaid,17.44169807
+Costa Rica,2022,Women,Rural,Paid,14.49711895
+Costa Rica,2022,Men,Rural,Paid,37.17432785
+Costa Rica,2022,Women,Rural,Unpaid,38.7517662
+Costa Rica,2022,Men,Rural,Unpaid,19.35367012
+Guatemala,2022,Women,Urban,Paid,17.76720619
+Guatemala,2022,Men,Urban,Paid,38.42040634
+Guatemala,2022,Women,Urban,Unpaid,36.29549789
+Guatemala,2022,Men,Urban,Unpaid,8.312355995
+Guatemala,2022,Women,Rural,Paid,11.79940987
+Guatemala,2022,Men,Rural,Paid,38.36579514
+Guatemala,2022,Women,Rural,Unpaid,46.21638489
+Guatemala,2022,Men,Rural,Unpaid,8.305553436
+El Salvador,2022,Women,Urban,Paid,24.7
+El Salvador,2022,Men,Urban,Paid,42.3
+El Salvador,2022,Women,Urban,Unpaid,40
+El Salvador,2022,Men,Urban,Unpaid,20.4
+El Salvador,2022,Women,Rural,Paid,14.4
+El Salvador,2022,Men,Rural,Paid,38.7
+El Salvador,2022,Women,Rural,Unpaid,49.9
+El Salvador,2022,Men,Rural,Unpaid,26.1
+Peru,2024,Women,Urban,Paid,24.3
+Peru,2024,Men,Urban,Paid,41.3
+Peru,2024,Women,Urban,Unpaid,35.5
+Peru,2024,Men,Urban,Unpaid,14.6
+Peru,2024,Women,Rural,Paid,16.3
+Peru,2024,Men,Rural,Paid,34.1
+Peru,2024,Women,Rural,Unpaid,48.4
+Peru,2024,Men,Rural,Unpaid,22.4
