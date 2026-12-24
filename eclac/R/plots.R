@@ -169,18 +169,41 @@ fig_total_stack <- function(w) {
           panel.spacing.y = unit(0.15, "lines"), axis.text.y = element_text(size = 7))
 }
 
-# Figure 3: the trade-off. Women's unpaid against paid hours, every country-round.
+# Figure 3: women's paid and unpaid hours across rounds, one panel per country with 2+ rounds.
+# A solid line joins consecutive rounds from the same survey counting the same activities; a dotted
+# line crosses a change of survey or coverage, so the step it shows may be a measurement change.
 fig_tradeoff <- function(w) {
-  d <- w %>% arrange(country, year)
-  lab <- latest_round(w)
-  ggplot(d, aes(x = Paid_Women, y = Unpaid_Women)) +
-    geom_path(aes(group = country), colour = "grey70", arrow = arrow(length = unit(0.25, "cm"), type = "closed")) +
-    geom_point(colour = COL_WOMEN, size = 2.4, alpha = 0.85) +
-    geom_text(data = lab, aes(label = iso3), size = 2.8, vjust = -0.9, colour = "grey25") +
-    labs(title = "Women's paid and unpaid hours, country by country",
-         subtitle = "Women's average weekly hours, one point per country-round; lines join a country's rounds\nin time order, label at the latest. Read each line, not the cloud: levels differ by survey",
-         x = "Paid work, hours per week", y = "Unpaid work, hours per week", caption = caption_for(2503, flag_notes(d$country, d$year))) +
-    theme_eclac() + theme(panel.grid.major.y = element_line(colour = "grey92"))
+  d <- w %>% group_by(country) %>% filter(n_distinct(year) >= 2) %>% ungroup() %>%
+    mutate(key = paste(survey_id, coverage_notes)) %>%
+    select(country, year, key, Paid = Paid_Women, Unpaid = Unpaid_Women) %>%
+    pivot_longer(c(Paid, Unpaid), names_to = "work", values_to = "hours") %>%
+    mutate(work = factor(ifelse(work == "Paid", "Paid work", "Unpaid domestic and care work"),
+                         levels = c("Unpaid domestic and care work", "Paid work"))) %>%
+    group_by(country, work) %>% arrange(year, .by_group = TRUE) %>%
+    mutate(xend = lead(year), yend = lead(hours),
+           link = ifelse(lead(key) == key, "Same survey and activities counted", "Survey or activities counted changed")) %>%
+    ungroup()
+  segs <- filter(d, !is.na(xend))
+  ends <- d %>% group_by(country, work) %>% filter(year == max(year)) %>% ungroup()
+  ggplot(d, aes(year, hours, colour = work)) +
+    geom_segment(data = segs, aes(xend = xend, yend = yend, linetype = link), linewidth = 0.8) +
+    geom_point(size = 1.9) +
+    geom_text(data = ends, aes(label = formatC(hours, format = "f", digits = 1),
+                               vjust = ifelse(work == "Paid work", 1.1, -0.3)), size = 2.6,
+              hjust = -0.25, show.legend = FALSE) +
+    facet_wrap(~ country, ncol = 4) +
+    scale_colour_manual(values = c(`Unpaid domestic and care work` = COL_UNPAID, `Paid work` = COL_PAID)) +
+    scale_linetype_manual(values = c(`Same survey and activities counted` = "solid",
+                                     `Survey or activities counted changed` = "22")) +
+    scale_x_continuous(breaks = pretty_breaks(3), expand = expansion(mult = c(0.08, 0.28))) +
+    scale_y_continuous(limits = c(0, NA)) +
+    labs(title = "Women's paid and unpaid hours across survey rounds, by country",
+         subtitle = "Women's average weekly hours, countries with two or more rounds. Solid lines join rounds from the same\nsurvey counting the same activities; dotted lines cross a change, so the step may reflect measurement",
+         x = NULL, y = "Hours per week", caption = caption_for(2503, flag_notes(d$country, d$year))) +
+    guides(colour = guide_legend(order = 1), linetype = guide_legend(order = 2)) +
+    theme_eclac(10) + theme(panel.grid.major.y = element_line(colour = "grey92"),
+                            legend.box = "vertical", legend.spacing.y = unit(0, "lines"),
+                            legend.text = element_text(size = rel(0.85)))
 }
 
 # Figure 4: the unpaid gap over time, countries with 2+ rounds. A line joins rounds only if

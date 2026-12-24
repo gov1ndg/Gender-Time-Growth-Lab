@@ -126,7 +126,7 @@ Each pair of bars is one country's latest round of indicator 2503, women and men
 
 # 3. Paid and unpaid hours within countries
 
-```{r fig3, fig.height = 5.5}
+```{r fig3, fig.height = 7.5}
 fig_tradeoff(w)
 ```
 
@@ -138,7 +138,7 @@ dm <- w %>% group_by(country) %>% filter(n() >= 2) %>%
 Measuring each round against its own country's average, women's paid and unpaid hours move in opposite directions: a correlation of `r f2(cor(dm$p, dm$u))` across `r nrow(dm)` rounds in `r n_distinct(dm$country)` countries.
 
 ::: {.callout-note collapse="true" title="How to read it and how it is built"}
-One point per country-round of indicator 2503: women's paid hours across, unpaid hours up. Lines join a country's rounds in time order. Read each line, not the cloud: pooled across countries, the points would compare surveys rather than women, so no cross-country correlation is reported. The correlation above subtracts each country's own mean of paid and of unpaid hours before correlating, so only movement within a country counts. It includes rounds that span a change of survey, which can move both series at once.
+One panel per country with two or more rounds of indicator 2503: women's average paid and unpaid hours a week in each round, among people who did any work, with the latest value labelled. A solid line joins consecutive rounds from the same survey counting the same activities; a dotted line crosses a change of survey or of activities counted, so the step it shows may partly reflect measurement. All panels share one scale, but levels still differ by survey, so read each panel on its own. The correlation above subtracts each country's own mean of paid and of unpaid hours before correlating, so only movement within a country counts. It includes rounds that span a change of survey, which can move both series at once.
 :::
 
 # 4. Change over time

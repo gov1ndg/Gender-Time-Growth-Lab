@@ -53,7 +53,7 @@ if (any(long$indicator_id == 2503)) {
   n <- n_distinct(w$country)
   save_fig(fig_unpaid_dumbbell(w), "f1_unpaid_gap_latest.png", h = 1.6 + 0.3 * n)
   save_fig(fig_total_stack(w),     "f2_total_work_paid_unpaid.png", h = 1.6 + 0.45 * n)
-  save_fig(fig_tradeoff(w),        "f3_women_paid_vs_unpaid.png", h = 5.5)
+  save_fig(fig_tradeoff(w),        "f3_women_paid_vs_unpaid.png", h = 7.5)
   save_fig(fig_gap_trend(w),       "f4_unpaid_gap_over_time.png", h = 6)
 }
 save_fig(fig_quintile(long), "f5_unpaid_by_income_quintile.png", h = 7)
