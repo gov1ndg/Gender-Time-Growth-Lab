@@ -1,6 +1,6 @@
 # E8. Where women work: employed women and men by category (136, national), latest year.
 # Employees work for firms, government or non-profits; the rest work on their own account, for a
-# household, or unpaid in a family business. Data: eclac/analysis/data/e8_category.csv. Her deck: e3.
+# household, or unpaid in a family business. Data: eclac/analysis/data/e8_category.csv.
 source(file.path("eclac", "analysis", "R", "_setup.R"))
 d <- rd("e8_category.csv") %>% filter(when == "Latest") %>% mutate(country = short(country)) %>%
   mutate(category = recode(category, Self_employed = "Self-employed"),

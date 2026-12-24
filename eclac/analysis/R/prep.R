@@ -1,7 +1,8 @@
 # prep.R: build every exhibit's data file from the tidy ECLAC tables. No microdata, no new download.
 # Run from the repository root: Rscript eclac/analysis/R/prep.R
 # Reads  eclac/data/clean/timeuse_long.csv and labour_long.csv (from eclac/R/02_tidy.R)
-# Writes eclac/analysis/data/eN_*.csv, one or more per exhibit. Choices are in eclac/analysis/NOTES.md.
+# Writes eclac/analysis/data/eN_*.csv, one or more per chart. Choices are in eclac/analysis/NOTES.md
+# and under each chart on the page.
 
 source(file.path("eclac", "R", "00_config.R"))
 source(file.path("eclac", "R", "plots.R"))   # read_clean, twt_wide, std_sex
@@ -50,7 +51,7 @@ pairs <- w %>% group_by(country, survey_id, coverage_notes) %>% filter(n() >= 2)
 out(pairs, "e1_pairs_2503.csv")
 
 # Same idea on the SDG 5.4.1 series (3201: share of the day, whole population 15+), converted to
-# hours a day (share x 24) so the units match the Ricardo deck.
+# hours a day (share x 24).
 sdg <- long %>% filter(indicator_id == 3201) %>% mutate(sex = std_sex(sex), hours_day = value / 100 * 24) %>%
   filter(sex %in% c("Women", "Men"))
 sdg_pairs <- sdg %>% filter(sex == "Women") %>%
@@ -59,18 +60,15 @@ sdg_pairs <- sdg %>% filter(sex == "Women") %>%
   group_by(country) %>% slice_max(y1, n = 1, with_ties = FALSE) %>% ungroup() %>% mutate(d = h1 - h0)
 out(sdg_pairs, "e1_pairs_sdg.csv")
 
-# E2: absorption, with the reading rule in PREREG.md
+# E2: change in women's unpaid and paid hours between the two rounds of each pair, with participation
+# (120) and main-job hours (2323) at the nearest household-survey year within one year of each round.
 e2 <- pairs %>% rowwise() %>%
   mutate(lfp0 = nearest(lfp_w, country, y0)[1], lfp0_year = nearest(lfp_w, country, y0)[2],
          lfp1 = nearest(lfp_w, country, y1)[1], lfp1_year = nearest(lfp_w, country, y1)[2],
          hrs0 = nearest(hours_main, country, y0)[1], hrs1 = nearest(hours_main, country, y1)[1]) %>%
   ungroup() %>%
-  mutate(d_lfp = lfp1 - lfp0, d_hrs = hrs1 - hrs0,
-         paid_per_unpaid = ifelse(d_unpaid_w < 0, d_paid_w / -d_unpaid_w, NA_real_),
-         reading = case_when(d_unpaid_w >= 0 ~ "Unpaid hours rose",
-                             d_paid_w >= 0.5 * -d_unpaid_w ~ "Absorbed",
-                             TRUE ~ "Not absorbed"))
-out(e2, "e2_absorption.csv")
+  mutate(d_lfp = lfp1 - lfp0, d_hrs = hrs1 - hrs0)
+out(e2, "e2_paid_unpaid_change.csv")
 
 # E3: within one country, by income quintile (2591) and by area (2506), latest round ------------------
 by_q <- long %>% filter(indicator_id == 2591, grepl("^Quintile [1-5]$", income_quintile)) %>%
@@ -108,7 +106,7 @@ cov <- bind_rows(
   mutate(country = sub(" \\(.*\\)$", "", country))
 out(cov, "e5_coverage.csv")
 
-# E6: prices and quantities, one country at a time (reading rule in PREREG.md) ------------------------
+# E6: women's participation and labour income, one country at a time ------------------------------
 pq <- lfp_w %>% rename(lfp_w = value) %>%
   inner_join(rename(inc_w, inc_w = value), by = c("country", "year")) %>%
   left_join(rename(lfp_m, lfp_m = value), by = c("country", "year")) %>%
@@ -116,20 +114,24 @@ pq <- lfp_w %>% rename(lfp_w = value) %>%
   left_join(lab %>% filter(indicator_id == 2296, geographical_area == "National", escolaridad_hs == "Total") %>%
               select(country, year, income_ratio = value), by = c("country", "year")) %>%
   mutate(lfp_gap = lfp_w - lfp_m, time_use_country = country %in% unique(w$country)) %>%
-  arrange(country, year)
+  group_by(country) %>% arrange(year, .by_group = TRUE) %>%
+  # 3-observation centred means over the neighbouring survey years, for the chart
+  mutate(lfp_w_3 = (lag(lfp_w) + lfp_w + lead(lfp_w)) / 3, inc_w_3 = (lag(inc_w) + inc_w + lead(inc_w)) / 3) %>%
+  ungroup()
 out(pq, "e6_prices_quantities.csv")
-read_period <- function(dQ, dP) case_when(abs(dQ) <= 1 ~ "Participation flat",
-                                          dQ > 1 & dP > 5 ~ "Both up",
-                                          dQ > 1 ~ "Quantity up, price flat or down",
-                                          dP > 5 ~ "Quantity down, price up",
-                                          TRUE ~ "Both down or flat")
-period_change <- function(d, label) d %>% group_by(country) %>% filter(n() >= 2) %>% arrange(year) %>%
-  summarise(period = label, y0 = first(year), y1 = last(year), lfp0 = first(lfp_w), lfp1 = last(lfp_w),
-            inc0 = first(inc_w), inc1 = last(inc_w),
-            gap0 = first(lfp_gap), gap1 = last(lfp_gap), ratio0 = first(income_ratio), ratio1 = last(income_ratio),
+# Change per period two ways: first to last year, and the change implied by a straight line through
+# every year (OLS of participation, and of log income, on year), with whether each slope's 95% interval
+# excludes zero.
+period_change <- function(d, label) d %>% group_by(country) %>% filter(n() >= 3) %>% arrange(year) %>%
+  summarise(period = label, years = n(), y0 = first(year), y1 = last(year),
+            dQ = last(lfp_w) - first(lfp_w), dP = 100 * (last(inc_w) / first(inc_w) - 1),
+            bq = coef(lm(lfp_w ~ year))[2], seq = summary(lm(lfp_w ~ year))$coef[2, 2],
+            bp = coef(lm(log(inc_w) ~ year))[2], sep = summary(lm(log(inc_w) ~ year))$coef[2, 2],
+            d_gap = last(lfp_gap) - first(lfp_gap), d_ratio = last(income_ratio) - first(income_ratio),
             .groups = "drop") %>%
-  mutate(dQ = lfp1 - lfp0, dP = 100 * (inc1 / inc0 - 1), reading = read_period(dQ, dP),
-         d_gap = gap1 - gap0, d_ratio = ratio1 - ratio0)
+  mutate(dQ_trend = bq * (y1 - y0), dP_trend = 100 * (exp(bp * (y1 - y0)) - 1),
+         q_trend_clear = abs(bq) > 1.96 * seq, p_trend_clear = abs(bp) > 1.96 * sep) %>%
+  select(-bq, -seq, -bp, -sep)
 e6p <- bind_rows(period_change(pq, "Whole period"),
                  period_change(filter(pq, year <= 2014), "Up to 2014"),
                  period_change(filter(pq, year >= 2015), "From 2015")) %>%

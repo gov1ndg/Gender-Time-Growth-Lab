@@ -1,8 +1,7 @@
 # Shared setup for the ECLAC analysis charts. Run each script from the repository root:
 #   Rscript eclac/analysis/R/e1_unpaid_pairs.R
-# Style follows the Growth Lab deck charts of 11 Dec 2026 (one chart per script, no title or source
-# inside the image: the page's heading and source line carry them). The deck's own gl_graph.R was not
-# available, so this is a close copy: same layout rules, a neutral palette with one highlight colour.
+# One chart per script, with no title or source inside the image: the page's heading and source line
+# carry them. A neutral palette with one highlight colour.
 suppressPackageStartupMessages({ library(ggplot2); library(dplyr); library(tidyr); library(readr); library(scales) })
 A_DATA <- file.path("eclac", "analysis", "data")
 A_PLOT <- file.path("eclac", "analysis", "plots")

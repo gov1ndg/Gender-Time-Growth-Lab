@@ -1,5 +1,5 @@
 # E5. Coverage: which countries have time-use rounds (2503 or 3201) and which years have both
-# women's participation and labour income (120, 2287). Data: eclac/analysis/data/e5_coverage.csv. Her deck: e7.
+# women's participation and labour income (120, 2287). Data: eclac/analysis/data/e5_coverage.csv.
 source(file.path("eclac", "analysis", "R", "_setup.R"))
 d <- rd("e5_coverage.csv")
 ord <- d %>% count(country, kind) %>% filter(kind == "Time-use round") %>% arrange(n) %>% pull(country)

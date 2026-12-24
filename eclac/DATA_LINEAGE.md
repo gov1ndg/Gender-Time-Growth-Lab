@@ -215,13 +215,12 @@ committed raw folder with `Rscript eclac/run_all.R`.
 
 ## The analysis folder, `eclac/analysis/`
 
-A second page, https://gov1ndg.github.io/Gender-Time-Growth-Lab/eclac/analysis/, built the same way:
-`R/prep.R` reads `timeuse_long.csv` and `labour_long.csv` and writes one small table per exhibit to
-`analysis/data/`; one script per chart writes `analysis/plots/`; `report/index.qmd` renders
-`analysis/site/index.html`, which the site build copies. Reading rules for its two tests are in
-`analysis/PREREG.md`, written before the results, and every choice is in `analysis/NOTES.md`.
-Aggregation there follows the same rule: differences within a country (between two rounds, two years,
-two quintiles, or women and men) and counts of countries, never averages across countries.
+Sections 5 to 11 of the page use charts built here: `R/prep.R` reads `timeuse_long.csv` and
+`labour_long.csv` and writes one small table per chart to `analysis/data/`; one script per chart writes
+`analysis/plots/`, which the page embeds. `eclac/run_all.R` runs this before rendering. Every choice is
+in `analysis/NOTES.md`. Aggregation follows the same rule as the rest of the page: differences within a
+country (between two rounds, two years, two quintiles, or women and men), a straight-line trend or a
+3-year average within a country, and counts of countries, never averages across countries.
 
 ---
 

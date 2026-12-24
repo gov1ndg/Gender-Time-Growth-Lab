@@ -1,6 +1,6 @@
 # E3. Within one country: women's paid and unpaid hours a week by household income quintile, latest
 # round of total working time by quintile (2591). Each panel is one survey; read across quintiles, not
-# across panels. Data: eclac/analysis/data/e3_quintile.csv (prep.R). Her deck: e5 (Kenya's counties).
+# across panels. Data: eclac/analysis/data/e3_quintile.csv (prep.R).
 source(file.path("eclac", "analysis", "R", "_setup.R"))
 d <- rd("e3_quintile.csv") %>% filter(sex == "Women") %>%
   mutate(kind = ifelse(work == "Paid", "Paid work", "Unpaid domestic and care work"),

@@ -1,7 +1,7 @@
 # E4. Checks. Left: ECLAC's own SDG 5.4.1 series (3201) against the UN SDG database version it
 # republishes (3830), same country, year and sex, all areas, ages 15+. Right: women's unpaid hours a day,
 # latest round, by instrument (stand-alone survey or module in another survey).
-# Data: eclac/analysis/data/e4_sdg_vs_un.csv, e4_instrument.csv (prep.R). Her deck: A7, A11.
+# Data: eclac/analysis/data/e4_sdg_vs_un.csv, e4_instrument.csv (prep.R).
 source(file.path("eclac", "analysis", "R", "_setup.R"))
 library(patchwork)
 m <- rd("e4_sdg_vs_un.csv")

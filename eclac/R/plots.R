@@ -142,7 +142,7 @@ fig_unpaid_dumbbell <- function(w) {
     geom_text(aes(x = Unpaid_Women, label = sprintf("+%.0f h", unpaid_gap)), hjust = -0.35, size = 3, colour = "grey30") +
     scale_colour_manual(values = c(Women = COL_WOMEN, Men = COL_MEN), breaks = c("Women", "Men")) +
     scale_x_continuous(expand = expansion(mult = c(0.02, 0.15))) +
-    labs(title = "Women do far more unpaid work than men, in every country",
+    labs(title = "Women do more unpaid work than men in every country",
          subtitle = "Unpaid domestic and care work, average hours per week, latest survey round. Label: women minus men",
          x = "Hours per week", y = NULL, caption = caption_for(2503, flag_notes(d$country, d$year))) +
     theme_eclac()
@@ -243,7 +243,7 @@ fig_quintile <- function(long) {
     facet_wrap(~ country, ncol = 4) +
     scale_colour_manual(values = c(Women = COL_WOMEN, Men = COL_MEN)) +
     scale_x_continuous(breaks = 1:5, labels = paste0("Q", 1:5)) +
-    labs(title = "Women's unpaid hours fall steeply with household income; men's mostly far less",
+    labs(title = "Women's unpaid hours fall with household income; men's change less",
          subtitle = "Unpaid work, average hours per week, by household per-capita income quintile (Q1 poorest, Q5 richest),\nlatest round (ECLAC indicator 2646)",
          x = NULL, y = "Hours per week", caption = caption_for(2646, fl)) +
     theme_eclac(9) + theme(panel.grid.major.y = element_line(colour = "grey92"), axis.text.x = element_text(size = 6.5))
@@ -267,7 +267,7 @@ fig_children <- function(long) {
     geom_point(size = 2.2) +
     scale_colour_manual(values = c(Women = COL_WOMEN, Men = COL_MEN)) +
     scale_shape_manual(values = c(1, 17, 16)) +
-    labs(title = "Young children add far more to women's unpaid hours than to men's",
+    labs(title = "Young children add more to women's unpaid hours than to men's",
          subtitle = "Unpaid work, average hours per week, people aged 20 to 44, by children in the household,\nlatest round (ECLAC indicator 2648)",
          x = "Hours per week", y = NULL, caption = caption_for(2648, fl)) +
     theme_eclac(10) + guides(colour = guide_legend(order = 1), shape = guide_legend(order = 2))
@@ -290,7 +290,7 @@ fig_status <- function(long) {
   ggplot(d, aes(value, factor(country, ord), colour = group)) +
     geom_line(aes(group = country), colour = "grey80") + geom_point(size = 2.6) +
     scale_colour_manual(values = c("Women homemakers" = "#E0A458", "Employed women" = COL_WOMEN, "Employed men" = COL_MEN)) +
-    labs(title = "Employed women do less unpaid work than homemakers, and far more than employed men",
+    labs(title = "Employed women do less unpaid work than homemakers and more than employed men",
          subtitle = "Unpaid work, average hours per week, by labour market status, latest round (ECLAC indicator 2685)",
          x = "Hours per week", y = NULL, caption = caption_for(2685, fl)) +
     theme_eclac(10)
@@ -308,7 +308,7 @@ fig_sdg <- function(long) {
     geom_point(aes(x = Men, colour = "Men"), size = 3) + geom_point(aes(x = Women, colour = "Women"), size = 3) +
     scale_colour_manual(values = c(Women = COL_WOMEN, Men = COL_MEN), breaks = c("Women", "Men")) +
     scale_x_continuous(labels = function(x) paste0(x, "%")) +
-    labs(title = "The SDG measure tells the same story in share-of-the-day terms",
+    labs(title = "Share of the day spent on unpaid domestic and care work, women and men",
          subtitle = "Proportion of the day spent on unpaid domestic and care work, latest round (SDG 5.4.1, indicator 3201)",
          x = "Share of a 24-hour day", y = NULL,
          caption = caption_for(3201, fl)) +

@@ -27,6 +27,9 @@ source(file.path("eclac", "R", "plots.R"))
 long  <- read_clean(CLEAN_DIR)
 inds  <- read_csv(file.path(CLEAN_DIR, "indicators.csv"), show_col_types = FALSE)
 srcs  <- read_csv(file.path(CLEAN_DIR, "sources.csv"), show_col_types = FALSE)
+lab   <- read_csv(file.path(CLEAN_DIR, "labour_long.csv"), show_col_types = FALSE,
+                  col_types = cols(.default = col_character(), indicator_id = col_integer(),
+                                   year = col_integer(), value = col_double()))
 raw_folder <- readLines(file.path(CLEAN_DIR, "raw_folder.txt"))
 w     <- twt_wide(long)
 lat   <- latest_round(w)
@@ -35,32 +38,33 @@ chg   <- gap_change(w)
 f1 <- function(x) formatC(x, format = "f", digits = 1)
 f2 <- function(x) formatC(x, format = "f", digits = 2)
 and_list <- function(x) if (length(x) <= 1) x else paste(paste(head(x, -1), collapse = ", "), "and", tail(x, 1))
+short <- function(x) sub(" \\(.*\\)$", "", x)
 ROUND_FLAGS$mark <- enc2utf8(ROUND_FLAGS$mark)
+options(knitr.kable.NA = "")
+AD <- file.path("eclac", "analysis", "data")
+ra <- function(f) read_csv(file.path(AD, f), show_col_types = FALSE)
 ```
 
-[Back to the Time-Use Data Atlas](../) · [Analysis: freed time, wages and work](analysis/)
+[Back to the Time-Use Data Atlas](../)
 
-A woman in Mexico City finishes her shift, then starts the second one: cooking, cleaning, a child's homework, an ageing parent. National statistics count only the first. ECLAC's time-use indicators count both, and the arithmetic is unflattering. In the latest survey round in each of the `r n_distinct(lat$country)` countries ECLAC reports, women do more unpaid domestic and care work than men in **all `r sum(lat$unpaid_gap > 0)`**, by between **`r f1(min(lat$unpaid_gap))` and `r f1(max(lat$unpaid_gap))` hours a week**.
+A woman in Mexico City finishes her shift, then starts the second one: cooking, cleaning, a child's homework, an ageing parent. National accounts count only the first. ECLAC's time-use indicators count both. In the latest survey round in each of the `r n_distinct(lat$country)` countries ECLAC reports, women do more unpaid domestic and care work than men in **all `r sum(lat$unpaid_gap > 0)`**, by between **`r f1(min(lat$unpaid_gap))` and `r f1(max(lat$unpaid_gap))` hours a week**.
 
-This page sets out what the data are, the questions they can answer, and what they show. Every number comes from ECLAC's published series, pulled through the CEPALSTAT API on `r basename(raw_folder)`; nothing is modelled.
+This page describes what ECLAC's published indicators show on time use, and on women's work and pay from ECLAC's household surveys. Every number is ECLAC's own published figure, pulled through the CEPALSTAT API on `r basename(raw_folder)`. Nothing is modelled. Under each chart, a note says how to read it and how its numbers were built from the published series.
 
-# The analytic lens
+# How to read this page
 
-The data are country-level averages from national time-use surveys. They cannot identify causes. They can describe where the burden falls and how it splits. Five questions follow.
+The data are country-level averages. They describe; they cannot identify causes. Two sets of questions follow.
 
-1. **The unpaid gap.** How many more hours of unpaid domestic and care work do women do than men, and how many times men's hours is that?
-2. **The total burden.** Once paid and unpaid work are added together, do women work a longer week?
-3. **The trade-off.** Within a country, when women do more paid work, do they do less unpaid work? This is the descriptive face of the female labour supply question.
-4. **Change over time.** Where a country has two or more rounds, has the gap moved?
-5. **Who within countries.** Where ECLAC breaks indicators down further (income quintile, area, age), which women carry the most?
+- **Time use (sections 1 to 7).** How large is women's unpaid workload against men's? Once paid and unpaid work are added, whose week is longer? Within a country, how do women's paid and unpaid hours move together, and over time? Which women, by income, children and labour market status, do the most?
+- **Women's work and pay (sections 8 to 11).** How have women's labour force participation and labour income moved, country by country? How often are women in informal work or unemployed, what kind of jobs do they hold, and how do young children relate to mothers' job hours?
 
-Five caveats from ECLAC's own metadata govern every chart below.
+Five caveats from ECLAC's own metadata apply throughout.
 
-- **No cross-country comparison.** Surveys differ in instrument (stand-alone survey or a module in a household survey), activity list, reference week and age floor. ECLAC says the series is not comparable across countries and should not be averaged into a regional figure. So this page gives no regional medians or averages: it counts countries and gives ranges. The charts rank countries for legibility only; read each country on its own.
-- **Who is averaged differs by indicator.** Total working time (indicator 2503) divides hours by everyone aged 15 and over who did any paid or unpaid work. The income, children and labour-status breakdowns divide by people who did *some unpaid* work, and the children breakdown covers ages 20 to 44 only. The SDG measure divides by the whole population. Each chart's caption says which. None is a plain population average except the SDG measure.
-- **Rounds within a country can differ too.** A change in survey, or in which activities a survey counts, can masquerade as a change in behaviour. ECLAC documents these in footnotes. Section 4 compares only rounds where the survey and the activities counted are the same.
-- **Cuba 2016 (marked \*) is on another basis:** ages 15 to 74, averaged over the whole population rather than over people who worked (ECLAC notes 8662 and 8666). Its levels are not comparable even in spirit with the rest.
-- **Guatemala 2022 (marked †) is unverified.** ECLAC tags it with Mexico's time-use survey in indicators 2503 and 3201, but every other Guatemala 2022 indicator cites Guatemala's own labour survey (ENEI), so the tag is a slip and this page treats it as ENEI. The 2022 values jump from 2019 (women's unpaid hours `r f1(w$Unpaid_Women[w$country == "Guatemala" & w$year == 2019])` to `r f1(w$Unpaid_Women[w$country == "Guatemala" & w$year == 2022])`), and ECLAC's notes show the 2022 round no longer leaving out shopping for the household or pet and plant care. They are kept as published but not yet checked against INE Guatemala's own report.
+- **No cross-country comparison.** Surveys differ in instrument (a stand-alone survey or a module in a household survey), activity list, reference week and age floor. ECLAC says the series is not comparable across countries and should not be averaged into a regional figure. So this page gives no regional averages: it counts countries and gives ranges. Charts rank countries for legibility only.
+- **Who is averaged differs by indicator.** Total working time (indicator 2503) divides hours by everyone aged 15 and over who did any paid or unpaid work. The income, children and labour-status breakdowns divide by people who did *some unpaid* work, and the children breakdown covers ages 20 to 44 only. The SDG measure divides by the whole population. Each chart's note says which.
+- **Rounds within a country can differ too.** A change in survey, or in which activities a survey counts, can look like a change in behaviour. ECLAC documents these in footnotes. Comparisons over time use only rounds from the same survey counting the same activities, unless a chart says otherwise.
+- **Cuba 2016 (marked \*) is on another basis:** ages 15 to 74, averaged over the whole population rather than over people who worked (ECLAC notes 8662 and 8666).
+- **Guatemala 2022 (marked †) is unverified.** ECLAC tags it with Mexico's time-use survey in indicators 2503 and 3201, but every other Guatemala 2022 indicator cites Guatemala's own labour survey (ENEI), so this page treats it as ENEI. The 2022 values jump from 2019 (women's unpaid hours `r f1(w$Unpaid_Women[w$country == "Guatemala" & w$year == 2019])` to `r f1(w$Unpaid_Women[w$country == "Guatemala" & w$year == 2022])`), and ECLAC's notes show the 2022 round no longer leaving out shopping for the household or pet and plant care. They are kept as published and not yet checked against INE Guatemala's own report.
 
 # What the data cover
 
@@ -72,7 +76,7 @@ cov <- long %>%
 knitr::kable(cov)
 ```
 
-The core series is CEPALSTAT indicator 2503, total working time by type of work and sex: `r n_distinct(w$country)` countries, `r nrow(w)` country-rounds, `r min(w$year)` to `r max(w$year)`. `r sum(lengths(split(w$year, w$country)) >= 2)` countries have two or more rounds.
+The core time-use series is indicator 2503, total working time by type of work and sex: `r n_distinct(w$country)` countries, `r nrow(w)` country-rounds, `r min(w$year)` to `r max(w$year)`. `r sum(lengths(split(w$year, w$country)) >= 2)` countries have two or more rounds.
 
 ```{r rounds}
 w %>% group_by(Country = country) %>%
@@ -81,15 +85,32 @@ w %>% group_by(Country = country) %>%
   knitr::kable()
 ```
 
+The labour market series come from ECLAC's harmonised household surveys (BADEHOG) and run almost every year from 2000:
+
+```{r labour-cov}
+lab %>% filter(indicator_id %in% c(120, 2287, 2296, 252, 119, 136, 2323)) %>%
+  group_by(Id = indicator_id, Indicator = indicator_name) %>%
+  summarise(Countries = n_distinct(country), Years = paste(min(year), max(year), sep = "-"), .groups = "drop") %>%
+  knitr::kable()
+```
+
+![](../analysis/plots/e5_coverage.png)
+
+::: {.callout-note collapse="true" title="How to read it and how it is built"}
+One row per country, one column per year. Grey: years with both women's labour force participation (120) and employed women's labour income (2287). Blue: years with a time-use round (2503 or 3201). Argentina's labour series cover urban areas only and Cuba has none in this pull, so both drop out of sections 8 to 11.
+:::
+
 # 1. The unpaid gap
 
 ```{r fig1, fig.height = 1.6 + 0.3 * n_distinct(lat$country)}
 fig_unpaid_dumbbell(w)
 ```
 
-Women do more unpaid work than men in all `r nrow(lat)` countries. The gap in the latest round runs from `r f1(min(lat$unpaid_gap))` hours a week in `r lat$country[which.min(lat$unpaid_gap)]` to `r f1(max(lat$unpaid_gap))` in `r lat$country[which.max(lat$unpaid_gap)]`, and women's unpaid hours are between `r f1(min(lat$unpaid_ratio))` and `r f1(max(lat$unpaid_ratio))` times men's. Within a country the ratio is the steadier quantity, since it partly nets out how generously each survey counts unpaid work.
+Women do more unpaid work than men in all `r nrow(lat)` countries. The gap in the latest round runs from `r f1(min(lat$unpaid_gap))` hours a week in `r lat$country[which.min(lat$unpaid_gap)]` to `r f1(max(lat$unpaid_gap))` in `r lat$country[which.max(lat$unpaid_gap)]`. Women's unpaid hours are between `r f1(min(lat$unpaid_ratio))` and `r f1(max(lat$unpaid_ratio))` times men's.
 
-Read both ends with care. Brazil's survey asks a single question about all domestic and care work (ECLAC note 8660), which may capture fewer hours than a full activity list. Guatemala's 2022 round is the unverified one described above.
+::: {.callout-note collapse="true" title="How to read it and how it is built"}
+Each row is one country's latest round of indicator 2503. The two dots are women's and men's average unpaid hours a week, among people aged 15 and over who did any paid or unpaid work; the label is women minus men. The ratio is women's hours divided by men's. Within a country, the ratio partly nets out how fully each survey counts unpaid work. Brazil's survey asks a single question about all domestic and care work (ECLAC note 8660), which may record fewer hours than a full activity list.
+:::
 
 # 2. The total burden
 
@@ -97,11 +118,13 @@ Read both ends with care. Brazil's survey asks a single question about all domes
 fig_total_stack(w)
 ```
 
-Men do more paid work and women more unpaid work in every one of the `r nrow(lat)` countries (paid: `r sum(lat$paid_gap < 0)` of `r nrow(lat)`; unpaid: `r sum(lat$unpaid_gap > 0)` of `r nrow(lat)`). Add the two together and women's week is longer in `r sum(lat$total_gap > 0)` countries and shorter in `r sum(lat$total_gap < 0)`. The two totals are within 3 hours of each other in `r sum(abs(lat$total_gap) < 3)` countries; women's week is 3 or more hours longer in `r and_list(lat$country[lat$total_gap >= 3])`. The headline, then, is less "women work longer" everywhere than "women's week is made of unpaid hours". Paid plus unpaid equals the published total in every row to within `r f1(max(abs(c(w$check_women, w$check_men))))` hours, a check the scripts run.
+Men do more paid work and women more unpaid work in all `r nrow(lat)` countries (paid: `r sum(lat$paid_gap < 0)` of `r nrow(lat)`; unpaid: `r sum(lat$unpaid_gap > 0)` of `r nrow(lat)`). Added together, women's week is longer in `r sum(lat$total_gap > 0)` countries and shorter in `r sum(lat$total_gap < 0)`. The two totals are within 3 hours of each other in `r sum(abs(lat$total_gap) < 3)` countries; women's week is 3 or more hours longer in `r and_list(lat$country[lat$total_gap >= 3])`.
 
-Remember the denominator: outside Cuba, these are averages among people who did some paid or unpaid work, so they describe the working week of participants, not of everyone.
+::: {.callout-note collapse="true" title="How to read it and how it is built"}
+Each pair of bars is one country's latest round of indicator 2503, women and men, split into paid and unpaid hours a week. The denominator is the same as in section 1, people who did any work, so these describe the week of people who work, not of everyone. Paid plus unpaid equals ECLAC's published total in every row to within `r f1(max(abs(c(w$check_women, w$check_men))))` hours; the scripts check this.
+:::
 
-# 3. The paid and unpaid trade-off
+# 3. Paid and unpaid hours within countries
 
 ```{r fig3, fig.height = 5.5}
 fig_tradeoff(w)
@@ -112,7 +135,11 @@ dm <- w %>% group_by(country) %>% filter(n() >= 2) %>%
   mutate(p = Paid_Women - mean(Paid_Women), u = Unpaid_Women - mean(Unpaid_Women)) %>% ungroup()
 ```
 
-The cloud of points is not the evidence here: pooling countries would compare surveys, not women, so this page reports no cross-country correlation. Read each country's line instead. Measuring each round against its own country's average, women's paid and unpaid hours move in opposite directions, weakly: a correlation of `r f2(cor(dm$p, dm$u))` across `r nrow(dm)` rounds in `r n_distinct(dm$country)` countries. Survey changes inside countries blur even this, so treat it as a hint. The labour-status breakdown in section 5 holds the survey fixed and is the better place to look.
+Measuring each round against its own country's average, women's paid and unpaid hours move in opposite directions: a correlation of `r f2(cor(dm$p, dm$u))` across `r nrow(dm)` rounds in `r n_distinct(dm$country)` countries.
+
+::: {.callout-note collapse="true" title="How to read it and how it is built"}
+One point per country-round of indicator 2503: women's paid hours across, unpaid hours up. Lines join a country's rounds in time order. Read each line, not the cloud: pooled across countries, the points would compare surveys rather than women, so no cross-country correlation is reported. The correlation above subtracts each country's own mean of paid and of unpaid hours before correlating, so only movement within a country counts. It includes rounds that span a change of survey, which can move both series at once.
+:::
 
 # 4. Change over time
 
@@ -122,31 +149,53 @@ fig_gap_trend(w)
 
 ```{r change}
 lfl <- chg %>% filter(!is.na(like_for_like_change))
-# Does the first-to-last comparison span a change of survey or of activities counted?
 spans_break <- function(cn) {
   r <- w %>% filter(country == cn) %>% arrange(year)
   r$survey_id[1] != r$survey_id[nrow(r)] || !identical(r$coverage_notes[1], r$coverage_notes[nrow(r)])
 }
 chg$spans_break <- vapply(chg$country, spans_break, logical(1))
-top3 <- head(arrange(chg, change_all_rounds), 3)
-options(knitr.kable.NA = "")
 chg %>% transmute(Country = country, Rounds = years,
                   `First to last, hours` = change_all_rounds,
+                  `Survey or coverage changed` = ifelse(spans_break, "Yes", "No"),
                   `Like-for-like rounds` = ifelse(is.na(like_for_like_from), "none",
                                                   paste(like_for_like_from, "to", like_for_like_to)),
                   `Like-for-like change, hours` = like_for_like_change) %>%
   knitr::kable(digits = 1)
 ```
 
-Taken first round to last, the gap fell in all `r sum(chg$change_all_rounds < 0)` countries with two or more rounds. That comparison does not survive a closer look. `r sum(chg$surveys > 1)` of the `r nrow(chg)` countries switched survey along the way, and others changed which activities they count, per ECLAC's notes: Brazil's 2012 round left out care of household members of every age, for instance. Of the three biggest falls, those in `r and_list(top3$country[top3$spans_break])` span such a change; `r and_list(top3$country[!top3$spans_break])`'s, from one survey counting the same activities, is the one that holds.
+First round to last, the gap fell in all `r sum(chg$change_all_rounds < 0)` countries with two or more rounds; `r sum(chg$spans_break)` of these comparisons span a change of survey or of activities counted. Comparing only rounds from the same survey that count the same activities, the gap narrowed in `r sum(lfl$like_for_like_change < 0)` countries (`r and_list(lfl$country[lfl$like_for_like_change < 0])`) and widened in `r sum(lfl$like_for_like_change > 0)` (`r and_list(paste0(lfl$country[lfl$like_for_like_change > 0], " by ", f1(lfl$like_for_like_change[lfl$like_for_like_change > 0]), " h"))`). `r and_list(chg$country[is.na(chg$like_for_like_change)])` have no comparable pair.
 
-Comparing only rounds from the same survey that count the same activities, the gap narrowed in `r sum(lfl$like_for_like_change < 0)` countries (`r and_list(lfl$country[lfl$like_for_like_change < 0])`) and widened in `r sum(lfl$like_for_like_change > 0)` (`r and_list(paste0(lfl$country[lfl$like_for_like_change > 0], " by ", f1(lfl$like_for_like_change[lfl$like_for_like_change > 0]), " h"))`). `r and_list(chg$country[is.na(chg$like_for_like_change)])` have no comparable pair. The direction is mostly down, but the evidence for it is thinner than the raw series suggests.
+::: {.callout-note collapse="true" title="How to read it and how it is built"}
+Women's minus men's unpaid hours a week (indicator 2503), one panel per country with two or more rounds. Two rounds count as like for like when ECLAC cites the same survey and the same coverage notes for both; for example, Brazil's 2012 round left out care of household members of every age, so it does not pair with later rounds. Filled points joined by a line are like-for-like rounds; a hollow point has no comparable round. The table's like-for-like change uses the first and last round of the most recent like-for-like group.
+:::
 
-# 5. Which women carry the most
+# 5. Unpaid and paid hours in comparable pairs
 
-ECLAC also publishes unpaid hours broken down within each country. Each chart below uses the latest round per country for that breakdown, so every breakdown in a panel comes from one survey. These within-country contrasts are the most reliable comparisons on this page, because the survey is held fixed.
+```{r e2}
+e2 <- ra("e2_paid_unpaid_change.csv"); psd <- ra("e1_pairs_sdg.csv")
+fell <- e2 %>% filter(d_unpaid_w < 0); fellsd <- psd %>% filter(d < 0)
+```
 
-Two things to hold in mind. First, these breakdowns average only over people who did some unpaid work, so they compare hours among those who do any, not the share who do none. Men who do no unpaid work drop out, which narrows the gaps against men. Second, the latest round for a breakdown is not always the latest round in section 1: `r and_list((function() { y <- bind_rows(lapply(c(2646, 2648, 2685), function(i) latest_by(long, i) %>% distinct(country, year))) %>% inner_join(lat %>% select(country, y0 = year), by = "country") %>% filter(year < y0) %>% distinct(country, year); round_label(y$country, y$year) })())` appear with older surveys in at least one chart below. Costa Rica's 2011 survey covered only the metropolitan area.
+![](../analysis/plots/e2_paid_unpaid_change.png)
+
+In the `r nrow(e2)` like-for-like pairs, women's unpaid hours fell in `r nrow(fell)` (`r and_list(fell$country)`) and rose in `r nrow(e2) - nrow(fell)`. Where they fell, by `r f1(min(-fell$d_unpaid_w))` to `r f1(max(-fell$d_unpaid_w))` hours a week, women's paid hours changed by `r and_list(sprintf("%+.1f", fell$d_paid_w))` respectively. The SDG series, over the whole population, shows women's unpaid time falling in `r nrow(fellsd)` of `r nrow(psd)` comparable pairs (`r and_list(fellsd$country)`).
+
+```{r e2-table}
+e2 %>% transmute(Country = country, Rounds = paste(y0, "to", y1),
+                 `Unpaid, h/wk` = sprintf("%+.1f", d_unpaid_w), `Paid, h/wk` = sprintf("%+.1f", d_paid_w),
+                 `Participation, pts` = ifelse(is.na(d_lfp), "", sprintf("%+.1f", d_lfp)),
+                 `Main-job hours` = ifelse(is.na(d_hrs), "", sprintf("%+.1f", d_hrs))) %>% knitr::kable()
+```
+
+::: {.callout-note collapse="true" title="How to read it and how it is built"}
+One row per country: the first and last round of its most recent like-for-like group in indicator 2503 (same survey, same coverage notes), the same pairs as section 4. Bars are the change in women's average unpaid and paid hours a week between the two rounds, among people who did any work. Because the denominator is people who worked, a change can reflect who works as well as how long. The table adds the change in women's labour force participation (120) and in employed women's main-job hours (2323), each from the household survey in the nearest year within one year of each round; blank where there is none (Guatemala). The SDG pairs use indicator 3201, share of the day, converted to hours a day (share × 24). Seven pairs make a count, not a test.
+:::
+
+# 6. Which women do the most unpaid work
+
+ECLAC also publishes unpaid hours broken down within each country. Each chart uses the latest round per country for that breakdown, so every comparison within a panel comes from one survey.
+
+These breakdowns average only over people who did some unpaid work, so they compare hours among those who do any, not the share who do none. The latest round for a breakdown is not always the latest round in section 1: `r and_list((function() { y <- bind_rows(lapply(c(2646, 2648, 2685), function(i) latest_by(long, i) %>% distinct(country, year))) %>% inner_join(lat %>% select(country, y0 = year), by = "country") %>% filter(year < y0) %>% distinct(country, year); round_label(y$country, y$year) })())` appear with older surveys in at least one chart below. Costa Rica's 2011 survey covered only the metropolitan area.
 
 ## Household income
 
@@ -161,7 +210,25 @@ q <- latest_by(long, 2646) %>% filter(income_quintile %in% c("Quintile 1", "Quin
   mutate(w = `Women_Quintile 1` - `Women_Quintile 5`, m = `Men_Quintile 1` - `Men_Quintile 5`)
 ```
 
-Women in the poorest fifth of households do more unpaid work than women in the richest fifth in `r sum(q$w > 0)` of `r nrow(q)` countries, by between `r f1(min(q$w))` and `r f1(max(q$w))` hours a week. For men the poorest fifth do more in `r sum(q$m > 0)` of `r nrow(q)` countries, and the difference is smaller than women's in `r sum(q$m < q$w)` of them. Richer households can buy domestic help and appliances, and poorer households tend to have more children to care for; the data show the gradient, not which of these drives it.
+Women in the poorest fifth of households do more unpaid work than women in the richest fifth in `r sum(q$w > 0)` of `r nrow(q)` countries, by between `r f1(min(q$w))` and `r f1(max(q$w))` hours a week. For men the poorest fifth do more in `r sum(q$m > 0)` of `r nrow(q)` countries, and the difference is smaller than women's in `r sum(q$m < q$w)` of them.
+
+::: {.callout-note collapse="true" title="How to read it and how it is built"}
+Indicator 2646: unpaid hours a week by household per-capita income quintile, Q1 poorest to Q5 richest, women and men, among people who did some unpaid work. Quintiles are ECLAC's, computed within each country's survey. The text compares Q1 with Q5.
+:::
+
+```{r e3}
+qq <- ra("e3_quintile.csv") %>% filter(sex == "Women") %>% pivot_wider(names_from = c(work, q), values_from = value) %>%
+  mutate(dp = Paid_5 - Paid_1, du = Unpaid_5 - Unpaid_1)
+a <- ra("e3_area.csv") %>% filter(sex == "Women") %>% pivot_wider(names_from = c(work, area), values_from = value)
+```
+
+![](../analysis/plots/e3_within_country.png)
+
+From the poorest to the richest fifth of households, women's paid hours rise in `r sum(qq$dp > 0)` of `r nrow(qq)` countries, by `r f1(min(qq$dp))` to `r f1(max(qq$dp))` a week, and their unpaid hours fall in `r sum(qq$du < 0)`, by `r f1(min(-qq$du))` to `r f1(max(-qq$du))`. Rural women do more unpaid work than urban women in `r sum(a$Unpaid_Rural > a$Unpaid_Urban)` of `r nrow(a)` countries and less paid work in `r sum(a$Paid_Urban > a$Paid_Rural)`.
+
+::: {.callout-note collapse="true" title="How to read it and how it is built"}
+Indicators 2591 (total working time by income quintile) and 2506 (by area), latest round per country, women only: paid and unpaid hours a week among people who did any work, the same denominator as sections 1 and 2. One panel per country, one survey per panel. Household income includes women's own earnings, so the quintile gradient describes who is in each fifth, not an effect of income.
+:::
 
 ## Children
 
@@ -176,7 +243,11 @@ k <- latest_by(long, 2648) %>% select(country, g = presence_of_children_in_the_h
          m = `Men_Households with children under 5 years old` - `Men_Households without children`)
 ```
 
-Among people aged 20 to 44, women in households with a child under five do between `r f1(min(k$w))` and `r f1(max(k$w))` more unpaid hours a week than women in households without children; for men the difference is between `r f1(min(k$m))` and `r f1(max(k$m))` hours. The extra load is larger for women in `r sum(k$w > k$m)` of `r nrow(k)` countries.
+Among people aged 20 to 44, women in households with a child under five do between `r f1(min(k$w))` and `r f1(max(k$w))` more unpaid hours a week than women in households without children; for men the difference is between `r f1(min(k$m))` and `r f1(max(k$m))` hours. The difference is larger for women in `r sum(k$w > k$m)` of `r nrow(k)` countries.
+
+::: {.callout-note collapse="true" title="How to read it and how it is built"}
+Indicator 2648: unpaid hours a week, ages 20 to 44, among people who did some unpaid work, by whether the household has a child under five. ECLAC publishes other household types too; the chart and text use only "with children under 5" and "without children".
+:::
 
 ## Labour market status
 
@@ -193,11 +264,13 @@ h_gap <- st$`Women_Full-time homemaker` - st$Women_Employed
 h_ok  <- !is.na(h_gap)
 ```
 
-This is the closest the published data get to the labour supply question. Employed women do fewer unpaid hours than women who are full-time homemakers in `r sum(h_gap > 0, na.rm = TRUE)` of the `r sum(h_ok)` countries that publish both (`r and_list(st$country[!h_ok])` publishes no figure for women homemakers), by between `r f1(min(h_gap, na.rm = TRUE))` hours (`r st$country[h_ok][which.min(h_gap[h_ok])]`) and `r f1(max(h_gap, na.rm = TRUE))` (`r st$country[h_ok][which.max(h_gap[h_ok])]`). Employed women still do more unpaid work than employed men in `r sum(e_gap > 0)` of `r length(e_gap)` countries, by between `r f1(min(e_gap))` and `r f1(max(e_gap))` hours. A job trims the second shift; it does not end it.
+Employed women do fewer unpaid hours than women who are full-time homemakers in `r sum(h_gap > 0, na.rm = TRUE)` of the `r sum(h_ok)` countries that publish both (`r and_list(st$country[!h_ok])` publishes no figure for women homemakers), by between `r f1(min(h_gap, na.rm = TRUE))` hours (`r st$country[h_ok][which.min(h_gap[h_ok])]`) and `r f1(max(h_gap, na.rm = TRUE))` (`r st$country[h_ok][which.max(h_gap[h_ok])]`). Employed women do more unpaid work than employed men in `r sum(e_gap > 0)` of `r length(e_gap)` countries, by between `r f1(min(e_gap))` and `r f1(max(e_gap))` hours.
 
-Two limits. These averages cover only people who did some unpaid work, so employed men who do none are left out and the gap against men is understated. And they cannot say whether the job lowers unpaid hours or whether women with lighter care loads take jobs.
+::: {.callout-note collapse="true" title="How to read it and how it is built"}
+Indicator 2685: unpaid hours a week by labour market status, among people who did some unpaid work. Employed men who do none are left out, so the gap against men is narrower than a whole-population figure would be. The comparison is between groups at one point in time; it cannot say whether a job changes unpaid hours or whether women with lighter care loads take jobs.
+:::
 
-## The SDG measure
+# 7. The SDG measure, and two checks
 
 ```{r fig8, fig.height = 6.5}
 fig_sdg(long)
@@ -205,34 +278,133 @@ fig_sdg(long)
 
 ```{r sdg}
 s <- latest_by(long, 3201)
+m4 <- ra("e4_sdg_vs_un.csv"); ins <- ra("e4_instrument.csv") %>% filter(sex == "Women")
+off <- m4 %>% filter(abs(diff) > 1) %>% distinct(country) %>% pull(country)
 ```
 
-The SDG 5.4.1 series (indicator 3201) counts the share of a 24-hour day spent on unpaid domestic and care work, averaged over the whole population, for `r nrow(s)` countries back to `r min(long$year[long$indicator_id == 3201])`. In the latest round women spend a larger share of the day on it than men in `r sum(s$gap > 0)` of `r nrow(s)` countries, between `r f1(min(s$ratio))` and `r f1(max(s$ratio))` times men's share. Different units and a different denominator, same story.
+The SDG 5.4.1 series (indicator 3201) is the share of a 24-hour day spent on unpaid domestic and care work, averaged over the whole population, for `r nrow(s)` countries back to `r min(long$year[long$indicator_id == 3201])`. In the latest round women spend a larger share of the day on it than men in `r sum(s$gap > 0)` of `r nrow(s)` countries, between `r f1(min(s$ratio))` and `r f1(max(s$ratio))` times men's share.
 
-## Everything else in the pull
+![](../analysis/plots/e4_checks.png)
 
-Tables for every time-use indicator, women and men side by side for the latest round, are written to [`eclac/output/tables/`](https://github.com/gov1ndg/Gender-Time-Growth-Lab/tree/main/eclac/output/tables). The pull also brought in ECLAC's related labour market and income indicators from the same gender pages; they sit untouched in the raw folder and are listed in `data/clean/indicators_all_downloaded.csv`.
+ECLAC publishes its own SDG 5.4.1 series and also republishes the UN SDG database's. For the same country, year and sex they agree exactly in `r sum(abs(m4$diff) <= 0.05)` of `r nrow(m4)` cells and differ by more than one percentage point of the day in `r sum(abs(m4$diff) > 1)`, in `r and_list(off)`. `r sum(ins$instrument == "Module in another survey")` of `r nrow(ins)` countries measure time use with a module in another survey rather than a stand-alone time-use survey.
+
+::: {.callout-note collapse="true" title="How to read it and how it is built"}
+First chart: indicator 3201, latest round per country, women and men; the ratio is women's share over men's. Second chart, left: ECLAC's 3201 against the UN version it republishes (3830, all areas, ages 15 and over), matched on country, year and sex; "agree exactly" means within 0.05 points. Right: women's unpaid time in hours a day (share × 24), latest round, grouped by instrument. The instrument is read from the survey's name: a module or chapter of a household, living-conditions or multipurpose survey counts as a module.
+:::
+
+# 8. Women's participation and labour income
+
+```{r e6}
+per <- ra("e6_periods.csv") %>% filter(period == "Whole period")
+sg <- function(x, d) ifelse(round(x, d) == 0, formatC(0, format = "f", digits = d), sprintf(paste0("%+.", d, "f"), x))
+dir_q <- function(x) ifelse(x > 1, "up", ifelse(x < -1, "down", "little change"))
+dir_p <- function(x) ifelse(x > 5, "up", ifelse(x < -5, "down", "little change"))
+per <- per %>% mutate(q_end = dir_q(dQ), p_end = dir_p(dP), q_tr = dir_q(dQ_trend), p_tr = dir_p(dP_trend))
+both <- function(q, p) sum(q == "up" & p == "up")
+qnp  <- function(q, p) sum(q == "up" & p != "up")
+```
+
+![](../analysis/plots/e6_prices_quantities.png)
+
+Over `r min(per$y0)` to `r max(per$y1)`, comparing first and last survey years, women's participation and employed women's labour income both rose in `r both(per$q_end, per$p_end)` of `r nrow(per)` countries; using the trend through every year, in `r both(per$q_tr, per$p_tr)`. Participation rose while income did not in `r qnp(per$q_end, per$p_end)` countries first to last (`r and_list(short(per$country[per$q_end == "up" & per$p_end != "up"]))`) and in `r qnp(per$q_tr, per$p_tr)` on the trend (`r and_list(short(per$country[per$q_tr == "up" & per$p_tr != "up"]))`). The gap between women's and men's participation narrowed in `r sum(per$d_gap > 0, na.rm = TRUE)` of `r sum(!is.na(per$d_gap))` countries, and the women-to-men income ratio rose in `r sum(per$d_ratio > 0, na.rm = TRUE)` of `r sum(!is.na(per$d_ratio))`.
+
+```{r e6-table}
+per %>% transmute(Country = short(country), Years = paste(y0, "to", y1),
+                  `Participation, first to last (pts)` = sg(dQ, 1),
+                  `Participation, trend (pts)` = paste0(sg(dQ_trend, 1), ifelse(q_trend_clear, "", " °")),
+                  `Income, first to last (%)` = sg(dP, 0),
+                  `Income, trend (%)` = paste0(sg(dP_trend, 0), ifelse(p_trend_clear, "", " °"))) %>%
+  knitr::kable(align = "llrrrr")
+```
+
+° The trend's 95% interval includes zero.
+
+::: {.callout-note collapse="true" title="How to read it and how it is built"}
+Each panel follows one country across survey years: women's labour force participation, national, ages 15 and over (indicator 120), across; the average monthly labour income of employed women, in multiples of the national poverty line (2287), up. Income in poverty lines is comparable over time within a country, not across countries. Faint grey points are each year as published. Single years move up and down by more than the underlying change, because each year is a separate sample survey and income is published rounded to 0.1 of a poverty line. So the line joins 3-year centred averages (each year with the survey years either side), which drops each country's first and last year; the labels mark the first and last averaged years.
+
+The table gives two measures of change over each country's whole span. First to last: the last published year minus the first. Trend: the slope of a straight line fitted through every year (participation in points, income in logs), multiplied by the span. In the text, a change counts as up or down only if it exceeds 1 percentage point of participation or 5% of income; smaller changes count as little change, since 5% is about the size of rounding in a published income of 2 to 3 poverty lines. Income is per employed woman, so it moves with hours worked and with who is in work as well as with pay per hour. The women-to-men income ratio is indicator 2296 (all years of schooling, national). Countries without time-use data are marked on their panels.
+:::
+
+# 9. Informal work and unemployment
+
+```{r e7}
+s7 <- ra("e7_slack.csv") %>% group_by(country, measure) %>% filter(year == max(year)) %>% ungroup() %>%
+  select(country, measure, sex, value) %>% pivot_wider(names_from = sex, values_from = value)
+inf <- s7 %>% filter(grepl("Low-productivity", measure)); un <- s7 %>% filter(grepl("unemployment", measure))
+```
+
+![](../analysis/plots/e7_slack.png)
+
+![](../analysis/plots/e7b_unemployment.png)
+
+In the latest year, a larger share of urban employed women than men are in low-productivity jobs in `r sum(inf$Women > inf$Men)` of `r nrow(inf)` countries, and women's urban unemployment rate is higher than men's in `r sum(un$Women > un$Men)` of `r nrow(un)`.
+
+::: {.callout-note collapse="true" title="How to read it and how it is built"}
+Indicator 252: share of urban employed people in low-productivity jobs, women and men. ECLAC counts micro-enterprise workers, domestic employees and unskilled self-employed workers as low-productivity; the series is urban only and is ECLAC's closest measure of informal work. Indicator 119: urban open unemployment rate, all years of schooling. Both are shown year by year from 2000; the text compares the latest year.
+:::
+
+# 10. Where women work
+
+```{r e8}
+c8 <- ra("e8_category.csv")
+emp <- c8 %>% filter(when == "Latest", category == "Employees") %>% select(country, sex, value) %>% pivot_wider(names_from = sex, values_from = value)
+ch8 <- c8 %>% filter(category == "Employees", sex == "Women") %>% select(country, when, value) %>% pivot_wider(names_from = when, values_from = value)
+dom <- c8 %>% filter(when == "Latest", category == "Domestic service", sex == "Women")
+```
+
+![](../analysis/plots/e8_where_women_work.png)
+
+Employed women are less often employees than employed men in `r sum(emp$Women < emp$Men)` of `r nrow(emp)` countries; the women's share ranges from `r f1(min(emp$Women))` to `r f1(max(emp$Women))` percent, and it rose between the first and latest year in `r sum(ch8$Latest > ch8$First)`. Domestic service accounts for `r f1(min(dom$value))` to `r f1(max(dom$value))` percent of employed women.
+
+::: {.callout-note collapse="true" title="How to read it and how it is built"}
+Indicator 136: distribution of employed people by category of employment (employers, employees, self-employed, domestic service, unpaid family workers), national, women and men, latest year; the change compares the first and latest year. Shares within each sex sum to 100.
+:::
+
+# 11. Children and mothers' job hours
+
+```{r e9}
+e9 <- ra("e9_children.csv") %>% select(country, measure, group, value) %>% pivot_wider(names_from = group, values_from = value)
+h <- e9 %>% filter(grepl("main job", measure)); u <- e9 %>% filter(grepl("unpaid", measure))
+```
+
+![](../analysis/plots/e9_children.png)
+
+Employed women with children under six work fewer hours in their main job than employed women without children in `r sum(h[["Children under 6"]] < h[["No children"]])` of `r nrow(h)` countries, by at most `r f1(max(abs(h[["Children under 6"]] - h[["No children"]])))` hours a week. Among women aged 20 to 44, a child under five goes with `r f1(min(u[["Children under 5"]] - u[["No children"]]))` to `r f1(max(u[["Children under 5"]] - u[["No children"]]))` more unpaid hours a week.
+
+::: {.callout-note collapse="true" title="How to read it and how it is built"}
+Left: indicator 2323, average weekly hours in the main job of employed women aged 15 and over, national, by whether there are children aged 0 to 5 in the household, latest year (household survey). Right: indicator 2648, women's unpaid hours a week, ages 20 to 44, with and without a child under five, latest time-use round (as in section 6). The two sides can come from different years and surveys, and the job-hours side covers only women in work.
+:::
+
+# What the data cannot show
+
+- **Causes.** Every chart is a published average; none separates cause from selection.
+- **Pay per hour.** ECLAC publishes monthly labour income per worker, not pay per hour.
+- **Much change in time use.** Only `r nrow(e2)` countries have two comparable time-use rounds.
+- **Informality outside towns.** The low-productivity series is urban only.
+- **The detail of the day.** Breaks in the day, where work happens, and time on water and fuel need the survey microdata.
+
+# Sources and how to reproduce
+
+Every survey ECLAC cites behind the time-use values:
+
+```{r sources}
+srcs %>% distinct(source_id, source) %>% arrange(source_id) %>% knitr::kable(col.names = c("Source id", "Survey"))
+```
+
+Every time-use indicator in the pull:
 
 ```{r inds}
 inds %>% transmute(Id = indicator_id, Indicator = indicator_name, Unit = unit,
                    Countries = n_countries, Years = years) %>% knitr::kable()
 ```
 
-# Sources and how to reproduce
+Tables for every time-use indicator, women and men side by side for the latest round, are in [`eclac/output/tables/`](https://github.com/gov1ndg/Gender-Time-Growth-Lab/tree/main/eclac/output/tables). How each file is built, from the raw download to this page, is in [`eclac/DATA_LINEAGE.md`](https://github.com/gov1ndg/Gender-Time-Growth-Lab/blob/main/eclac/DATA_LINEAGE.md).
 
-Every survey ECLAC cites behind these values:
-
-```{r sources}
-srcs %>% distinct(source_id, source) %>% arrange(source_id) %>% knitr::kable(col.names = c("Source id", "Survey"))
-```
-
-The pipeline lives in [`eclac/`](https://github.com/gov1ndg/Gender-Time-Growth-Lab/tree/main/eclac) in the repository. From the repository root:
+The pipeline lives in [`eclac/`](https://github.com/gov1ndg/Gender-Time-Growth-Lab/tree/main/eclac). From the repository root:
 
 ```
-Rscript eclac/R/01_download.R      # pull raw JSON from the CEPALSTAT API into eclac/data/raw/<date>/
-Rscript eclac/R/02_tidy.R          # tidy tables into eclac/data/clean/
-Rscript eclac/R/03_descriptives.R  # tables and figures into eclac/output/
-quarto render eclac/report/index.qmd --output-dir ../site   # this page
+Rscript eclac/R/01_download.R        # pull raw JSON from the CEPALSTAT API into eclac/data/raw/<date>/
+Rscript eclac/run_all.R              # tidy, tables, charts (including eclac/analysis/), and this page
 ```
 
-Raw API responses are saved untouched in dated folders with a manifest of URLs, times and SHA-256 hashes, so any number here can be traced to the file it came from. The R and package versions behind this page are recorded in [`eclac/output/session_info.txt`](https://github.com/gov1ndg/Gender-Time-Growth-Lab/blob/main/eclac/output/session_info.txt). Values ECLAC marks as resting on too few observations (note 8059) are kept in the tables with `few_obs = TRUE`; none is plotted.
+Raw API responses are saved untouched in dated folders with a manifest of URLs, times and SHA-256 hashes, so any number here can be traced to the file it came from. The R and package versions are recorded in [`eclac/output/session_info.txt`](https://github.com/gov1ndg/Gender-Time-Growth-Lab/blob/main/eclac/output/session_info.txt). Values ECLAC marks as resting on too few observations (note 8059) are kept in the tables with `few_obs = TRUE`; none is plotted.
